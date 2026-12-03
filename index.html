@@ -10,11 +10,12 @@
 <header class="top">
   <div class="wrap">
     <h1>Arsenal farmacoterapéutico vigente</h1>
-    <p class="sub">Uso interno del equipo · Según lineamientos SSASUR y adaptaciones del comité de farmacia local</p>
+    <p class="sub">Uso interno del equipo · Arsenal SSASUR 2026-2028 homologado a RAYEN</p>
     <nav class="tabs" role="tablist">
-      <button role="tab" id="tab-arsenal" aria-selected="true" data-view="arsenal">Medicamentos</button>
-      <button role="tab" id="tab-atb" aria-selected="false" data-view="atb">Protocolos de antibióticos</button>
-      <button role="tab" id="tab-info" aria-selected="false" data-view="info">Cómo leer esta página</button>
+      <button role="tab" aria-selected="true" data-view="arsenal">Medicamentos</button>
+      <button role="tab" aria-selected="false" data-view="atb">Antibióticos</button>
+      <button role="tab" aria-selected="false" data-view="mat">Matronas</button>
+      <button role="tab" aria-selected="false" data-view="info">Información</button>
     </nav>
   </div>
 </header>
@@ -22,39 +23,68 @@
 <main class="wrap">
   <section id="view-arsenal">
     <div class="filters">
-      <input id="q" type="search" placeholder="Buscar por nombre, descriptor, grupo u observación…" aria-label="Buscar">
-      <select id="f-grupo" aria-label="Grupo terapéutico"><option value="">Todos los grupos</option></select>
-      <select id="f-restr" aria-label="Restricción">
-        <option value="">Todas</option>
-        <option value="si">Con restricción</option>
-        <option value="no">Sin restricción</option>
+      <input id="q" type="search" placeholder="Buscar por nombre, descriptor RAYEN, código u observación…" aria-label="Buscar">
+      <select id="f-clas" aria-label="Clasificación terapéutica"><option value="">Todas las clasificaciones</option></select>
+      <select id="f-est" aria-label="Establecimiento">
+        <option value="">Todos los establecimientos</option>
+        <option>CESFAM</option><option>SUR</option><option>SAPU</option><option>SAR</option><option>POSTAS</option><option>Gestión territorial</option>
       </select>
+      <select id="f-estado" aria-label="Estado">
+        <option value="Vigente">Solo vigentes</option>
+        <option value="">Todos los estados</option>
+        <option>No ingresado</option><option>Sin stock</option><option>Revisar</option><option>Sin código</option>
+      </select>
+    </div>
+    <div class="checks">
+      <label><input type="checkbox" id="c-reg"> Solo con uso regulado</label>
+      <label><input type="checkbox" id="c-alerta"> Solo con alerta ⚠️</label>
+      <label><input type="checkbox" id="c-carro"> Solo carro de paro</label>
     </div>
     <p id="count" class="count" aria-live="polite"></p>
     <div id="list" class="list"></div>
   </section>
 
   <section id="view-atb" hidden>
-    <input id="q-atb" type="search" placeholder="Buscar protocolo o condición…" aria-label="Buscar protocolo">
+    <div class="prose" id="atb-protocolos"></div>
+    <h2 class="h2">Antibacterianos del arsenal</h2>
+    <input id="q-atb" type="search" placeholder="Buscar antibiótico…" aria-label="Buscar antibiótico">
     <div id="list-atb" class="list"></div>
+  </section>
+
+  <section id="view-mat" hidden>
+    <p class="intro">Medicamentos que puede prescribir el/la profesional matrón/a según el <strong>Ord. N°1810 del 28-06-2024</strong> del Servicio de Salud Araucanía Sur (Ley 20.533, art. 117 Código Sanitario y DS 466/1984).</p>
+    <div id="list-mat" class="list"></div>
   </section>
 
   <section id="view-info" hidden class="prose">
     <h2>Objetivo</h2>
     <ol>
       <li>Conocer los medicamentos vigentes en el arsenal del establecimiento.</li>
-      <li>Conocer bajo qué <strong>descriptor</strong> se encuentra cada uno en el sistema informático.</li>
+      <li>Conocer bajo qué <strong>descriptor</strong> se encuentra cada uno en el sistema informático (RAYEN).</li>
       <li>Conocer o recordar las <strong>restricciones y observaciones</strong> de cada medicamento.</li>
       <li>Consultar los <strong>protocolos de prescripción de antibióticos</strong>.</li>
     </ol>
-    <h2>Restricciones</h2>
-    <p>Algunos medicamentos solo pueden prescribirse bajo ciertas circunstancias o por profesionales específicos, según financiamiento o decisión del comité. Se indican con la etiqueta <span class="tag restr">Restringido</span> y el detalle aparece en la tarjeta.</p>
+    <h2>Cómo leer las tarjetas</h2>
+    <ul>
+      <li><strong>Nombre grande:</strong> principio activo y presentación según el arsenal validado.</li>
+      <li><strong>Descriptor RAYEN:</strong> el nombre con que se busca en el sistema. Se puede copiar con un clic.</li>
+      <li><span class="tag restr">Uso regulado</span> restricción, programa o financiamiento definido por el comité de farmacia local y/o el SSAS.</li>
+      <li><span class="tag warn">⚠️ Alerta</span> marca de la planilla de trabajo (corresponde a fármacos de control especial como benzodiacepinas, opioides, fenobarbital y metilfenidato).</li>
+      <li><strong>CESFAM, SUR, SAPU, SAR, POSTAS:</strong> dónde se usa. <em>Carro de paro</em> indica en qué servicios se mantiene en el carro.</li>
+      <li><strong>Estado:</strong> «Vigente» si el código SSASUR está en la lista de códigos incluidos; en otro caso se muestra la razón (no ingresado, sin stock, revisar).</li>
+    </ul>
     <h2>Vigencia</h2>
-    <p id="vigencia">—</p>
+    <div id="vigencia">—</div>
+    <h2>Fuentes</h2>
+    <ul>
+      <li>Resolución Exenta CP N°24861 del 20-10-2026 (Seremi de Salud Araucanía).</li>
+      <li>Planilla arsenal RAYEN homologado a SSASUR (21-10-2026).</li>
+      <li>Ord. N°1810 del 28-06-2024, Servicio de Salud Araucanía Sur (prescripción por matrón/a).</li>
+    </ul>
   </section>
 </main>
 
-<footer class="wrap foot">Herramienta de apoyo interno. Ante dudas, prima el documento oficial del Servicio de Salud y el comité de farmacia.</footer>
+<footer class="wrap foot">Herramienta de apoyo interno. Ante dudas, prima el documento oficial del Servicio de Salud y el comité de farmacia local.</footer>
 <script src="js/app.js"></script>
 </body>
 </html>
