@@ -48,3 +48,5 @@ a{color:var(--acc)}
 .h2{font-size:1.05rem;color:var(--acc);margin:20px 0 8px}
 .intro{margin:0 0 4px}
 .proto{padding:8px 0;border-top:1px solid var(--bd)}
+
+.comite{margin-top:.5rem;border-top:1px dashed var(--bd,#ccc);padding-top:.4rem}.comite summary{cursor:pointer;font-weight:600}.comite p{margin:.4rem 0;font-size:.92em}

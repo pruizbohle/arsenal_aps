@@ -1,0 +1,335 @@
+principio_activo,dosis,forma,dsm_cs,sar,sapu,sur,observacion,pagina
+Aciclovir,200 mg y/o 400 mg,CM,√,√,√,,,3
+Aciclovir,5%,Crema / Ung.,√,,,,,3
+Ácido acetil salicílico,100 mg,CM,√,√,√,√,GES / PRAPS FOFAR. KIT IAM,3
+Ácido acetil salicílico,500 mg,CM,√,√,√,√,GES. KIT IAM,3
+Ácido Fólico,1 mg,CM,√,,,,GES/PM Cirrosis Hepática al alta Hospitalaria,3
+Ácido Fólico,5 mg,CM,√,,,,GES / Alternativa Ácido Fólico 1 mg,3
+Ácido Tranexámico,500 mg,CM,√,,,,,3
+Ácido Tranexámico,1 g/10 ml,FA,√,√,√,,,3
+Ácido Valproico,200 mg,CM,√,,,,GES / PM APS Epilepsia No Refractaria,3
+Ácido Valproico,250 mg LP,CM,√,,,,GES / PM APS Epilepsia No Refractaria,3
+Ácido Valproico,250 mg/5 ml,Sol. Oral,√,,,,GES / PM APS Epilepsia No Refractaria,3
+Ácido Valproico,375 mg/ml,FR Gts.,√,,,,GES / PM APS Epilepsia No Refractaria,3
+Adapaleno,"0,10%",Gel,√,,,,Uso exclusivo Programa Resolutividad a través de Célula Dermatología H. Digital,3
+Adenosina,6 mg/2 ml,AM,√,√,√,√,,3
+Agua para inyectable,500 ml,Bolsa / Matraz,√,,,,,3
+Agua para inyectable,5 ml y/o 10 ml,AM,√,,,,,3
+Albendazol,200 mg y/o 400 mg,CM,√,,,,Alternativa Mebendazol 100 mg,3
+Alcohol etílico,70º,Unidad,√,,,,,3
+Alopurinol,100 mg,CM,√,,,,Alternativa Alopurinol 300 mg,3
+Alprazolam,"0,5 mg",CM,√,,,,Criterios de Beers,3
+Amikacina,500 mg/2 ml,FA,√,,,,Uso exclusivo según lineamiento de PROA SSAS,3
+Amiodarona,200 mg,CM,√,,,,Criterios de Beers,3
+Amitriptilina,25 mg,CM,√,,,,GES / PRAPS CPU APS / Criterios de Beers,4
+Amlodipino,10 mg,CM,√,,,,GES / PRAPS FOFAR,4
+Amlodipino,5 mg,CM,√,,,,GES / PRAPS FOFAR,4
+Amoxicilina,500 mg,CM,√,√,√,√,GES,4
+Amoxicilina,500 mg/5 ml,Susp. Oral,√,√,√,√,GES / Alternativa Amoxicilina 250 mg/ml,4
+Amoxicilina + Ac. Clavulánico,"250/62,5 mg/ml",Susp. Oral,√,√,√,√,GES / Alternativa Amox. + Ac. Clavul. 400/57 mg/ml,4
+Amoxicilina + Ac. Clavulánico,875/125 mg,CM,√,√,√,√,GES / Alternativa Amox. + Ac. Clavul. 500/125mg CM,4
+Anfebutamona,150 mg,CM LP,√,,,,GES/PM Cesación consumo de tabaco,4
+Antiácido,Según disponibilidad,Sol. Oral,√,,,,,4
+Aripiprazol,10 mg,CM,√,,,,,4
+Atenolol,50 mg,CM,√,,,,GES / PRAPS FOFAR,4
+Atorvastatina,20 mg,CM,√,,,,GES / PRAPS FOFAR,4
+Atorvastatina,40 mg y/o 80 mg,CM,√,,,,Uso Exclusivo y restringido a protocolo de uso en pacientes Cardiovasculares en APS,4
+Atropina,1 mg/ml,AM,√,√,√,√,En cajón de ronda PSR,4
+Atropina + Papaverina,"0,5 mg/40 mg",CM,√,,,,,4
+Azitromicina,500 mg,CM,√,,,,GES,4
+Azitromicina,200 mg/5 ml,Susp. Oral,√,,,,GES,4
+Betametasona,"0,05%",Crema / Ung.,√,√,√,√,,4
+Betametasona,4 mg/ml,AM,√,√,√,√,GES,4
+Betaxolol,"0,50%",Sol. Oft.,√,,,,Uso exclusivo y restringido para UAPO (Programa Resolutividad),4
+Bicarbonato de sodio,"8,40%",AM,√,√,√,√,,4
+Bromuro de Ipratropio,20 mcg/dosis,FR Inh.,√,√,√,√,GES / PM APS IRA-ERA,4
+Budesónida,200 mcg/dosis,FR Inh.,√,,,,GES / PM APS IRA-ERA,4
+Budesónida/Formoterol,"160 mcg/4,5 mcg/dosis",FR Inh.,√,√,√,√,PM APS IRA-ERA,4
+Calcio / Colecalciferol (Vitamina D),500 mg / 800 UI,CP,√,,,,GES/PM Cirrosis Hepatica al alta Hospitalaria,5
+Carbamazepina,200 mg,CM,√,,,,GES / PM APS Epilepsia No Refractaria,5
+Carbamazepina,200 mg,CM LP,√,,,,GES / PM APS Epilepsia No Refractaria,5
+Carbamazepina,400 mg,CM / CM LP,√,,,,GES / PM APS Epilepsia No Refractaria,5
+Carbón activado,Según disponibilidad,Unidad,√,√,√,√,,5
+Carvedilol,"12,5 mg",CM,√,,,,PRAPS FOFAR,5
+Carvedilol,25 mg,CM,√,,,,PRAPS FOFAR,5
+Carvedilol,"6,25 mg",CM,√,,,,PRAPS FOFAR / PM Politicas Publicas (Cirrosis Hepatica al alta Hospitalaria),5
+Cefadroxilo,250 mg/5 ml,Susp. Oral,√,√,√,√,,5
+Cefadroxilo,500 mg,CM,√,√,√,√,,5
+Ceftriaxona,1 gr,FA,√,,√,√,,5
+Celecoxib,200 mg,CM,√,,,,GES / PM APS Artrosis Leve y Moderada de Cadera / Uso restringido solo tratamiento de crisis / Alternativa Etoricoxib 120 mg,5
+Cianocobalamina,"0,1 mg/1 ml",AM,√,,,,,5
+Ciclobenzaprina,10 mg,CM,√,,,,Criterios de Beers,5
+Ciprofloxacino,500 mg,CM,√,√,√,√,,5
+Ciprofloxacino,"0,30%",Gotas Ótica,√,,,,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),5
+Citalopram,20 mg,CM,√,,,,GES,5
+Claritromicina,250 mg/ 5ml,Susp. Oral,√,√,√,√,GES / Alternativa 125mg/ 5 ml,5
+Claritromicina,500 mg,CM,√,√,√,√,GES / Alternativa Azitromicina 500 mg y/o Eritromicina 500 mg,5
+Clindamicina,300 mg,CM,√,,,,GES,5
+Clobazam,10 mg,CM,√,,,,GES / PM APS Epilepsia No Refractaria,6
+Clobetasol,"0,05%",Crema / Ung.,√,,,,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,6
+Clonazepam,"0,5 mg",CM,√,,,,GES,6
+Clonazepam,2 mg,CM,√,,,,,6
+Clonixinato de Lisina,100 mg/2 ml,AM,√,√,√,√,,6
+Clonixinato de Lisina,125 mg,CM,√,√,√,√,,6
+Clopidogrel,75 mg,CM,√,√,√,√,GES,6
+Clorfenamina,10 mg/ml,AM,√,√,√,√,Criterios de Beers,6
+Clorfenamina,4 mg,CM,√,√,√,√,Criterios de Beers,6
+Clorfenamina,"2,5 mg/5 ml",Sol. Oral,√,√,√,√,,6
+Clorhexidina,2%,Unidad,√,√,√,,,6
+Clorhexidina Colutorio,"0,12%",según disponibilidad,√,,,,GES,6
+Clorpromazina,100 mg,CM,√,,,,PRAPS CPU APS,6
+Clorpromazina,"12,5 mg/ml",AM,√,√,√,√,,6
+Cloruro de Potasio,10%,AM,√,√,√,,,6
+Clotrimazol,1%,Crema / Ung.,√,√,√,√,,6
+Clotrimazol,500 mg,Ovulo,√,√,√,√,Alternativa 100 mg,6
+Cloxacilina,500 mg,FA,√,,,,,6
+Cloxacilina,500 mg,CM,√,√,√,√,Alternativa Flucloxacilina 500 mg,6
+Complejo vitamínico B1 B6 B12,10.000 UI,AM,√,,,,,6
+Desloratadina,5 mg,CM,√,√,√,√,GES / PM APS IRA-ERA,6
+Dexametasona,4 mg/ml,AM,√,√,√,√,PRAPS CPU APS,6
+Dexametasona,4 mg,CM,√,,,,PRAPS CPU APS,6
+Diazepam,10 mg,CM,√,,,,GES,6
+Diazepam,5 mg/ml,AM,√,√,√,√,,6
+Diclofenaco,"12,5 mg",Supositorio,√,√,√,√,,6
+Diclofenaco,50 mg,CM,√,√,√,√,GES,6
+Diclofenaco,15 mg/ml,FR Gts.,√,√,√,√,,7
+Didrogesterona/Estradiol,5mg/1 mg,CM,√,,,,PM APS Salud Sexual y Reproductiva,7
+Difenidol,25 mg,CM,√,,,,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),7
+Digoxina,"0,25 mg",CM,√,,,,Criterios de Beers,7
+Disulfiram,500 mg,CM,√,,,,,7
+Divalproato Sodico,500 mg,CM / CM LP,√,,,,PM APS Epilepsia No Refractaria,7
+Domperidona,10 mg/ml,FR Gts.,√,√,√,√,PRAPS CPU APS,7
+Domperidona y/o Metoclopramida,10 mg,CM,√,,,,,7
+Dopamina,40 mg/ml,AM,√,√,,,,7
+Dorzolamida,2%,Sol. Oft.,√,,,,Uso exclusivo y restringido para UAPO (Programa Resolutividad),7
+Dorzolamida/ Timolol,"2%/0,5%",Sol. Oft.,√,,,,Uso exclusivo y restringido para UAPO (Programa Resolutividad),7
+Doxiciclina,100 mg,CM,√,√,√,√,Alternativa Tetraciclina 500 mg,7
+Duloxetina,30 mg,CM,√,,,,Otro uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades) / PRAPS CPU APS,7
+Empagliflozina y/o Dapagliflozina,10 mg,CM,√,,,,Uso exclusivo según via clínica Diabetes Mellitus tipo 2,7
+Enalapril,10 mg,CM,√,,,,GES / PRAPS FOFAR,7
+Enoxaparina,"60 mg/0,6 ml y/o 40 mg /0,4 ml",AM,√,√,,,GES,7
+Epinefrina,1 mg/ml,AM,√,√,√,√,GES / En cajón de ronda PSR,7
+Epinefrina,"2,25%",Sol. p/nebulizar,√,√,√,,GES,7
+Ergometrina,"0,2 mg/ml",AM,√,,,,En cajón de ronda PSR,7
+Escabicidas y/o pediculicidas,Según disponibilidad,Shampoo,√,,,,,8
+Escitalopram,10 mg,CM,√,,,,Uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades) / PRAPS CPU APS,8
+Escitalopram,20 mg,CM,√,,,,Uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades),8
+Escopolamina,20 mg/ml,AM,√,,,,PRAPS CPU APS,8
+Esomeprazol y/o Lansoprazol,40 mg y/o 30 mg,CM,√,,,,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),8
+Espironolactona,25 mg,CM,√,,,,GES / PRAPS FOFAR /PM Politicas Publicas (Cirrosis Hepatica al alta Hospitalaria),8
+Estradiol,"0,5 mg",Gel,√,,,,PM APS Salud Sexual y Reproductiva,8
+Estradiol,1 mg,CM / CP,√,,,,PM APS Salud Sexual y Reproductiva,8
+Etambutol,100 mg,CM,√,,,,Programa TBC. Abastecimiento centralizado,8
+Etambutol,400 mg,CM,√,,,,Programa TBC. Abastecimiento centralizado,8
+Etinilestradiol/ Etonogestrel,"2,7/11,7 mg y/o 3,474/11 mg",Anillo Vaginal,√,,,,PM APS Salud Sexual y Reproductiva,8
+Etinilestradiol/levonorgestrel,"0,03 mg/0,15 mg",CM,√,,,,PM APS Salud Sexual y Reproductiva,8
+Etonogestrel,68 mg,Implante SC,√,,,,PM APS Salud Sexual y Reproductiva,8
+Famotidina,40 mg,CM,√,,,,,8
+Fenitoína,100 mg,CM,√,√,,,GES /PM APS Epilepsia No Refractaria,8
+Fenobarbital,15 mg,CM,√,,,,GES,9
+Fentanilo,25 mcg/h y/o 50 mcg/h,Parche,√,,,,Coordinación territorial con Hospital para Cuidado Paliativo y alivio del dolor GES,9
+Ferroso Sulfato y/o Fumarato ferroso,200 mg y/o 330 mg,CM,√,,,,,9
+Ferroso Sulfato y/o Polimaltosa Férrica,"125 mg/ml y/o 166,6 mg/ml",FR Gts.,√,,,,,9
+Fitomenadiona,10 mg/ml,AM,√,√,√,√,,9
+Fleet enema rectal,"4,4 gr",Unidad,√,,,,PRAPS CPU APS,9
+Flucloxacilina,250 mg/5 ml,Susp. Oral,√,√,√,√,,9
+Fluconazol y/o Terbinafina,150 mg y/o 250 mg,CM,√,,,,,9
+Flufenazina,25 mg/2 ml,AM,√,,,,GES,9
+Flumazenil,"0,5 mg/5 ml",AM,√,√,√,√,,9
+Fluoresceina,1%,Sol. Oft.,,√,,,Uso exclusivo SAR. Alternativas en presentación de tiras,9
+Fluoruro de sodio,"0,05%",según disponibilidad,,,,,,9
+Fluoxetina,20 mg,CM,√,,,,GES / Criterios de Beers,9
+Fluticasona,125 mg,FR Inh.,√,,,,GES / PM APS IRA-ERA,9
+Fluticasona/Salmeterol,250 mg/25 mg,FR Inh.,√,,,,GES / PM APS IRA-ERA,9
+Fluticasona/Salmeterol,125 mg/25 mg,FR Inh.,√,,,,GES / PM APS IRA-ERA,9
+Furosemida,20 mg/1 ml,AM,√,√,√,√,En cajón de ronda PSR / PRAPS CPU APS,9
+Furosemida,40 mg,CM,√,,,,GES / PRAPS FOFAR,9
+Gemfibrozilo,300 mg y/o 600 mg,CM,√,,,,,9
+Gentamicina,"0,03%",Sol. Oft.,√,,,,"Alternativa CAF Sol. Oftál. 0,5%",9
+Gentamicina,"0,30%",Ung. Oft.,√,,,,Alternativa CAF Ung. Oftál. 1%,9
+Glibenclamida,5 mg,CM,√,,,,GES / PRAPS FOFAR (solo para el año 2026. Despues no corersponde tener en el arsenal de APS),9
+Gluconato de Calcio,10%,AM,√,√,√,√,,9
+Glucosa,30% 250 ml y/o 500 ml,Bolsa / Matraz,√,√,√,,,10
+Haloperidol,1 mg,CM,√,,,,GES / PRAPS CPU APS / Alternativa 5 mg,10
+Haloperidol,5 mg/ml,AM,√,√,√,√,GES / PRAPS CPU APS,10
+Heparina,25000 UI/5 ml,FA,√,√,,,,10
+Hidralazina,50 mg,CM,√,,,,,10
+Hidralazina,20 mg/ml,AM,√,,,,En cajón de ronda PSR,10
+Hidroclorotiazida,50 mg,CM,√,,,,GES / PRAPS FOFAR,10
+Hidroclorotiazida + Triamterene,50 mg/25 mg,CM,√,,,,,10
+Hidrocortisona,1%,Crema / Ung.,√,√,√,√,,10
+Hidrocortisona,500 mg,FA,√,√,√,,,10
+Hidrocortisona,100 mg,FA,√,√,√,√,,10
+Hidroxicina,20 mg,CM,√,,,,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,10
+Ibuprofeno,100 mg/5ml,AM,√,√,√,√,GES / Alternativa 200 mg/5ml,10
+Ibuprofeno,400 mg,CM,√,√,√,√,GES / Criterios de Beers. Alternativa 600 mg CM,10
+Imipramina,25 mg,CM,√,,,,GES / Criterios de Beers,10
+Insulina Cristalina,100 UI/ml,FA,√,√,√,√,PM APS Cardiovascular,10
+Insulina Retardada NPH,100.000 UI/ml,FA,√,,,,GES / PM APS Cardiovascular,10
+Ipratropio + Fenoterol,"0,5 mg/0,25 mg",Sol. p/nebulizar,√,√,√,√,,10
+Isoniazida,100 mg,CM,√,,,,Programa TBC. Abastecimiento centralizado,10
+Isoniazida,100 mg,CM / CM DIS,√,,,,Programa TBC. Abastecimiento centralizado,10
+Isoniazida,100 mg/5 ml,Sol. Oral,√,,,,Programa TBC. Abastecimiento centralizado,10
+Isoniazida,300 mg,CM,√,,,,Programa TBC. Abastecimiento centralizado,10
+Isoniazida,300 mg/5 ml,FA,√,,,,Programa TBC. Abastecimiento centralizado,10
+Ketoconazol,2% Shampoo y/o loc. Capilar,Unidad,√,,,,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,11
+Ketoprofeno,100 mg/2 ml,FA,√,√,√,,,11
+ketorolaco,30 mg/ml,AM,√,√,√,√,PRAPS CPU APS,11
+ketorolaco,10 mg,CM,√,,,,PRAPS CPU APS,11
+Labetalol,"5mg/ml 40, 60 y/o 80 ml",AM,√,√,√,√,En cajón de ronda PSR,11
+Lacosamida,100 mg,CM,√,,,,PM APS Epilepsia No Refractaria,11
+Lactulosa oral,65 gr/100 ml,Unidad,√,√,√,√,PRAPS CPU APS / GES/PM Cirrosis Hepatica al alta Hospitalaria,11
+Lágrimas Artificiales,Según disponibilidad,Sol. Oft.,√,√,√,√,,11
+Lamotrigina,100 mg,CM,√,,,,GES / PM APS Epilepsia No Refractaria,11
+Lamotrigina,50 mg,CM,√,,,,GES / PM APS Epilepsia No Refractaria,11
+Lamotrigina,25 mg,CM Bucodispersable,√,,,,GES / PM APS Epilepsia No Refractaria,11
+Lanatósido C,"0,2 mg/ml",AM,√,√,√,√,,11
+Latanoprost,"0,01%",Sol. Oft.,√,,,,Uso exclusivo y restringido para UAPO (Programa Resolutividad),11
+Levetiracetam,100 mg/ml,Sol. Oral,√,,,,GES / PM APS Epilepsia No Refractaria,11
+Levetiracetam,1000 mg,CM,√,,,,GES / PM APS Epilepsia No Refractaria,11
+Levetiracetam,500 mg,CM,√,,,,GES / PM APS Epilepsia No Refractaria,11
+Levocetirizina,5 mg,CM,√,,,,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital y UAPORRINO,11
+Levocetirizina,5 mg/ml y/o 2.5 mg/5 ml,FR Gts. y/o Sol. Oral,√,,,,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,11
+Levodopa/Carbidopa,250/25 mg,CM,√,,,,GES / PM APS Parkinson,12
+Levonorgestrel,"0,03 mg",CM,√,,,,PM APS Salud Sexual y Reproductiva,12
+Levonorgestrel,"0,75 mg",Implante SC,√,,,,PM APS Salud Sexual y Reproductiva,12
+Levonorgestrel,20 mcg/hora,DIU,√,,,,PM APS Salud Sexual y Reproductiva,12
+Levonorgestrel,"0,75 mg y/o 1,5 mg",CM,√,√,√,√,PM APS Salud Sexual y Reproductiva,12
+Levotiroxina,100 mcg,CM,√,,,,GES / PM APS Hipotiroidismo,12
+Levotiroxina,50 mcg,CM,√,,,,GES / PM APS Hipotiroidismo,12
+Lidocaína,2% c/vasoconstrictor,AM,√,,,,Uso Odontológico / Alternativa Mepivacaína,12
+Lidocaína,2%/5 ml,AM,√,√,√,√,,12
+Lidocaína,3% s/vasoconstrictor,AM,√,,,,Uso odontológico / Alternativa Mepivacaína,12
+Loratadina,10 mg,CM,√,√,√,√,GES,12
+Lorazepam,4mg/ml,AM,√,√,√,√,,12
+Lorazepam,2 mg,CM,√,,,,,12
+Losarán,50 mg,CM,√,,,,GES / PRAPS FOFAR,12
+Lubricante gel hidrosoluble,Según disponibilidad,Gel,√,,,,PM APS Salud Sexual y Reproductiva,12
+Medroxiprogesterona Acetato,"104 mg/0,65 ml",FA,√,,,,PM APS Salud Sexual y Reproductiva,12
+Medroxiprogesterona Acetato,150 mg,FA,√,,,,PM APS Salud Sexual y Reproductiva,12
+Medroxiprogesterona/Estradiol,25/5 mg/ml,FA,√,,,,PM APS Salud Sexual y Reproductiva,12
+Melatonina,3 mg,CM,√,,,,PRAPS CPU APS,12
+Meloxicam,15 mg,CM,√,,,,GES / Criterios de Beers,12
+Metadona,10 mg,CM,√,,,,Coordinación territorial con Hospital para Cuidado Paliativo y alivio del dolor GES,12
+Metamizol,1 gr/2 ml,AM,√,√,√,√,PRAPS CPU APS,12
+Metamizol,300 mg,CM,√,,,,PRAPS CPU APS,12
+Metformina,1000 mg,CM LP,√,,,,GES / PRAPS FOFAR,12
+Metildopa,250 mg,CM,√,,,,GES,13
+Metilfenidato,10 mg,CM,√,,,,GES / Criterios de Beers,13
+Metoclopramida,10 mg/2 ml,AM,√,√,√,√,PRAPS CPU APS,13
+Metoclopramida,2mg/ml,Gotas,√,,,,PRAPS CPU APS,13
+Metoclopramida,10 mg,CM,√,√,√,√,PRAPS CPU APS,13
+Metronidazol,"0,75%",Gel,√,,,,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,13
+Metronidazol,500 mg,CM,√,√,√,√,GES,13
+Metronidazol,500 mg,Ovulo,√,√,√,√,,13
+Midazolam,5mg/ml,AM,√,√,√,√,En cajón de ronda PSR / PRAPS CPU APS,13
+Mirtazapina,15 mg,CM,√,,,,Uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades),13
+Mirtazapina,30 mg,CM,√,,,,GES. Otro uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades) / PRAPS CPU APS,13
+Misoprostol,200 mcg/dosis,Ovulo,,√,,,Uso exclusivo y restringido en SAR,13
+Mometasona,50 mcg/dosis,FR Inh.,√,,,,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),13
+Morfina,10 mg/ml,AM,√,√,√,√,GES / PRAPS CPU APS,13
+Morfina,30 mg,CM,√,,,,PRAPS CPU APS,13
+Morfina,20 mg/ml,FR Gts.,√,,,,PRAPS CPU APS,13
+Naloxona,"0,4 mg/ml",AM,√,√,√,√,,13
+Naproxeno,550 mg,CM,√,√,√,√,,13
+Nifedipino,20 mg,CM,√,,,,GES / Criterios de Beers,13
+Nifedipino,10 mg,CM,√,,,,,13
+Nistatina,100.000 UI,Susp. Oral,√,,,,PRAPS CPU APS,13
+Nitroglicerina,50 mg/10 ml,AM,√,√,√,√,,14
+Norepinefrina,4mg/4ml,AM,,√,,,Uso exclusivo SAR,14
+Noretisterona/Estradiol,50/5 mg/ml,AM,√,,,,PM APS Salud Sexual y Reproductiva,14
+Olanzapina,10 mg,FA,,√,,,Uso exclusivo SAR,14
+Omeprazol,40 mg,FA,,√,,,Uso exclusivo SAR,14
+Omeprazol,20 mg,CM / CP,√,,,,GES / PRAPS CPU APS,14
+Ondansetrón,8 mg,CM,√,√,√,√,PRAPS CPU APS,14
+Ondansetrón,2 mg/ml 4 ml,FA,√,√,√,√,PRAPS CPU APS,14
+Oseltamivir,12mg/ml,Sol. Oral,√,√,√,√,,14
+Oseltamivir,75 mg,CM,√,√,√,√,,14
+Oxcarbazepina,300 mg,CM,√,,,,GES / PM APS Epilepsia No Refractaria,14
+Oxcarbazepina,60 mg/ml,Sol. Oral,√,,,,GES / PM APS Epilepsia No Refractaria,14
+Oxicodona,10 mg y/o 20 mg y/o 40 mg,CM / CM LP,√,,,,Coordinación territorial con Hospital para Cuidado Paliativo y alivio del dolor GES,14
+Oxido de Zinc,Según disponibilidad,Crema / Ung.,√,,,,,14
+Oxitocina,100 UI/ml,AM,√,√,√,√,En cajón de ronda PSR,14
+Paracetamol,100 mg/ml,FA,,√,,,Uso exclusivo SAR,14
+Paracetamol,100 mg/ml,FR Gts.,√,√,√,√,GES,14
+Paracetamol,125 mg,Supositorio,√,√,√,√,Alternativa Metamizol 250 mg,14
+Paracetamol,500 mg,CM,√,√,√,√,GES,14
+Paracetamol,160 mg,CM,√,√,√,√,Alternativa 80 mg CM,14
+Pargeverina Clorhidrato,5 mg/ml y/o 2.5 mg/5 ml,FR Gts. y/o Sol. Oral,√,√,√,√,,14
+Paroxetina,20 mg,CM,√,,,,GES,14
+Penicilina Benzatina,1.200.000 UI,FA,√,√,√,√,,14
+Penicilina sódica,1.000.000 y/o 2.000.000 UI,FA,√,√,√,√,GES,14
+Picosulfato de sodio,"7,5 mg/ml",FR Gts.,√,,,,PRAPS CPU APS,14
+Pirazinamida,500 mg,CM,√,,,,Programa TBC. Abastecimiento centralizado,14
+Piridoxina,100 mg/ml,AM,√,,,,,14
+Piridoxina,50 mg,CM / CM LP,√,,,,Programa TBC. Abastecimiento centralizado,15
+Piridoxina,10 mg,CM / CM LP,√,,,,Programa TBC. Abastecimiento centralizado,15
+Polietilenglicol,Según disponibilidad,Unidad,√,,,,PRAPS CPU APS,15
+Polivitaminicos ACD,Según disponibilidad,FR Gts.,√,,,,,15
+Pomada Azufrada,6%,Crema / Ung.,√,,,,,15
+Pramipexole,"0,25 mg",CM,√,,,,GES / PM APS Parkinson,15
+Pramipexole,1 mg,CM,√,,,,GES / PM APS Parkinson,15
+Prednisona,20 mg,CM,√,√,√,√,GES,15
+Prednisona,20 mg/5 ml,Sol. Oral,√,√,√,√,GES / PM APS IRA-ERA,15
+Prednisona,5 mg,CM,√,√,√,√,GES,15
+Pregabalina,75 mg y/o 75 mg LP,CM / CP,√,,,,PRAPS CPU APS,15
+Preservativo lubricado,Según disponibilidad,Unidad,√,√,√,√,PM APS Salud Sexual y Reproductiva,15
+Primidona,250 mg,CM,√,,,,,15
+Progesterona micronizada,100 mg,CM,√,,,,PM APS Salud Sexual y Reproductiva,15
+Progesterona micronizada,200 mg,CM,√,,,,PM APS Salud Sexual y Reproductiva,15
+Propanolol,40 mg,CM,√,,,,GES,15
+Propanolol,1 mg/ml,AM,√,√,√,√,,15
+Proparacaína,"0,50%",Sol. Oft.,√,,,,,15
+Propinoxato y/o Pargeverina,5 mg/mL,AM,√,√,√,√,,15
+Quetiapina,100 mg,CM,√,,,,PRAPS CPU APS,15
+Quetiapina,25 mg,CM,√,,,,GES / PM APS Parkinson,15
+Ranitidina,50 mg/2 ml,AM,√,√,√,√,,15
+Rifampicina,100 mg/5 ml,Sol. Oral,√,,,,Programa TBC. Abastecimiento centralizado,15
+Rifampicina,150 mg,CP,√,,,,Programa TBC. Abastecimiento centralizado,15
+Rifampicina,600 mg,FA,√,,,,Programa TBC. Abastecimiento centralizado,15
+Rifampicina/ Isoniazida/ Pirazinamida/ Etambutol,150/75/400/275 mg,CM / CP,√,,,,Programa TBC. Abastecimiento centralizado,16
+Rifampicina/Isoniazida,150/75 mg,CM / CP,√,,,,Programa TBC. Abastecimiento centralizado,16
+Rifampicina/Isoniazida,75/50 mg,CM / CM DIS,√,,,,Programa TBC. Abastecimiento centralizado,16
+Rifampicina/Isoniazida,300/300 mg,CM / CP,√,,,,Programa TBC. Abastecimiento centralizado,16
+Rifapentina,150 mg,CM,√,,,,Programa TBC. Abastecimiento centralizado,16
+Risperidona,1 mg,CM,√,,,,GES / PRAPS CPU APS,16
+Risperidona,1 mg/ml,FR Gts.,√,,,,GES / Otros usos exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades) / PRAPS CPU APS,16
+S.P Glucosa,10% 250 y/o 500 y/o 1000 ml,Bolsa / Matraz,√,√,√,,,16
+S.P Glucosa,5% 100 ml y/o 250 ml,Bolsa / Matraz,√,,,,,16
+S.P Glucosa,5% 500 ml y/o 1000 ml,Bolsa / Matraz,√,,,,,16
+S.P Glucosalino,500 ml y/o 1000 ml,Bolsa / Matraz,√,,,,,16
+S.P Ringer Lactato,500 ml,Bolsa / Matraz,√,√,√,,,16
+Salbutamol,100 mcg/dosis,FR Inh.,√,√,√,√,GES / PM APS IRA-ERA,16
+Salbutamol,5mg/ml,Sol. p/nebulizar,√,√,√,√,,16
+Sales de Rehidratación Oral,60 mEq de sodio/lt,Unidad,√,√,√,√,,16
+Sales de Rehidratación Oral,90 mEq de sodio/lt,Unidad,√,√,√,√,,16
+Salmeterol,25 mcg,FR Inh.,√,,,,PM APS IRA-ERA,16
+Sertralina,50 mg,CM,√,,,,GES / PRAPS CPU APS. Alternativa 100 mg CM,16
+Sodio Cloruro,"0,90%",AM,√,√,√,,,16
+Sodio Cloruro,"0,9% 500 ml y/o 1000 ml",Bolsa / Matraz,√,,,,,17
+Sulfadiazina de Plata,1%,Crema / Ung.,√,√,√,√,,17
+Sulfato de Magnesio,25%,AM,√,√,√,,En cajón de ronda PSR,17
+Suxametonio,100 mg/5 ml,AM,√,√,√,√,,17
+T de Cobre,Según disponibilidad,Unidad,√,,,,PM APS Salud Sexual y Reproductiva,17
+Tenecteplase,50 mg,FA,√,√,,,GES,17
+Tiamazol,10 mg y/o 5 mg,CM,√,,,,Según indicación de especialidad,17
+Tiamina clorhidrato,30 mg/ml,AM,√,√,√,√,,17
+Tibolona,"2,5 mg",CM,√,,,,PM APS Salud Sexual y Reproductiva,17
+Timolol,"0,50%",Sol. Oft.,√,,,,Uso exclusivo y restringido para UAPO (Programa Resolutividad),17
+Topiramato,100 mg,CM,√,,,,GES / PM APS Epilepsia No Refractaria,17
+Tramadol,100 mg/ml,FR Gts.,√,,,,GES / PM APS Artrosis Leve y Moderada de Cadera,17
+Tramadol,100mg/2 ml,AM,√,√,√,√,,17
+Tramadol,50 mg,CM,√,,,,GES / PM APS Artrosis Leve y Moderada de Cadera,17
+Tramadol,100 mg,CM LP,√,,,,PRAPS CPU APS,17
+Tramadol / Paracetamol,"37,5/325 mg",CM,√,,,,Uso exclusivo PRAPS CPU APS,17
+Trazodona,100 mg,CM,√,,,,GES / Otro uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades),17
+Trazodona,25 mg,CM,√,,,,GES /. Otro uso exclusivo y restringido a pacientes contra referidos desde especialidad de Psiquiatría (no aplica a otras especialidades),17
+Trihexifenidilo,2 mg,CM,√,,,,GES / PM APS Parkinson,17
+Ungüento Endonasal (Bacitracina-Neomicina- Xilometazolina-Antazolina),(50.000 UI-350 mg-50 mg- 500mg) / 100g.,Ung.,√,,,,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),18
+Vaselina Liquida esterial,Según disponibilidad,10 ml,√,√,√,√,,18
+Vaselina medicinal y/o glicerina,"250 ml, 1 lt y/o 2,5 mg",FC y/o Supositorios,√,√,√,√,,18
+Venlafaxina,75 mg y/o 75 mg,CM / CM LP,√,,,,GES,18
+Verapamilo,"2,5 mg/ml",AM,√,√,√,√,,18
+Vigabatrina,500 mg,CM,√,,,,GES / PM APS Epilepsia No Refractaria,18
+Vildagliptina,50 mg,CM,√,,,,PM APS Cardiovascular,18
+Zopiclona,"7,5 mg",CM,√,,,,PRAPS CPU APS,18

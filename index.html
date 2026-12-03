@@ -10,11 +10,12 @@
 <header class="top">
   <div class="wrap">
     <h1>Arsenal farmacoterapéutico vigente</h1>
-    <p class="sub">Uso interno del equipo · Arsenal SSASUR 2026-2028 homologado a RAYEN</p>
+    <p class="sub">Uso interno del equipo · Arsenal SSASUR 2026-2028 homologado a SSASUR</p>
     <nav class="tabs" role="tablist">
       <button role="tab" aria-selected="true" data-view="arsenal">Medicamentos</button>
       <button role="tab" aria-selected="false" data-view="atb">Antibióticos</button>
       <button role="tab" aria-selected="false" data-view="mat">Matronas</button>
+      <button role="tab" aria-selected="false" data-view="cot">Cotejo SSASUR</button>
       <button role="tab" aria-selected="false" data-view="info">Información</button>
     </nav>
   </div>
@@ -23,7 +24,7 @@
 <main class="wrap">
   <section id="view-arsenal">
     <div class="filters">
-      <input id="q" type="search" placeholder="Buscar por nombre, descriptor RAYEN, código u observación…" aria-label="Buscar">
+      <input id="q" type="search" placeholder="Buscar por nombre, descriptor SSASUR, código u observación…" aria-label="Buscar">
       <select id="f-clas" aria-label="Clasificación terapéutica"><option value="">Todas las clasificaciones</option></select>
       <select id="f-est" aria-label="Establecimiento">
         <option value="">Todos los establecimientos</option>
@@ -56,18 +57,25 @@
     <div id="list-mat" class="list"></div>
   </section>
 
+  <section id="view-cot" hidden>
+    <p class="prose">Cotejo entre el <strong>arsenal base</strong> (Res. Ex. CP 24861, tablas oficiales) y el <strong>descriptor SSASUR</strong> de la planilla. Los descriptores RAYEN ya no se usan.</p>
+    <div class="filters"><input id="q-cot" type="search" placeholder="Buscar…" aria-label="Buscar en cotejo"><select id="f-cot" aria-label="Estado del cotejo"><option value="">Todos</option><option>Revisar</option><option>Sin par en planilla</option><option>Coincide</option><option>Solo en planilla</option></select></div>
+    <p id="cot-count" class="count"></p>
+    <div id="list-cot" class="list"></div>
+  </section>
+
   <section id="view-info" hidden class="prose">
     <h2>Objetivo</h2>
     <ol>
       <li>Conocer los medicamentos vigentes en el arsenal del establecimiento.</li>
-      <li>Conocer bajo qué <strong>descriptor</strong> se encuentra cada uno en el sistema informático (RAYEN).</li>
+      <li>Conocer bajo qué <strong>descriptor SSASUR</strong> se encuentra cada uno en el sistema informático (los descriptores RAYEN están en desuso).</li>
       <li>Conocer o recordar las <strong>restricciones y observaciones</strong> de cada medicamento.</li>
       <li>Consultar los <strong>protocolos de prescripción de antibióticos</strong>.</li>
     </ol>
     <h2>Cómo leer las tarjetas</h2>
     <ul>
       <li><strong>Nombre grande:</strong> principio activo y presentación según el arsenal validado.</li>
-      <li><strong>Descriptor RAYEN:</strong> el nombre con que se busca en el sistema. Se puede copiar con un clic.</li>
+      <li><strong>Descriptor SSASUR:</strong> nombre y código en el catálogo. <strong>Base SSASUR</strong>: cómo figura en la resolución y si coincide. <strong>Comité de Farmacia:</strong> acuerdos de actas con N° y fecha.</li>
       <li><span class="tag restr">Uso regulado</span> restricción, programa o financiamiento definido por el comité de farmacia local y/o el SSAS.</li>
       <li><span class="tag warn">⚠️ Alerta</span> marca de la planilla de trabajo (corresponde a fármacos de control especial como benzodiacepinas, opioides, fenobarbital y metilfenidato).</li>
       <li><strong>CESFAM, SUR, SAPU, SAR, POSTAS:</strong> dónde se usa. <em>Carro de paro</em> indica en qué servicios se mantiene en el carro.</li>
