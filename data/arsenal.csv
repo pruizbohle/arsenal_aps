@@ -1,0 +1,4 @@
+principio_activo,presentacion,grupo,descriptor,restriccion,observaciones,ejemplo
+Medicamento A (EJEMPLO),Comprimido 500 mg,Grupo de ejemplo 1,DESCRIPTOR EJEMPLO 1,,Fila de muestra: reemplazar por datos reales,si
+Medicamento B (EJEMPLO),Solución inyectable,Grupo de ejemplo 2,DESCRIPTOR EJEMPLO 2,Solo prescripción por médico / según criterio del comité,Fila de muestra: reemplazar por datos reales,si
+Medicamento C (EJEMPLO),Jarabe,Grupo de ejemplo 1,DESCRIPTOR EJEMPLO 3,,Fila de muestra: reemplazar por datos reales,si
