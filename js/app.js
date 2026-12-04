@@ -23,7 +23,7 @@ let ARS=[],ATB=[],MAT=[],PROT=[];
 async function load(url){const r=await fetch(url);if(!r.ok)throw new Error(url);return parseCSV(await r.text())}
 const isAtb=m=>/antibacter|antimicrob/i.test(m.clasificacion)||/PROA/i.test(m.observacion||'');
 
-let COM={},CT0=[],CP0=[];
+let COM={},PMD={},CT0=[],CP0=[];
 const fdate=d=>{const [y,mo,dd]=d.split('-');return `${dd}-${mo}-${y}`};
 const mark=v=>/√|✓|x/i.test(v||'');
 const LOCS=[['dsm','CESFAM','DSM y Centros de Salud (CESFAM)'],['sar','SAR','Servicio de Alta Resolutividad'],['sapu','SAPU','Servicio de Atención Primaria de Urgencia'],['sur','SUR','Servicio de Urgencia Rural']];
@@ -31,6 +31,11 @@ function comite(m){
   const l=COM[m.id];
   if(!l||!l.length)return '';
   return `<details class="comite"><summary>Comité de Farmacia (${l.length} acta${l.length>1?'s':''})</summary>${l.map(c=>`<p><strong>Acta N° ${esc(c.acta_n)} · ${fdate(c.acta_fecha)}</strong><br>${esc(c.nota)}</p>`).join('')}</details>`;
+}
+function pmBlock(m){
+  const l=PMD[m.id];
+  if(!l||!l.length)return '';
+  return `<div class="pm"><span class="lbl">Programa ministerial</span>${l.map(p=>`<p><strong>${esc(p.programa)}</strong>${p.cobertura?` · ${esc(p.cobertura)}`:''}${p.nota?`<br>${esc(p.nota)}`:''}</p>`).join('')}<p class="src">Fuente: ${esc(l[0].fuente)}</p></div>`;
 }
 function proaLinks(m){
   if(!isAtb(m))return '';
@@ -41,7 +46,7 @@ function proaLinks(m){
   return `<p class="desc"><span class="lbl">Protocolos PROA</span> ${hits.map(p=>`<a class="proa" href="${esc(p.enlace)}" target="_blank" rel="noopener">${esc(p.titulo)}</a>`).join(' ')}</p>`;
 }
 function card(m){
-  const res=m.origen==='Resolución';
+  const res=m.origen==='Resolución',pmo=m.origen==='Programa ministerial';
   const locs=LOCS.filter(([k])=>mark(m[k]));
   const cp=split(m.carro_paro);
   const desc=m.nombre_ssasur?[m.nombre_ssasur]:[];
@@ -53,26 +58,29 @@ function card(m){
       ${m.alerta?'<span class="tag warn">⚠️ Alerta</span>':''}
       ${res&&m.observacion?'<span class="tag restr">Uso regulado</span>':''}
       ${res&&m.cotejo!=='Coincide'?`<span class="tag warn">Cotejo: ${esc(m.cotejo)}</span>`:''}
-      ${!res?'<span class="tag off">No figura en la resolución</span>':''}
+      ${PMD[m.id]?'<span class="tag pmtag">PM</span>':''}
+      ${pmo?'<span class="tag off">Compra centralizada PM · fuera de la resolución</span>':(!res?'<span class="tag off">No figura en la resolución</span>':'')}
     </div>
     ${locs.length||cp.length?`<p class="where">${locs.map(([k,n,t])=>`<span class="loc" title="${esc(t)}">${n}${k==='dsm'?' <span class="info" tabindex="0" aria-label="DSM y Centros de Salud">ⓘ</span>':''}</span>`).join('')}${cp.length?`<span class="loc cp">Carro de paro: ${esc(cp.join(', '))}</span>`:''}</p>`:''}
-    ${dBlock}
+    ${pmo?'':dBlock}
     ${res&&m.observacion?`<p class="note"><span class="lbl">Uso restringido / observación (resolución)</span><br>${esc(m.observacion)}</p>`:''}
     ${m.cotejo==='Revisar'&&m.cotejo_detalle&&desc.length?`<p class="desc"><span class="lbl">Revisar</span> ${esc(m.cotejo_detalle)}</p>`:''}
+    ${pmBlock(m)}
     ${proaLinks(m)}
     ${comite(m)}
   </article>`;
 }
 function renderArsenal(){
   const q=norm($('#q').value),es=$('#f-est').value,st=$('#f-estado').value;
-  const reg=$('#c-reg').checked,al=$('#c-alerta').checked,cp=$('#c-carro').checked;
+  const reg=$('#c-reg').checked,al=$('#c-alerta').checked,cp=$('#c-carro').checked,pmc=$('#c-pm').checked;
   const out=ARS.filter(m=>{
     if(st==='' ? m.origen!=='Resolución' : m.cotejo!==st)return false;
     if(es&&!mark(m[es]))return false;
     if(reg&&!m.observacion)return false;
     if(al&&!m.alerta)return false;
     if(cp&&!m.carro_paro)return false;
-    return !q||norm(Object.values(m).join(' ')+' '+(COM[m.id]||[]).map(c=>c.nota).join(' ')).includes(q);
+    if(pmc&&!PMD[m.id])return false;
+    return !q||norm(Object.values(m).join(' ')+' '+(COM[m.id]||[]).map(c=>c.nota).join(' ')+' '+(PMD[m.id]||[]).map(p=>p.programa+' '+p.cobertura+' '+p.nota).join(' ')).includes(q);
   });
   $('#count').textContent=`${out.length} de ${ARS.filter(m=>st===''?m.origen==='Resolución':true).length} registros`;
   $('#list').innerHTML=out.length?out.map(card).join(''):'<p class="empty">Sin resultados.</p>';
@@ -103,7 +111,7 @@ function view(v){
   ['arsenal','atb','mat','cot','info'].forEach(x=>$('#view-'+x).hidden=x!==v);
 }
 document.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>view(b.dataset.view));
-['q','f-est','f-estado','c-reg','c-alerta','c-carro'].forEach(id=>$('#'+id).addEventListener('input',renderArsenal));
+['q','f-est','f-estado','c-reg','c-alerta','c-carro','c-pm'].forEach(id=>$('#'+id).addEventListener('input',renderArsenal));
 $('#q-atb').addEventListener('input',renderAtb);
 document.addEventListener('click',e=>{
   const b=e.target.closest('.copy'); if(!b)return;
@@ -112,8 +120,9 @@ document.addEventListener('click',e=>{
 
 (async()=>{
   try{
-    let CT,CP,BS;
-    [ARS,PROT,MAT,CT,CP,BS]=await Promise.all([load('data/medicamentos.csv'),load('data/protocolos_atb.csv'),load('data/matrona.csv'),load('data/cotejo_base.csv'),load('data/cotejo_planilla.csv'),load('data/comite.csv')]);
+    let CT,CP,BS,PMR;
+    [ARS,PROT,MAT,CT,CP,BS,PMR]=await Promise.all([load('data/medicamentos.csv'),load('data/protocolos_atb.csv'),load('data/matrona.csv'),load('data/cotejo_base.csv'),load('data/cotejo_planilla.csv'),load('data/comite.csv'),load('data/pm.csv')]);
+    PMR.forEach(p=>{(PMD[p.id]=PMD[p.id]||[]).push(p)});
     BS.forEach(c=>{(COM[c.id]=COM[c.id]||[]).push(c)});
     CT0=CT;CP0=CP;renderCotejo(CT,CP);
     ATB=ARS.filter(isAtb);

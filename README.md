@@ -37,3 +37,4 @@ En un repo público el contenido es visible para cualquiera. No incluir datos de
 - `data/protocolos_atb.csv` + `docs/`: protocolos PROA (resúmenes y PDF).
 - `data/base_ssasur.csv`, `data/cotejo_base.csv`, `data/cotejo_planilla.csv`: tablas extraídas de la resolución y diferencias del cotejo (automático, requiere revisión humana).
 - `data/matrona.csv`, `data/vigencia.txt`.
+- `data/pm.csv`: programa ministerial (OOTT compra centralizada GES y no GES APS 2023-2024) por `id` de medicamento; los productos PM sin fila en la resolución están en `medicamentos.csv` con origen «Programa ministerial». PDF en `docs/`.

@@ -1,0 +1,72 @@
+id,programa,cobertura,nota,fuente
+B11,Epilepsia no refractaria,Menores de 15 años,Gotas: considerado para niños menores de 2 años.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B10,Epilepsia no refractaria,Menores de 15 años,Jarabe: principalmente menores de 6 años y personas con discapacidad o problemas deglutorios.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B8,Epilepsia no refractaria,Menores de 15 años y de 15 años y más,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B98,Epilepsia no refractaria,15 años y más,Divalproato / ácido valproico de liberación prolongada 500 mg.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B47,Epilepsia no refractaria,Menores de 15 años y de 15 años y más,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B49,Epilepsia no refractaria,15 años y más,Liberación prolongada 400 mg.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B182,Epilepsia no refractaria,Menores de 15 años,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B181,Epilepsia no refractaria,15 años y más,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B188,Epilepsia no refractaria,Menores de 15 años,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B186,Epilepsia no refractaria,Menores de 15 años,Jarabe (frasco 300 ml): principalmente menores de 6 años y personas con discapacidad o problemas deglutorios.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B187,Epilepsia no refractaria,15 años y más,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B126,Epilepsia no refractaria,Menores de 15 años y de 15 años y más,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B166,Salud cardiovascular,Personas con DM2,Insulina NPH.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B165,Salud cardiovascular,Personas con DM2,Uso en crisis (descompensación).,OOTT Compra centralizada GES y no GES APS 2023-2024
+B332,Salud cardiovascular,Personas con DM2,"Según la OOTT: usuarios de 65 años y más con ERC (VFG <60 mL/min/1,73 m²), de acuerdo a protocolo de incorporación. Ver también acuerdos del Comité de Farmacia.",OOTT Compra centralizada GES y no GES APS 2023-2024
+B196,Hipotiroidismo,15 años y más,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B197,Hipotiroidismo,15 años y más,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B57,Artrosis leve y moderada / Cuidados paliativos universales,Artrosis: 55 años y más; CPU: 15 años y más,"Coxib: en pacientes con antecedente de úlcera péptica o hemorragia digestiva alta, siempre que NO tengan riesgo cardiovascular elevado. Para períodos de crisis, máximo 5 días al mes (60 comprimidos al año).",OOTT Compra centralizada GES y no GES APS 2023-2024
+B320,Artrosis leve y moderada / Cuidados paliativos universales,Artrosis: 55 años y más; CPU: 15 años y más,"Uso SOS, máximo 6 días por episodio.",OOTT Compra centralizada GES y no GES APS 2023-2024
+B318,Artrosis leve y moderada / Cuidados paliativos universales,Artrosis: 55 años y más; CPU: 15 años y más,"Gotas 100 mg/ml (frasco 20 ml). Uso SOS, máximo 6 días por episodio.",OOTT Compra centralizada GES y no GES APS 2023-2024
+B191,Parkinson,Menores y mayores de 60 años,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B268,Parkinson,Menores y mayores de 60 años,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B269,Parkinson,Menores y mayores de 60 años,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B325,Parkinson,Menores y mayores de 60 años,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B283,Parkinson,Mayores de 60 años,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B300,IRA-ERA,"Síndrome bronquial obstructivo, asma, EPOC, IRA baja <5 años, NAC >65 años",Programar un 15% extra por exacerbaciones de asma/EPOC e IRA vistas en SAPU/SAR.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B44,IRA-ERA,"SBOR, asma, EPOC, IRA baja <5 años",,OOTT Compra centralizada GES y no GES APS 2023-2024
+B271,IRA-ERA,SBOR y asma en menores de 15 años,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B140,IRA-ERA,"Asma menores de 15 años, IRA baja <5 años",,OOTT Compra centralizada GES y no GES APS 2023-2024
+B86,IRA-ERA,Asma,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B43,IRA-ERA,"Asma >15 años, EPOC, NAC >65 años",Programar un 15% extra por exacerbaciones de asma/EPOC vistas en SAPU/SAR.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B304,IRA-ERA,EPOC,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B142,IRA-ERA,"Asma (corticoide inhalatorio + β2 de acción larga, infantil)","Dosis infantil: fluticasona/salmeterol 125/25 o budesonida/formoterol 80/4,5.",OOTT Compra centralizada GES y no GES APS 2023-2024
+B141,IRA-ERA,"Asma y EPOC (corticoide inhalatorio + β2 de acción larga, adulto)","Dosis adulto: fluticasona/salmeterol 250/25, budesonida/formoterol 160/4,5 o mometasona/formoterol 100/5.",OOTT Compra centralizada GES y no GES APS 2023-2024
+B45,IRA-ERA,"Asma y EPOC (corticoide inhalatorio + β2 de acción larga, adulto)","Dosis adulto: fluticasona/salmeterol 250/25, budesonida/formoterol 160/4,5 o mometasona/formoterol 100/5.",OOTT Compra centralizada GES y no GES APS 2023-2024
+B77,GES Salud oral de la embarazada,Embarazadas,"El kit (cepillo, pasta e hilo) es de compra centralizada; los colutorios de clorhexidina y fluoruro los adquiere cada comuna y se entregan según indicación del odontólogo.",OOTT Compra centralizada GES y no GES APS 2023-2024
+B138,GES Salud oral de la embarazada,Embarazadas,Colutorio: lo adquiere cada comuna y se entrega según indicación del odontólogo.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B123,Salud sexual y reproductiva,Regulación de la fertilidad,Anticonceptivo oral combinado (21 grageas + 7 placebo). La OOTT indica que su población bajo control ha ido disminuyendo.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B238,Salud sexual y reproductiva,Regulación de la fertilidad,Noretisterona enantato / estradiol valerato 50/5 mg.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B208,Salud sexual y reproductiva,Regulación de la fertilidad,Medroxiprogesterona acetato / estradiol cipionato 25/5 mg.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B192,Salud sexual y reproductiva,Regulación de la fertilidad,Anticonceptivo progestágeno puro (35 grageas). Considerar mujeres en lactancia y con contraindicación de estrógenos.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B124,Salud sexual y reproductiva,Regulación de la fertilidad,Implante subcutáneo. Considerar inicio inmediato en postparto/postaborto (atención cerrada).,OOTT Compra centralizada GES y no GES APS 2023-2024
+B193,Salud sexual y reproductiva,Regulación de la fertilidad,Implante subcutáneo (2 varillas de 75 mg). Considerar inicio inmediato en postparto/postaborto.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B194,Salud sexual y reproductiva,Regulación de la fertilidad,"Promover disponibilidad en mujeres con tratamiento antiepiléptico, mutaciones trombogénicas, enfermedad tromboembólica, cardiopatía isquémica, AVE, hiperlipemias, valvulopatía complicada, LES con trombocitopenia severa o inmunosupresión, migraña con aura, sangrado abundante o prolongado, terapia anticoagulante, personas con VIH.",OOTT Compra centralizada GES y no GES APS 2023-2024
+B122,Salud sexual y reproductiva,Regulación de la fertilidad,Anillo vaginal combinado: para usuarias de ACO con riesgo de abandono por eventos adversos o dificultad de cumplimiento diario que prefieren un método mensual.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B206,Salud sexual y reproductiva,Regulación de la fertilidad,"150 mg/ml intramuscular o 104 mg/0,65 ml subcutáneo.",OOTT Compra centralizada GES y no GES APS 2023-2024
+B207,Salud sexual y reproductiva,Regulación de la fertilidad,"150 mg/ml intramuscular o 104 mg/0,65 ml subcutáneo.",OOTT Compra centralizada GES y no GES APS 2023-2024
+B274,Salud sexual y reproductiva,Regulación de la fertilidad y salud sexual,"Preservativo resistente con lubricante. Se entrega en controles de regulación de fertilidad, control prenatal, consejerías, test de VIH y consulta por anticoncepción de emergencia.",OOTT Compra centralizada GES y no GES APS 2023-2024
+B205,Salud sexual y reproductiva / Climaterio,Mujeres con problemas de lubricación vaginal y personas con práctica de sexo anal,Lubricante gel de base acuosa.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B311,Salud sexual y reproductiva,Regulación de la fertilidad,T de cobre modelo 380 A; recambio cada 10 años.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B195,Salud sexual y reproductiva,Anticoncepción de emergencia,"Incluir en el cálculo a todos los centros (CESFAM, PSR, CECOSF, Espacio Amigable) y a SAPU, SUR y SAR.",OOTT Compra centralizada GES y no GES APS 2023-2024
+B119,Climaterio (45-64 años),Climaterio 45-64 años,Terapia de reemplazo hormonal.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B118,Climaterio (45-64 años),Climaterio 45-64 años,Programar según indicación de la plataforma CENABAST (por dosis o por frasco); confirmar con el ejecutivo antes de ingresar la demanda.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B276,Climaterio (45-64 años),Climaterio 45-64 años,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B277,Climaterio (45-64 años),Climaterio 45-64 años,,OOTT Compra centralizada GES y no GES APS 2023-2024
+B94,Climaterio (45-64 años),Climaterio 45-64 años,THM combinada (estradiol 1 mg + didrogesterona 5 mg): para usuarias de THM con estrógeno sistémico con riesgo de hiperplasia endometrial por mala adherencia a la progestina.,OOTT Compra centralizada GES y no GES APS 2023-2024
+B315,Climaterio (45-64 años),Climaterio 45-64 años,,OOTT Compra centralizada GES y no GES APS 2023-2024
+M0,Parkinson,Menores y mayores de 60 años,,OOTT Compra centralizada GES y no GES APS 2023-2024
+M1,Salud del adulto mayor (presbicia),Adultos mayores con presbicia pura,30% de los adultos mayores con presbicia pura; se renuevan cada 2 años.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M2,Salud del adulto mayor (presbicia),Adultos mayores con presbicia pura,30% de los adultos mayores con presbicia pura; se renuevan cada 2 años.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M3,Salud del adulto mayor (presbicia),Adultos mayores con presbicia pura,40% de los adultos mayores con presbicia pura; se renuevan cada 2 años.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M4,Salud cardiovascular,Personas con DM2 en tratamiento con insulina,,OOTT Compra centralizada GES y no GES APS 2023-2024
+M5,Salud cardiovascular,DM2 que inician insulina o con descompensación,"Compra por cada Servicio de Salud. Se entregan a pacientes DM2 al iniciar insulina o ante descompensaciones que requieran ajustar la dosis, con indicación médica y capacitación previa para el autocontrol.",OOTT Compra centralizada GES y no GES APS 2023-2024
+M6,IRA-ERA,"SBOR, asma, EPOC, IRA baja","Se entrega 1 al año por usuario (no por evento), con recambio anual.",OOTT Compra centralizada GES y no GES APS 2023-2024
+M7,IRA-ERA,IRA baja menores de 5 años,Se entrega 1 al año por usuario (no por evento).,OOTT Compra centralizada GES y no GES APS 2023-2024
+M8,IRA-ERA,"Asma, EPOC, NAC >65 años","Se entrega 1 al año por usuario (no por evento), con recambio anual.",OOTT Compra centralizada GES y no GES APS 2023-2024
+M9,Salud sexual y reproductiva,Embarazos <14 semanas sin confirmación clínica; descartar embarazo en regulación de fecundidad,"Incluir en el cálculo a todos los centros y a SAPU, SUR y SAR.",OOTT Compra centralizada GES y no GES APS 2023-2024
+M10,"Salud oral (Sembrando Sonrisas, GES 6 años, embarazada, 60 años)",Según programa,Compra centralizada. Sembrando Sonrisas: los insumos deben estar en las comunas desde marzo.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M11,"Salud oral (Sembrando Sonrisas, GES 6 años, embarazada, 60 años)",Según programa,Compra centralizada.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M12,"Salud oral (Sembrando Sonrisas, GES 6 años)",Escolares y niños de 6 años,Compra centralizada.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M13,"Salud oral (GES embarazada, GES 60 años)",Embarazadas y adultos mayores de 60 años,Compra centralizada; forma parte del kit de la embarazada.,OOTT Compra centralizada GES y no GES APS 2023-2024

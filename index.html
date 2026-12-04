@@ -31,13 +31,14 @@
       </select>
       <select id="f-estado" aria-label="Cotejo con el descriptor SSASUR">
         <option value="">Arsenal base (resolución SSASUR)</option>
-        <option>Coincide</option><option>Revisar</option><option>Sin par en planilla</option><option>Solo en planilla</option>
+        <option>Coincide</option><option>Revisar</option><option>Sin par en planilla</option><option>Solo en planilla</option><option>Solo PM (OOTT)</option>
       </select>
     </div>
     <div class="checks">
       <label><input type="checkbox" id="c-reg"> Solo con uso restringido (resolución)</label>
       <label><input type="checkbox" id="c-alerta"> Solo con alerta ⚠️</label>
       <label><input type="checkbox" id="c-carro"> Solo carro de paro</label>
+      <label><input type="checkbox" id="c-pm"> Solo programa ministerial (PM)</label>
     </div>
     <p id="count" class="count" aria-live="polite"></p>
     <div id="list" class="list"></div>
@@ -77,6 +78,7 @@
       <li><span class="tag restr">Uso regulado</span> la columna «Observación» de la resolución (GES, programas, restricciones). Además se muestran los acuerdos del Comité de Farmacia y los protocolos PROA.</li>
       <li><span class="tag warn">⚠️ Alerta</span> marca de la planilla de trabajo (corresponde a fármacos de control especial como benzodiacepinas, opioides, fenobarbital y metilfenidato).</li>
       <li><strong>CESFAM ⓘ, SAR, SAPU, SUR:</strong> columnas de la resolución (ⓘ = «DSM y Centros de Salud»). <em>Carro de paro</em> viene de la planilla.</li>
+      <li><span class="tag pmtag">PM</span> <strong>Programa ministerial:</strong> programa, población objetivo y consideraciones según la OOTT de compra centralizada GES y no GES APS 2023-2024. «Solo PM (OOTT)» lista insumos y medicamentos de esa compra que no están en la resolución (lentes, cintas, aerocámaras, insumos de salud oral, etc.).</li>
       <li><strong>Cotejo:</strong> compara el nombre de la resolución con el descriptor SSASUR de la planilla (Coincide / Revisar / Sin par). «Solo planilla» = figura en la planilla pero no en la resolución.</li>
     </ul>
     <h2>Vigencia</h2>
@@ -85,6 +87,7 @@
     <ul>
       <li>Resolución Exenta CP N°24861 del 20-10-2026 (Seremi de Salud Araucanía).</li>
       <li>Planilla de trabajo del arsenal (21-10-2026): solo se usa el descriptor SSASUR para el cotejo.</li>
+      <li>Orientación Técnica Compra Centralizada GES y no GES APS 2023-2024 (programas ministeriales, MINSAL).</li>
       <li>Ord. N°1810 del 28-06-2024, Servicio de Salud Araucanía Sur (prescripción por matrón/a).</li>
     </ul>
   </section>
