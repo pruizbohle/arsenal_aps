@@ -30,7 +30,7 @@ B27,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación prop
 B27,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
 B28,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
 B28,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B29,,"Cesación del consumo de tabaco (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
+B29,90,Cesación del consumo de tabaco en personas de 25 años y más,GES 90 según la Orientación Técnica PM (borrador)
 B32,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
 B33,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
 B33,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
@@ -62,6 +62,7 @@ B48,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,A
 B48,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
 B49,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
 B49,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B53,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
 B57,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
 B62,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
 B63,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
@@ -116,6 +117,8 @@ B163,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la
 B164,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
 B166,6,Diabetes mellitus tipo 1,Asociación propuesta; validar con la guía clínica vigente
 B166,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
+B178,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B178,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
 B179,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
 B181,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
 B181,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
@@ -250,22 +253,23 @@ P315,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigen
 P315,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
 P321,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
 M0,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
-M6,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-M6,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-M7,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-M8,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-M8,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
+M6,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
+M8,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
 M8,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-M8,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-M9,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-M13,23,Salud oral integral para niños y niñas de 6 años,Asociación propuesta; validar con la guía clínica vigente
-M14,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
-M14,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
-M15,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
-M17,23,Salud oral integral para niños y niñas de 6 años,Asociación propuesta; validar con la guía clínica vigente
-M17,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
+M9,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+M10,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+M10,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
+M10,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+M10,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+M11,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+M15,23,Salud oral integral para niños y niñas de 6 años,Asociación propuesta; validar con la guía clínica vigente
+M16,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
+M16,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
 M17,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
-M18,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
 M19,23,Salud oral integral para niños y niñas de 6 años,Asociación propuesta; validar con la guía clínica vigente
-M20,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
+M19,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
+M19,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
 M20,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
+M21,23,Salud oral integral para niños y niñas de 6 años,Asociación propuesta; validar con la guía clínica vigente
+M22,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
+M22,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
