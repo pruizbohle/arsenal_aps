@@ -32,7 +32,7 @@ En un repo público el contenido es visible para cualquiera. No incluir datos de
 
 
 ## Estructura de datos (la resolución SSASUR es la base)
-- `data/medicamentos.csv`: una fila por cada fila de la Res. Ex. CP 24861 (nombre, dosis, forma, columnas CESFAM/SAR/SAPU/SUR, observación = uso restringido), más el descriptor SSASUR cotejado de la planilla y las filas «Solo planilla».
+- `data/medicamentos.csv`: una fila por cada fila de la Res. Ex. CP 24861 (nombre, dosis, forma, columnas CESFAM/SAR/SAPU/SUR, observación), más el descriptor SSASUR cotejado de la planilla y las filas «Solo planilla».
 - `data/comite.csv`: acuerdos del Comité de Farmacia por `id` de medicamento, con N° y fecha de acta.
 - `data/proa.csv` + `docs/`: protocolos PROA por situación, población y línea (transcritos de los PDF).
 - `data/base_ssasur.csv`, `data/cotejo_base.csv`, `data/cotejo_planilla.csv`: tablas extraídas de la resolución y diferencias del cotejo (automático, requiere revisión humana).

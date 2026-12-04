@@ -37,10 +37,11 @@ function pmBlock(m){
   if(!l||!l.length)return '';
   return `<div class="pm"><span class="lbl">Programa ministerial</span>${l.map(p=>`<p><strong>${esc(p.programa)}</strong>${p.cobertura?` · ${esc(p.cobertura)}`:''}${p.nota?`<br>${esc(p.nota)}`:''}</p>`).join('')}<p class="src">Fuente: ${esc(l[0].fuente)}</p></div>`;
 }
+function obsRestr(o){return /exclusiv|restringid|solo para el año|seg[uú]n indicaci[oó]n de especialidad|programa tbc|uso odontol/i.test(o||'')}
 function gesMark(m){
   const l=GSD[m.id]||[];const nums=[...new Set(l.map(g=>g.numero).filter(Boolean))];
   if(!l.length&&!/GES/.test(m.observacion||''))return '';
-  return `<p class="gesline">(GES${nums.length?' '+nums.join(' · '):''})</p>`;
+  return `<span class="tag gestag" title="Problema de salud GES">GES${nums.length?' '+nums.join(' · '):''}</span>`;
 }
 function gesBlock(m){
   const l=GSD[m.id];
@@ -70,17 +71,17 @@ function card(m){
     :`<div class="dss none"><span class="lbl">Descriptor SSASUR</span>Sin descriptor vigente en la planilla${m.cotejo_detalle?` · ${esc(m.cotejo_detalle)}`:''}</div>`;
   return `<article class="card ${res?'':'off'}">
     <h3>${esc(m.nombre)}</h3>
-    ${gesMark(m)}
     <div class="meta">
       ${m.alerta?'<span class="tag warn">⚠️ Alerta</span>':''}
-      ${res&&m.observacion?'<span class="tag restr">Uso regulado</span>':''}
-      ${res&&m.cotejo!=='Coincide'?`<span class="tag warn">Cotejo: ${esc(m.cotejo)}</span>`:''}
+      ${gesMark(m)}
+      ${res&&m.observacion?`<span class="tag obs${obsRestr(m.observacion)?' r':''}" title="${obsRestr(m.observacion)?'Observación restrictiva':'Observación informativa'}">Observación</span>`:''}
+      ${res&&m.cotejo!=='Coincide'?`<span class="tag off">Cotejo: ${esc(m.cotejo)}</span>`:''}
       ${PMD[m.id]?'<span class="tag pmtag">PM</span>':''}
       ${pmo?'<span class="tag off">Compra centralizada PM · fuera de la resolución</span>':(!res?'<span class="tag off">No figura en la resolución</span>':'')}
     </div>
     ${locs.length||cp.length?`<p class="where">${locs.map(([k,n,t])=>`<span class="loc" title="${esc(t)}">${n}${k==='dsm'?' <span class="info" tabindex="0" aria-label="DSM y Centros de Salud">ⓘ</span>':''}</span>`).join('')}${cp.length?`<span class="loc cp">Carro de paro: ${esc(cp.join(', '))}</span>`:''}</p>`:''}
     ${pmo?'':dBlock}
-    ${res&&m.observacion?`<p class="note"><span class="lbl">Uso restringido / observación (resolución)</span><br>${esc(m.observacion)}</p>`:''}
+    ${res&&m.observacion?`<p class="note ${obsRestr(m.observacion)?'r':'g'}"><span class="lbl">Observación (resolución)</span><br>${esc(m.observacion)}</p>`:''}
     ${m.cotejo==='Revisar'&&m.cotejo_detalle&&desc.length?`<p class="desc"><span class="lbl">Revisar</span> ${esc(m.cotejo_detalle)}</p>`:''}
     ${gesBlock(m)}
     ${pmBlock(m)}
