@@ -1,10 +1,10 @@
 # Arsenal farmacoterapéutico vigente
 
 Página de consulta interna para el equipo del centro de salud. Sitio estático (sin build ni dependencias).
-Base: Arsenal Farmacológico APS 2026-2028 del Servicio de Salud Araucanía Sur (Res. Ex. CP N°24861, 20-10-2026), homologado a RAYEN (planilla del 21-10-2026).
+Base: Arsenal Farmacológico APS 2026-2028 del Servicio de Salud Araucanía Sur (Res. Ex. CP N°24861, 20-10-2026). La resolución es la base de cada ficha; la planilla (21-10-2026) aporta solo el descriptor SSASUR para el cotejo.
 
 ## Qué muestra
-- **Medicamentos:** principio activo, descriptor SSASUR (copiable), cotejo con la base de la resolución, acuerdos del Comité de Farmacia con N° y fecha de acta, clasificación, dónde se usa (CESFAM/SUR/SAPU/SAR/POSTAS/Gestión territorial, carro de paro), uso regulado, alerta ⚠️, código SSASUR y estado.
+- **Medicamentos:** nombre, dosis y forma según la resolución, descriptor SSASUR (copiable), cotejo con la base de la resolución, acuerdos del Comité de Farmacia con N° y fecha de acta, clasificación, dónde se usa (CESFAM/SAR/SAPU/SUR según la resolución; carro de paro según planilla), uso restringido (observación de la resolución), enlaces a protocolos PROA, alerta ⚠️ y código SSASUR.
 - **Antibióticos:** antibacterianos del arsenal y espacio para los protocolos PROA (`data/protocolos_atb.csv`).
 - **Matronas:** fármacos que puede prescribir el/la matrón/a (Ord. N°1810, 28-06-2024).
 - **Información:** objetivos, cómo leer la página, vigencia y fuentes.
@@ -31,7 +31,9 @@ GitHub Pages: Settings → Pages → Deploy from branch → `main` / root.
 En un repo público el contenido es visible para cualquiera. No incluir datos de pacientes.
 
 
-## Datos nuevos
-- `data/comite.csv`: acuerdos de actas del Comité de Farmacia DSM Temuco por medicamento (`principio_activo` = clave de arsenal.csv, `acta_n`, `acta_fecha`, `nota`).
-- `data/base_ssasur.csv`: tablas de la resolución (arsenal base) extraídas del PDF.
-- `data/cotejo_base.csv` y `data/cotejo_planilla.csv`: diferencias base vs descriptor SSASUR de la planilla (cotejo automático; requiere revisión humana).
+## Estructura de datos (la resolución SSASUR es la base)
+- `data/medicamentos.csv`: una fila por cada fila de la Res. Ex. CP 24861 (nombre, dosis, forma, columnas CESFAM/SAR/SAPU/SUR, observación = uso restringido), más el descriptor SSASUR cotejado de la planilla y las filas «Solo planilla».
+- `data/comite.csv`: acuerdos del Comité de Farmacia por `id` de medicamento, con N° y fecha de acta.
+- `data/protocolos_atb.csv` + `docs/`: protocolos PROA (resúmenes y PDF).
+- `data/base_ssasur.csv`, `data/cotejo_base.csv`, `data/cotejo_planilla.csv`: tablas extraídas de la resolución y diferencias del cotejo (automático, requiere revisión humana).
+- `data/matrona.csv`, `data/vigencia.txt`.

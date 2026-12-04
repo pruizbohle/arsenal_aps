@@ -1,5 +1,5 @@
 base_principio_activo,base_dosis,base_forma,base_observacion,estado,descriptor_planilla,nombre_catalogo_ssasur,codigos,detalle,pagina
-Aciclovir,200 mg y/o 400 mg,CM,,Revisar,Aciclovir 400 mg comp,ACICLOVIR CM 400 MG,51142031-474-3-24,dosis en base sin par: 200,3
+Aciclovir,200 mg y/o 400 mg,CM,,Coincide,Aciclovir 400 mg comp,ACICLOVIR CM 400 MG,51142031-474-3-24,"La planilla cubre solo una de las presentaciones (""y/o""): falta 200",3
 Aciclovir,5%,Crema / Ung.,,Coincide,Aciclovir 5% Crema,ACICLOVIR 5% CREMA X 5 GR,51142031-32-113-113,,3
 Ácido acetil salicílico,100 mg,CM,GES / PRAPS FOFAR. KIT IAM,Coincide,Ácido acetilsalicílico 100 mg comp,ACIDO ACETILSALICILICO CM 100 MG,51142032-164-3-24,,3
 Ácido acetil salicílico,500 mg,CM,GES. KIT IAM,Coincide,Ácido acetilsalicílico 500 mg comp,ACIDO ACETILSALICILICO CM 500 MG,51142032-547-3-24,,3
@@ -15,7 +15,7 @@ Adapaleno,"0,10%",Gel,Uso exclusivo Programa Resolutividad a través de Célula 
 Adenosina,6 mg/2 ml,AM,,Coincide,Adenosina 6 mg/2 ml amp,ADENOSINA AMP 6 MG/2 ML-,51121501-579-3-1,,3
 Agua para inyectable,500 ml,Bolsa / Matraz,,Sin par en planilla,,,,,3
 Agua para inyectable,5 ml y/o 10 ml,AM,,Sin par en planilla,,,,,3
-Albendazol,200 mg y/o 400 mg,CM,Alternativa Mebendazol 100 mg,Revisar,Albendazol 200 mg comp,ALBENDAZOL CM 200 MG,51142078-321-3-24,dosis en base sin par: 400,3
+Albendazol,200 mg y/o 400 mg,CM,Alternativa Mebendazol 100 mg,Coincide,Albendazol 200 mg comp,ALBENDAZOL CM 200 MG,51142078-321-3-24,"La planilla cubre solo una de las presentaciones (""y/o""): falta 400",3
 Alcohol etílico,70º,Unidad,,Sin par en planilla,,,,,3
 Alopurinol,100 mg,CM,Alternativa Alopurinol 300 mg,Coincide,Alopurinol 100 mg comp,ALOPURINOL 100 MG COMPRIMIDO,51142098-164-3-24,,3
 Alprazolam,"0,5 mg",CM,Criterios de Beers,Coincide,"Alprazolam 0,5 mg comp","ALPRAZOLAM CM 0,5 MG",51142099-87-3-24,,3
@@ -33,7 +33,7 @@ Antiácido,Según disponibilidad,Sol. Oral,,Sin par en planilla,,,,,4
 Aripiprazol,10 mg,CM,,Coincide,Aripiprazol 10 mg comp,ARIPIPRAZOL 10 MG CM,51142137-140-3-24,,4
 Atenolol,50 mg,CM,GES / PRAPS FOFAR,Coincide,Atenolol 50 mg comp,ATENOLOL 50 MG COMPRIMIDO,51151801-532-3-24,,4
 Atorvastatina,20 mg,CM,GES / PRAPS FOFAR,Coincide,Atorvastatina 20 mg comp,ATORVASTATINA 20 MG COMPRIMIDO,51121818-310-3-24,,4
-Atorvastatina,40 mg y/o 80 mg,CM,Uso Exclusivo y restringido a protocolo de uso en pacientes Cardiovasculares en APS,Revisar,Atorvastatina 40 mg comp,ATORVASTATINA 40 MG COMPRIMIDO,51121818-28-466-147,dosis en base sin par: 80,4
+Atorvastatina,40 mg y/o 80 mg,CM,Uso Exclusivo y restringido a protocolo de uso en pacientes Cardiovasculares en APS,Coincide,Atorvastatina 40 mg comp,ATORVASTATINA 40 MG COMPRIMIDO,51121818-28-466-147,"La planilla cubre solo una de las presentaciones (""y/o""): falta 80",4
 Atropina,1 mg/ml,AM,En cajón de ronda PSR,Coincide,Atropina 1 mg/ml amp,ATROPINA SULFATO 1 MG/ML AMPOLLA,51151616-118-3-1,,4
 Atropina + Papaverina,"0,5 mg/40 mg",CM,,Coincide,"Atropina + Papaverina 0,5 mg/40 mg comp","ATROPINA SULFATO 0,5 MG + PAPAVERINA 40 MG COMPRIMIDO",51151616-91-3-24,,4
 Azitromicina,500 mg,CM,GES,Coincide,Azitromicina 500 mg cm,AZITROMICINA 500 MG COMPRIMIDO,51142158-547-3-24,,4
@@ -128,7 +128,7 @@ Famotidina,40 mg,CM,,Coincide,Famotidina 40 mg comp,FAMOTIDINA 40 MG COMPRIMIDO,
 Fenitoína,100 mg,CM,GES /PM APS Epilepsia No Refractaria,Coincide,Fenitoína 100 mg comp,FENITOINA 100 MG COMPRIMIDO,51142649-164-3-24,,8
 Fenobarbital,15 mg,CM,GES,Revisar,,,,mismo principio activo con otra dosis en planilla: Fenobarbital 100 mg comp | Fenobarbital 200 mg/ ml amp y/o Fenobarbital 200 mg/2 ml amp,9
 Fentanilo,25 mcg/h y/o 50 mcg/h,Parche,Coordinación territorial con Hospital para Cuidado Paliativo y alivio del dolor GES,Coincide,Fentanilo 25 mcg/h y/o 50 mcg/h Parches,PENDIENTE,,,9
-Ferroso Sulfato y/o Fumarato ferroso,200 mg y/o 330 mg,CM,,Revisar,Fumarato ferroso 330 mg comp,FUMARATO FERROSO + CIANOCOBALAMINA + ACIDO ASCORBICO + ACIDO FOLICO 330/1/100/2 MG CP,51143955-28-55-956,dosis en base sin par: 200,9
+Ferroso Sulfato y/o Fumarato ferroso,200 mg y/o 330 mg,CM,,Coincide,Fumarato ferroso 330 mg comp,FUMARATO FERROSO + CIANOCOBALAMINA + ACIDO ASCORBICO + ACIDO FOLICO 330/1/100/2 MG CP,51143955-28-55-956,"La planilla cubre solo una de las presentaciones (""y/o""): falta 200",9
 Ferroso Sulfato y/o Polimaltosa Férrica,"125 mg/ml y/o 166,6 mg/ml",FR Gts.,,Coincide,"Ferroso Sulfato 125 mg/ml y/o Polimaltosa Férrica 166,6 mg/ml Gotas || Ferroso Sulfato 125 mg/ml y/o Polimaltosa Férrica 166,6 mg/ml Gotas",FIERRO COMPLEJO HIERRO III POLIMALTOSADO 50 MG/ML FC 30 ML || FERROSO SULFATO 125 MG/ML SOL. ORAL EN GOTAS FC 30 ML.,51143940-45-541-87 || 51144449-45-415-956,,9
 Fitomenadiona,10 mg/ml,AM,,Sin par en planilla,,,,,9
 Fleet enema rectal,"4,4 gr",Unidad,PRAPS CPU APS,Coincide,Enema fleet,SODIO FOSFATO ENEMA ADULTO 133 ML,51143914-45-226-947,,9
@@ -144,7 +144,7 @@ Fluticasona/Salmeterol,250 mg/25 mg,FR Inh.,GES / PM APS IRA-ERA,Coincide,Flutic
 Fluticasona/Salmeterol,125 mg/25 mg,FR Inh.,GES / PM APS IRA-ERA,Coincide,Fluticasona 125 mcg inhalador || Fluticasona/Salmeterol 125 mg / 25 mg inhalador || Fluticasona/Salmeterol 250 mg / 25 mg inhalador || Salmeterol 25 mcg inhalador,FLUTICASONA 125 MCG INH UNIDAD || SALMETEROL /FLUTICASONA 125 MG/25 MG INHALADOR X 120 DO || SALMETEROL /FLUTICASONA 250 MG/25 MG INH UD || SALMETEROL 25 MCG/DOSIS AEROSOL PARA INHALACION,51260711-57-214-5881 || 51144434-57-218-29 || 51144434-57-377-956 || 51143411-351-3-41,,9
 Furosemida,20 mg/1 ml,AM,En cajón de ronda PSR / PRAPS CPU APS,Coincide,Furosemida 20 mg/1 ml amp,FUROSEMIDA 20 MG/2 ML (10 MG/ML) INYECTABLE,51142736-316-3-1,,9
 Furosemida,40 mg,CM,GES / PRAPS FOFAR,Coincide,Furosemida 40 mg comp,FUROSEMIDA 40 MG COMPRIMIDO,51142736-466-3-24,,9
-Gemfibrozilo,300 mg y/o 600 mg,CM,,Revisar,Gemfibrozilo 600 mg comp,GEMFIBROZILO 600 MG COMPRIMIDO,51121805-593-3-24,dosis en base sin par: 300,9
+Gemfibrozilo,300 mg y/o 600 mg,CM,,Coincide,Gemfibrozilo 600 mg comp,GEMFIBROZILO 600 MG COMPRIMIDO,51121805-593-3-24,"La planilla cubre solo una de las presentaciones (""y/o""): falta 300",9
 Gentamicina,"0,03%",Sol. Oft.,"Alternativa CAF Sol. Oftál. 0,5%",Coincide,"Cloranfenicol 0.5 % Sol. Oftálmica y/o Gentamicina Solución oftálmica 0,03%.","CLORANFENICOL COLIRIO 0,5% FC 10 ML",51260365-27-12-14,,9
 Gentamicina,"0,30%",Ung. Oft.,Alternativa CAF Ung. Oftál. 1%,Revisar,,,,"mismo principio activo con otra dosis en planilla: Cloranfenicol 0.5 % Sol. Oftálmica y/o Gentamicina Solución oftálmica 0,03%. | Gentamicina 80 mg/2ml FA",9
 Glibenclamida,5 mg,CM,GES / PRAPS FOFAR (solo para el año 2026. Despues no corersponde tener en el arsenal de APS),Coincide,Glibenclamida 5 mg comp,GLIBENCLAMIDA 5 MG COMPRIMIDO,51142760-508-3-25,,9
@@ -255,10 +255,10 @@ Paracetamol,100 mg/ml,FR Gts.,GES,Coincide,Paracetamol 100 mg/ml Gotas,PARACETAM
 Paracetamol,125 mg,Supositorio,Alternativa Metamizol 250 mg,Coincide,Paracetamol 125 mg Supositorio,PARACETAMOL 125 MG SUPOSITORIO,51143224-217-3-86,,14
 Paracetamol,500 mg,CM,GES,Coincide,Paracetamol 500 mg comp,PARACETAMOL 500 MG COMPRIMIDO,51143222-28-547-956,,14
 Paracetamol,160 mg,CM,Alternativa 80 mg CM,Revisar,,,,mismo principio activo con otra dosis en planilla: Paracetamol 100 mg/ml Gotas | Paracetamol 125 mg Supositorio | Paracetamol 500 mg comp | Paracetamol 80 mg comp,14
-Pargeverina Clorhidrato,5 mg/ml y/o 2.5 mg/5 ml,FR Gts. y/o Sol. Oral,,Revisar,Pargeverina 5 mg / 1 ml amp || Pargeverina 5 mg/ml gotas,PARGEVERINA 5 MG/ML GOTAS ORALES FCO X 15 ML || PARGEVERINA CLORHIDRATO 5 MG/ML AM UNIDAD,51143770-335-518-1501 || 51144096-5-518-5881,dosis en base sin par: 2.5,14
+Pargeverina Clorhidrato,5 mg/ml y/o 2.5 mg/5 ml,FR Gts. y/o Sol. Oral,,Coincide,Pargeverina 5 mg / 1 ml amp || Pargeverina 5 mg/ml gotas,PARGEVERINA 5 MG/ML GOTAS ORALES FCO X 15 ML || PARGEVERINA CLORHIDRATO 5 MG/ML AM UNIDAD,51143770-335-518-1501 || 51144096-5-518-5881,"La planilla cubre solo una de las presentaciones (""y/o""): falta 2.5",14
 Paroxetina,20 mg,CM,GES,Coincide,Paroxetina 20 mg CM,PAROXETINA 20 MG COMPRIMIDO,51143233-310-3-25,,14
 Penicilina Benzatina,1.200.000 UI,FA,,Coincide,Penicilina Benzatina 1.200.000 UI FA,PENICILINA-G BENZATINA FA 1.200.000 UI,51144322-129-3-42,,14
-Penicilina sódica,1.000.000 y/o 2.000.000 UI,FA,GES,Revisar,Penicilina sódica 1.000.000 UI FA,PENICILINA-G SODICA 1.000.000 U.I IV/IM FA,51144322-128-3-81,dosis en base sin par: 2000000,14
+Penicilina sódica,1.000.000 y/o 2.000.000 UI,FA,GES,Coincide,Penicilina sódica 1.000.000 UI FA,PENICILINA-G SODICA 1.000.000 U.I IV/IM FA,51144322-128-3-81,"La planilla cubre solo una de las presentaciones (""y/o""): falta 2000000",14
 Picosulfato de sodio,"7,5 mg/ml",FR Gts.,PRAPS CPU APS,Coincide,"Picosulfato de sodio 7,5 mg/ml gotas","PICOSULFATO DE SODIO 7,5 MG/ML FC",51143258-45-609-956,,14
 Pirazinamida,500 mg,CM,Programa TBC. Abastecimiento centralizado,Coincide,Pirazinamida 500 mg comp,PIRAZINAMIDA 500 MG COMPRIMIDO,51143275-547-3-24,,14
 Piridoxina,100 mg/ml,AM,,Coincide,Piridoxina 100 mg/ml amp,PIRIDOXINA 100 MG/ML INYECTABLE,51144330-175-3-1,,14
@@ -312,7 +312,7 @@ Sulfato de Magnesio,25%,AM,En cajón de ronda PSR,Coincide,Sulfato de magnesio 2
 Suxametonio,100 mg/5 ml,AM,,Coincide,Suxametonio 100 mg/5 ml amp,SUCCINILCOLINA (SUXAMETONIO) AMP 100 MG/5 ML,51144146-164-3-1,,17
 T de Cobre,Según disponibilidad,Unidad,PM APS Salud Sexual y Reproductiva,Coincide,T de Cobre,DISPOSITIVO INTRAUTERINO (TCU),96134113-96-8431,,17
 Tenecteplase,50 mg,FA,GES,Coincide,Tenecteplase 50 mg amp,TENECTEPLASA 50 MG INYECTABLE,51143515-5-532-14,,17
-Tiamazol,10 mg y/o 5 mg,CM,Según indicación de especialidad,Revisar,Tiamazol 10 mg comp,TIAMAZOL 10 MG COMPRIMIDO,51143543-140-3-24,dosis en base sin par: 5,17
+Tiamazol,10 mg y/o 5 mg,CM,Según indicación de especialidad,Coincide,Tiamazol 10 mg comp,TIAMAZOL 10 MG COMPRIMIDO,51143543-140-3-24,"La planilla cubre solo una de las presentaciones (""y/o""): falta 5",17
 Tiamina clorhidrato,30 mg/ml,AM,,Coincide,Tiamina clorhidrato 30 mg/1 ml amp,TIAMINA 30 MG/ML INYECTABLE,51143544-414-3-1,,17
 Tibolona,"2,5 mg",CM,PM APS Salud Sexual y Reproductiva,Coincide,"Tibolona 2,5 mg comp","TIBOLONA 2,5 MG COMPRIMIDO",51143547-285-3-24,,17
 Timolol,"0,50%",Sol. Oft.,Uso exclusivo y restringido para UAPO (Programa Resolutividad),Coincide,"Dorzolamida/ Timolol 2% / 0,5% solucion oftalmica || Timolol 0,5% solución oftálmica","DORZOLAMIDA + TIMOLOL 2G/0,5G/100 ML SOL. OFT. FC 5 ML || TIMOLOL 0,5% (5 MG/ML) COLIRIO",51260529-85-276-131 || 51241115-86-12-14,,17
