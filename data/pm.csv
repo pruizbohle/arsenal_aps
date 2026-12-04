@@ -62,11 +62,23 @@ M2,Salud del adulto mayor (presbicia),Adultos mayores con presbicia pura,30% de 
 M3,Salud del adulto mayor (presbicia),Adultos mayores con presbicia pura,40% de los adultos mayores con presbicia pura; se renuevan cada 2 años.,OOTT Compra centralizada GES y no GES APS 2023-2024
 M4,Salud cardiovascular,Personas con DM2 en tratamiento con insulina,,OOTT Compra centralizada GES y no GES APS 2023-2024
 M5,Salud cardiovascular,DM2 que inician insulina o con descompensación,"Compra por cada Servicio de Salud. Se entregan a pacientes DM2 al iniciar insulina o ante descompensaciones que requieran ajustar la dosis, con indicación médica y capacitación previa para el autocontrol.",OOTT Compra centralizada GES y no GES APS 2023-2024
-M6,IRA-ERA,"SBOR, asma, EPOC, IRA baja","Se entrega 1 al año por usuario (no por evento), con recambio anual.",OOTT Compra centralizada GES y no GES APS 2023-2024
-M7,IRA-ERA,IRA baja menores de 5 años,Se entrega 1 al año por usuario (no por evento).,OOTT Compra centralizada GES y no GES APS 2023-2024
-M8,IRA-ERA,"Asma, EPOC, NAC >65 años","Se entrega 1 al año por usuario (no por evento), con recambio anual.",OOTT Compra centralizada GES y no GES APS 2023-2024
-M9,Salud sexual y reproductiva,Embarazos <14 semanas sin confirmación clínica; descartar embarazo en regulación de fecundidad,"Incluir en el cálculo a todos los centros y a SAPU, SUR y SAR.",OOTT Compra centralizada GES y no GES APS 2023-2024
-M10,"Salud oral (Sembrando Sonrisas, GES 6 años, embarazada, 60 años)",Según programa,Compra centralizada. Sembrando Sonrisas: los insumos deben estar en las comunas desde marzo.,OOTT Compra centralizada GES y no GES APS 2023-2024
-M11,"Salud oral (Sembrando Sonrisas, GES 6 años, embarazada, 60 años)",Según programa,Compra centralizada.,OOTT Compra centralizada GES y no GES APS 2023-2024
-M12,"Salud oral (Sembrando Sonrisas, GES 6 años)",Escolares y niños de 6 años,Compra centralizada.,OOTT Compra centralizada GES y no GES APS 2023-2024
-M13,"Salud oral (GES embarazada, GES 60 años)",Embarazadas y adultos mayores de 60 años,Compra centralizada; forma parte del kit de la embarazada.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M6,IRA-ERA,"SBOR, asma en menores de 15 años (menores de 5 años), IRA baja en menores de 5 años",Se entrega 1 al año por usuario (no por evento); considerar recambio anual.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M7,IRA-ERA,Asma en menores de 15 años (6 a 9 años),Se entrega 1 al año por usuario (no por evento); considerar recambio anual.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M8,IRA-ERA,"Asma en menores de 15 años (9 a 15 años), asma en 15 años y más, EPOC, NAC en mayores de 65 años",Se entrega 1 al año por usuario (no por evento); considerar recambio anual.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M9,IRA-ERA,IRA baja en menores de 5 años,Se entrega 1 al año por usuario (no por evento); considerar recambio anual.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M10,Salud sexual y reproductiva,Embarazos <14 semanas sin confirmación clínica; descartar embarazo en regulación de fecundidad,"Incluir en el cálculo a todos los centros y a SAPU, SUR y SAR.",OOTT Compra centralizada GES y no GES APS 2023-2024
+M11,Salud oral – Sembrando Sonrisas,Niños del programa,Compra centralizada; los insumos deben estar en las comunas desde marzo. Cantidad informada por MINSAL (4 por niño al año).,OOTT Compra centralizada GES y no GES APS 2023-2024
+M12,Salud oral – Sembrando Sonrisas,Niños del programa,Compra centralizada; cantidad informada por MINSAL (1 por niño).,OOTT Compra centralizada GES y no GES APS 2023-2024
+M13,GES Salud oral integral niños y niñas de 6 años,Niños y niñas de 6 años,2 por niño ingresado a la garantía.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M14,GES Salud oral integral de la persona gestante,Personas gestantes,"2 por gestante; forma parte del kit de la embarazada (cepillo, pasta e hilo).",OOTT Compra centralizada GES y no GES APS 2023-2024
+M14,GES Salud oral integral de personas de 60 años,Personas de 60 años,1 por persona.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M15,GES Salud oral integral de personas de 60 años,Personas de 60 años que usan prótesis,Cantidad informada por MINSAL.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M16,Salud oral – Sembrando Sonrisas,Niños del programa,Compra centralizada; cantidad informada por MINSAL.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M17,GES Salud oral integral niños y niñas de 6 años,Niños y niñas de 6 años,,OOTT Compra centralizada GES y no GES APS 2023-2024
+M17,GES Salud oral integral de la persona gestante,Personas gestantes,Forma parte del kit de la embarazada.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M17,GES Salud oral integral de personas de 60 años,Personas de 60 años,Pasta o gel >1.450 ppm.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M18,GES Salud oral integral de personas de 60 años,Personas de 60 años,Cantidad informada por MINSAL.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M19,Salud oral – Sembrando Sonrisas,Niños del programa,2 aplicaciones al año.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M19,GES Salud oral integral niños y niñas de 6 años,Niños y niñas de 6 años,1 aplicación.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M20,GES Salud oral integral de la persona gestante,Personas gestantes,Forma parte del kit de la embarazada.,OOTT Compra centralizada GES y no GES APS 2023-2024
+M20,GES Salud oral integral de personas de 60 años,Personas de 60 años,Seda o cinta dental.,OOTT Compra centralizada GES y no GES APS 2023-2024

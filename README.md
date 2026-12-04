@@ -38,3 +38,4 @@ En un repo público el contenido es visible para cualquiera. No incluir datos de
 - `data/base_ssasur.csv`, `data/cotejo_base.csv`, `data/cotejo_planilla.csv`: tablas extraídas de la resolución y diferencias del cotejo (automático, requiere revisión humana).
 - `data/matrona.csv`, `data/vigencia.txt`.
 - `data/pm.csv`: programa ministerial (OOTT compra centralizada GES y no GES APS 2023-2024) por `id` de medicamento; los productos PM sin fila en la resolución están en `medicamentos.csv` con origen «Programa ministerial». PDF en `docs/`.
+- `data/ges.csv`: problema(s) GES asociado(s) por `id` (numeración de la lista MINSAL de 87 problemas; los 3 nuevos de dic. 2025 sin número). Son asociaciones propuestas por principio activo/uso: validar con la guía clínica GES vigente. Generado por un script de trabajo (no incluido en el repo).

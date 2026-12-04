@@ -1,0 +1,271 @@
+id,numero,problema,nota
+B2,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
+B2,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B3,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
+B4,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
+B5,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
+B8,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B8,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B8,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B9,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B9,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B9,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B10,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B10,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B10,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B11,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B11,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B11,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B22,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B22,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B23,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B24,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B25,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B25,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B25,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B25,80,Tratamiento de erradicación del Helicobacter pylori,Asociación propuesta; validar con la guía clínica vigente
+B26,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B26,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B27,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B27,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B28,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B28,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B29,,"Cesación del consumo de tabaco (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
+B32,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B33,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
+B33,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
+B33,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B33,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B34,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
+B34,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
+B34,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B34,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B37,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B37,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B37,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
+B38,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B38,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B38,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
+B39,24,Prevención de parto prematuro,Asociación propuesta; validar con la guía clínica vigente
+B40,24,Prevención de parto prematuro,Asociación propuesta; validar con la guía clínica vigente
+B43,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B43,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
+B43,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B44,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B44,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
+B44,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B44,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B46,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
+B47,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B47,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B48,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B48,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B49,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B49,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B57,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B62,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B63,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B63,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B63,80,Tratamiento de erradicación del Helicobacter pylori,Asociación propuesta; validar con la guía clínica vigente
+B64,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B64,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B64,80,Tratamiento de erradicación del Helicobacter pylori,Asociación propuesta; validar con la guía clínica vigente
+B65,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B66,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B66,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B72,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
+B77,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
+B86,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B86,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B92,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B92,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B98,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B98,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B98,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B107,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B108,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
+B110,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B117,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B117,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
+B126,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B126,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B127,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B127,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B128,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B135,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
+B139,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B140,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B140,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B141,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
+B141,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B142,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B144,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B148,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
+B151,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B151,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
+B151,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B152,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B152,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
+B152,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B156,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B157,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B162,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B162,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B163,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B163,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B164,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B166,6,Diabetes mellitus tipo 1,Asociación propuesta; validar con la guía clínica vigente
+B166,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
+B179,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
+B181,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B181,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B182,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B182,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B183,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B183,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B186,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B186,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B187,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B187,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B188,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B188,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B191,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
+B196,76,Hipotiroidismo en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B197,76,Hipotiroidismo en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B204,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B210,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B211,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B214,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
+B215,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B220,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B221,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B222,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B224,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B225,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B228,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B233,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B240,80,Tratamiento de erradicación del Helicobacter pylori,Asociación propuesta; validar con la guía clínica vigente
+B241,80,Tratamiento de erradicación del Helicobacter pylori,Asociación propuesta; validar con la guía clínica vigente
+B246,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B246,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B247,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B247,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B248,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B251,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B251,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B251,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B251,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B251,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B252,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B252,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B252,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B252,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B252,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B253,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B253,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B253,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B253,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B253,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B254,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B254,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B254,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B254,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B254,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B255,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B255,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B255,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B255,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B255,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+B257,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B268,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
+B269,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
+B270,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
+B270,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B270,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B271,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
+B271,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B271,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B272,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
+B272,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B272,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B278,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B279,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B282,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
+B282,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B283,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
+B283,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
+B283,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B293,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B293,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
+B293,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B294,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B294,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
+B294,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B300,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+B300,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+B300,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
+B300,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B300,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B305,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B317,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B317,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B318,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B318,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B319,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B319,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B320,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B320,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B321,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B321,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B322,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+B322,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+B323,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B324,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B325,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
+B329,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+B331,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+B331,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+P69,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
+P134,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+P134,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+P158,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+P158,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
+P158,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+P173,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+P173,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
+P173,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+P173,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+P175,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+P178,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
+P208,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
+P222,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+P236,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
+P276,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+P276,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+P276,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+P276,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
+P276,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
+P315,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
+P315,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
+P315,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+P321,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+M0,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
+M6,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+M6,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+M7,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+M8,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
+M8,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
+M8,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
+M8,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
+M9,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
+M13,23,Salud oral integral para niños y niñas de 6 años,Asociación propuesta; validar con la guía clínica vigente
+M14,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
+M14,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
+M15,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
+M17,23,Salud oral integral para niños y niñas de 6 años,Asociación propuesta; validar con la guía clínica vigente
+M17,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
+M17,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
+M18,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
+M19,23,Salud oral integral para niños y niñas de 6 años,Asociación propuesta; validar con la guía clínica vigente
+M20,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
+M20,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente

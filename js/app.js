@@ -23,7 +23,7 @@ let ARS=[],ATB=[],MAT=[],PROT=[];
 async function load(url){const r=await fetch(url);if(!r.ok)throw new Error(url);return parseCSV(await r.text())}
 const isAtb=m=>/antibacter|antimicrob/i.test(m.clasificacion)||/PROA/i.test(m.observacion||'');
 
-let COM={},PMD={},CT0=[],CP0=[];
+let COM={},PMD={},GSD={},CT0=[],CP0=[];
 const fdate=d=>{const [y,mo,dd]=d.split('-');return `${dd}-${mo}-${y}`};
 const mark=v=>/√|✓|x/i.test(v||'');
 const LOCS=[['dsm','CESFAM','DSM y Centros de Salud (CESFAM)'],['sar','SAR','Servicio de Alta Resolutividad'],['sapu','SAPU','Servicio de Atención Primaria de Urgencia'],['sur','SUR','Servicio de Urgencia Rural']];
@@ -36,6 +36,11 @@ function pmBlock(m){
   const l=PMD[m.id];
   if(!l||!l.length)return '';
   return `<div class="pm"><span class="lbl">Programa ministerial</span>${l.map(p=>`<p><strong>${esc(p.programa)}</strong>${p.cobertura?` · ${esc(p.cobertura)}`:''}${p.nota?`<br>${esc(p.nota)}`:''}</p>`).join('')}<p class="src">Fuente: ${esc(l[0].fuente)}</p></div>`;
+}
+function gesBlock(m){
+  const l=GSD[m.id];
+  if(!l||!l.length)return '';
+  return `<div class="ges"><span class="lbl">GES asociado</span>${l.map(g=>`<span class="gtag">${g.numero?'GES '+esc(g.numero)+' · ':''}${esc(g.problema)}</span>`).join('')}<p class="src">Asociación propuesta según la lista de problemas GES de MINSAL; validar con la guía clínica vigente.</p></div>`;
 }
 function proaLinks(m){
   if(!isAtb(m))return '';
@@ -65,6 +70,7 @@ function card(m){
     ${pmo?'':dBlock}
     ${res&&m.observacion?`<p class="note"><span class="lbl">Uso restringido / observación (resolución)</span><br>${esc(m.observacion)}</p>`:''}
     ${m.cotejo==='Revisar'&&m.cotejo_detalle&&desc.length?`<p class="desc"><span class="lbl">Revisar</span> ${esc(m.cotejo_detalle)}</p>`:''}
+    ${gesBlock(m)}
     ${pmBlock(m)}
     ${proaLinks(m)}
     ${comite(m)}
@@ -72,15 +78,16 @@ function card(m){
 }
 function renderArsenal(){
   const q=norm($('#q').value),es=$('#f-est').value,st=$('#f-estado').value;
-  const reg=$('#c-reg').checked,al=$('#c-alerta').checked,cp=$('#c-carro').checked,pmc=$('#c-pm').checked;
+  const reg=$('#c-reg').checked,al=$('#c-alerta').checked,cp=$('#c-carro').checked,pmc=$('#c-pm').checked,gc=$('#c-ges').checked;
   const out=ARS.filter(m=>{
-    if(st==='' ? m.origen!=='Resolución' : m.cotejo!==st)return false;
+    if(st===''){if(m.origen!=='Resolución'&&!(pmc&&m.origen==='Programa ministerial'))return false}else if(m.cotejo!==st)return false;
     if(es&&!mark(m[es]))return false;
     if(reg&&!m.observacion)return false;
     if(al&&!m.alerta)return false;
     if(cp&&!m.carro_paro)return false;
     if(pmc&&!PMD[m.id])return false;
-    return !q||norm(Object.values(m).join(' ')+' '+(COM[m.id]||[]).map(c=>c.nota).join(' ')+' '+(PMD[m.id]||[]).map(p=>p.programa+' '+p.cobertura+' '+p.nota).join(' ')).includes(q);
+    if(gc&&!GSD[m.id])return false;
+    return !q||norm(Object.values(m).join(' ')+' '+(COM[m.id]||[]).map(c=>c.nota).join(' ')+' '+(PMD[m.id]||[]).map(p=>p.programa+' '+p.cobertura+' '+p.nota).join(' ')+' '+(GSD[m.id]||[]).map(g=>'ges '+g.numero+' '+g.problema).join(' ')).includes(q);
   });
   $('#count').textContent=`${out.length} de ${ARS.filter(m=>st===''?m.origen==='Resolución':true).length} registros`;
   $('#list').innerHTML=out.length?out.map(card).join(''):'<p class="empty">Sin resultados.</p>';
@@ -111,7 +118,7 @@ function view(v){
   ['arsenal','atb','mat','cot','info'].forEach(x=>$('#view-'+x).hidden=x!==v);
 }
 document.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>view(b.dataset.view));
-['q','f-est','f-estado','c-reg','c-alerta','c-carro','c-pm'].forEach(id=>$('#'+id).addEventListener('input',renderArsenal));
+['q','f-est','f-estado','c-reg','c-alerta','c-carro','c-pm','c-ges'].forEach(id=>$('#'+id).addEventListener('input',renderArsenal));
 $('#q-atb').addEventListener('input',renderAtb);
 document.addEventListener('click',e=>{
   const b=e.target.closest('.copy'); if(!b)return;
@@ -120,8 +127,9 @@ document.addEventListener('click',e=>{
 
 (async()=>{
   try{
-    let CT,CP,BS,PMR;
-    [ARS,PROT,MAT,CT,CP,BS,PMR]=await Promise.all([load('data/medicamentos.csv'),load('data/protocolos_atb.csv'),load('data/matrona.csv'),load('data/cotejo_base.csv'),load('data/cotejo_planilla.csv'),load('data/comite.csv'),load('data/pm.csv')]);
+    let CT,CP,BS,PMR,GSR;
+    [ARS,PROT,MAT,CT,CP,BS,PMR,GSR]=await Promise.all([load('data/medicamentos.csv'),load('data/protocolos_atb.csv'),load('data/matrona.csv'),load('data/cotejo_base.csv'),load('data/cotejo_planilla.csv'),load('data/comite.csv'),load('data/pm.csv'),load('data/ges.csv')]);
+    GSR.forEach(g=>{(GSD[g.id]=GSD[g.id]||[]).push(g)});
     PMR.forEach(p=>{(PMD[p.id]=PMD[p.id]||[]).push(p)});
     BS.forEach(c=>{(COM[c.id]=COM[c.id]||[]).push(c)});
     CT0=CT;CP0=CP;renderCotejo(CT,CP);
