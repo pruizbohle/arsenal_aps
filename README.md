@@ -5,7 +5,7 @@ Base: Arsenal Farmacológico APS 2026-2028 del Servicio de Salud Araucanía Sur 
 
 ## Qué muestra
 - **Medicamentos:** nombre, dosis y forma según la resolución, descriptor SSASUR (copiable), cotejo con la base de la resolución, acuerdos del Comité de Farmacia con N° y fecha de acta, clasificación, dónde se usa (CESFAM/SAR/SAPU/SUR según la resolución; carro de paro según planilla), uso restringido (observación de la resolución), enlaces a protocolos PROA, alerta ⚠️ y código SSASUR.
-- **Antibióticos:** antibacterianos del arsenal y espacio para los protocolos PROA (`data/protocolos_atb.csv`).
+- **Antibióticos:** antibacterianos del arsenal y espacio para los protocolos PROA (`data/proa.csv`).
 - **Matronas:** fármacos que puede prescribir el/la matrón/a (Ord. N°1810, 28-06-2024).
 - **Información:** objetivos, cómo leer la página, vigencia y fuentes.
 
@@ -13,7 +13,7 @@ Base: Arsenal Farmacológico APS 2026-2028 del Servicio de Salud Araucanía Sur 
 | Archivo | Contenido |
 |---|---|
 | `data/arsenal.csv` | `principio_activo, clasificacion, uso, carro_paro, uso_regulado, nombre_ssasur, codigo_ssasur, estado, razon, nota, alerta, insumo, base_ssasur, cotejo` (los descriptores RAYEN están en desuso y se eliminaron) |
-| `data/protocolos_atb.csv` | `titulo, condicion, resumen, enlace` |
+| `data/proa.csv` | `protocolo, titulo_protocolo, enlace, situacion, poblacion, linea, medicamento, esquema, nota` |
 | `data/matrona.csv` | `ambito, medicamentos_autorizados, condiciones` |
 | `data/vigencia.txt` | texto de vigencia (una línea por párrafo) |
 
@@ -34,7 +34,7 @@ En un repo público el contenido es visible para cualquiera. No incluir datos de
 ## Estructura de datos (la resolución SSASUR es la base)
 - `data/medicamentos.csv`: una fila por cada fila de la Res. Ex. CP 24861 (nombre, dosis, forma, columnas CESFAM/SAR/SAPU/SUR, observación = uso restringido), más el descriptor SSASUR cotejado de la planilla y las filas «Solo planilla».
 - `data/comite.csv`: acuerdos del Comité de Farmacia por `id` de medicamento, con N° y fecha de acta.
-- `data/protocolos_atb.csv` + `docs/`: protocolos PROA (resúmenes y PDF).
+- `data/proa.csv` + `docs/`: protocolos PROA por situación, población y línea (transcritos de los PDF).
 - `data/base_ssasur.csv`, `data/cotejo_base.csv`, `data/cotejo_planilla.csv`: tablas extraídas de la resolución y diferencias del cotejo (automático, requiere revisión humana).
 - `data/matrona.csv`, `data/vigencia.txt`.
 - `data/pm.csv`: programa ministerial (OOTT compra centralizada GES y no GES APS 2023-2024) por `id` de medicamento; los productos PM sin fila en la resolución están en `medicamentos.csv` con origen «Programa ministerial». PDF en `docs/`.

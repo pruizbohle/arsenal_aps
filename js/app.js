@@ -37,6 +37,11 @@ function pmBlock(m){
   if(!l||!l.length)return '';
   return `<div class="pm"><span class="lbl">Programa ministerial</span>${l.map(p=>`<p><strong>${esc(p.programa)}</strong>${p.cobertura?` · ${esc(p.cobertura)}`:''}${p.nota?`<br>${esc(p.nota)}`:''}</p>`).join('')}<p class="src">Fuente: ${esc(l[0].fuente)}</p></div>`;
 }
+function gesMark(m){
+  const l=GSD[m.id]||[];const nums=[...new Set(l.map(g=>g.numero).filter(Boolean))];
+  if(!l.length&&!/GES/.test(m.observacion||''))return '';
+  return `<p class="gesline">(GES${nums.length?' '+nums.join(' · '):''})</p>`;
+}
 function gesBlock(m){
   const l=GSD[m.id];
   if(!l||!l.length)return '';
@@ -44,11 +49,17 @@ function gesBlock(m){
 }
 function proaLinks(m){
   if(!isAtb(m))return '';
-  const st=norm(m.principio_activo).split(/[\s\/,+]+/).find(w=>w.length>=6);
-  if(!st)return '';
-  const hits=PROT.filter(p=>norm(p.resumen+' '+p.titulo).includes(st));
+  const toks=norm(m.principio_activo).split(/[^a-z0-9]+/).filter(w=>w.length>=6&&!/^(clavul|solucion|inyect|comprim)/.test(w));
+  if(!toks.length)return '';
+  const clav=toks.some(t=>t.startsWith('clavu'))||/clavul/.test(norm(m.principio_activo));
+  const hits=[];const seen=new Set();
+  PROT.forEach(p=>{
+    const mn=norm(p.medicamento).replace('cotrimoxazol','sulfametoxazol trimetoprima');
+    if(!toks.every(t=>mn.includes(t))||(/clavul/.test(mn)!==clav))return;
+    const k=p.protocolo+'|'+p.situacion;if(seen.has(k))return;seen.add(k);hits.push(p);
+  });
   if(!hits.length)return '<p class="desc"><span class="lbl">Protocolo PROA</span> Sin protocolo cargado para este antibiótico.</p>';
-  return `<p class="desc"><span class="lbl">Protocolos PROA</span> ${hits.map(p=>`<a class="proa" href="${esc(p.enlace)}" target="_blank" rel="noopener">${esc(p.titulo)}</a>`).join(' ')}</p>`;
+  return `<p class="desc"><span class="lbl">Protocolos PROA</span> ${hits.map(p=>`<a class="proa" href="${esc(p.enlace)}" target="_blank" rel="noopener">${esc(p.protocolo)} · ${esc(p.situacion)}</a>`).join(' ')}</p>`;
 }
 function card(m){
   const res=m.origen==='Resolución',pmo=m.origen==='Programa ministerial';
@@ -59,6 +70,7 @@ function card(m){
     :`<div class="dss none"><span class="lbl">Descriptor SSASUR</span>Sin descriptor vigente en la planilla${m.cotejo_detalle?` · ${esc(m.cotejo_detalle)}`:''}</div>`;
   return `<article class="card ${res?'':'off'}">
     <h3>${esc(m.nombre)}</h3>
+    ${gesMark(m)}
     <div class="meta">
       ${m.alerta?'<span class="tag warn">⚠️ Alerta</span>':''}
       ${res&&m.observacion?'<span class="tag restr">Uso regulado</span>':''}
@@ -106,12 +118,15 @@ function renderAtb(){
   $('#list-atb').innerHTML=out.length?out.map(card).join(''):'<p class="empty">Sin resultados.</p>';
 }
 function renderProt(){
-  $('#atb-protocolos').innerHTML='<h2>Protocolos de prescripción</h2>'+(PROT.length
-    ? PROT.map(p=>`<div class="proto"><strong>${esc(p.titulo)}</strong>${p.condicion?` <span class="tag">${esc(p.condicion)}</span>`:''}${p.resumen?`<p>${esc(p.resumen)}</p>`:''}${p.enlace?`<p><a href="${esc(p.enlace)}" target="_blank" rel="noopener">Abrir protocolo</a></p>`:''}</div>`).join('')
-    : '<p>Aún no hay protocolos cargados. Mientras tanto, los antibióticos marcados <span class="tag restr">Uso regulado</span> están <strong>regulados por protocolo PROA</strong> según la planilla del arsenal.</p>');
+  const q=norm(($('#q-proa')||{}).value||'');
+  const rows=PROT.filter(r=>!q||norm(Object.values(r).join(' ')).includes(q));
+  if(!rows.length){$('#atb-protocolos').innerHTML='<p class="empty">Sin resultados.</p>';return}
+  const byP=new Map();
+  rows.forEach(r=>{if(!byP.has(r.protocolo))byP.set(r.protocolo,{t:r.titulo_protocolo,u:r.enlace,s:new Map()});const P=byP.get(r.protocolo);if(!P.s.has(r.situacion))P.s.set(r.situacion,[]);P.s.get(r.situacion).push(r)});
+  $('#atb-protocolos').innerHTML=[...byP].map(([k,P])=>`<div class="pr"><h3>${esc(k)} · ${esc(P.t)}</h3><a href="${esc(P.u)}" target="_blank" rel="noopener">Abrir protocolo (PDF)</a></div>`+[...P.s].map(([sit,L])=>`<div class="sit"><h4>${esc(sit)}</h4><table><thead><tr><th>Población</th><th>Línea</th><th>Medicamento</th><th>Esquema</th></tr></thead><tbody>${L.map(r=>`<tr class="${r.linea==='Derivar'?'der':(r.linea==='No usar antibiótico'?'noatb':'')}"><td>${esc(r.poblacion)}</td><td class="lin">${esc(r.linea)}</td><td class="med">${esc(r.medicamento)}</td><td>${esc(r.esquema)}${r.nota?`<span class="nt">${esc(r.nota)}</span>`:''}</td></tr>`).join('')}</tbody></table></div>`).join('')).join('');
 }
 function renderMat(){
-  $('#list-mat').innerHTML=MAT.map(m=>`<article class="card"><h3>${esc(m.ambito)}</h3><p class="desc">${esc(m.medicamentos_autorizados)}</p>${m.condiciones?`<p class="note">${esc(m.condiciones)}</p>`:''}</article>`).join('');
+  $('#list-mat').innerHTML=MAT.map(m=>`<article class="card"><h3>${esc(m.ambito)}</h3>${m.medicamentos_autorizados?`<p class="desc">${esc(m.medicamentos_autorizados)}</p>`:''}${m.condiciones?`<p class="note">${esc(m.condiciones)}</p>`:''}</article>`).join('');
 }
 function view(v){
   document.querySelectorAll('[role=tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.view===v));
@@ -119,7 +134,7 @@ function view(v){
 }
 document.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>view(b.dataset.view));
 ['q','f-est','f-estado','c-reg','c-alerta','c-carro','c-pm','c-ges'].forEach(id=>$('#'+id).addEventListener('input',renderArsenal));
-$('#q-atb').addEventListener('input',renderAtb);
+$('#q-atb').addEventListener('input',renderAtb);$('#q-proa').addEventListener('input',renderProt);
 document.addEventListener('click',e=>{
   const b=e.target.closest('.copy'); if(!b)return;
   navigator.clipboard.writeText(b.dataset.copy).then(()=>{b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1200)}).catch(()=>{});
@@ -128,7 +143,7 @@ document.addEventListener('click',e=>{
 (async()=>{
   try{
     let CT,CP,BS,PMR,GSR;
-    [ARS,PROT,MAT,CT,CP,BS,PMR,GSR]=await Promise.all([load('data/medicamentos.csv'),load('data/protocolos_atb.csv'),load('data/matrona.csv'),load('data/cotejo_base.csv'),load('data/cotejo_planilla.csv'),load('data/comite.csv'),load('data/pm.csv'),load('data/ges.csv')]);
+    [ARS,PROT,MAT,CT,CP,BS,PMR,GSR]=await Promise.all([load('data/medicamentos.csv'),load('data/proa.csv'),load('data/matrona.csv'),load('data/cotejo_base.csv'),load('data/cotejo_planilla.csv'),load('data/comite.csv'),load('data/pm.csv'),load('data/ges.csv')]);
     GSR.forEach(g=>{(GSD[g.id]=GSD[g.id]||[]).push(g)});
     PMR.forEach(p=>{(PMD[p.id]=PMD[p.id]||[]).push(p)});
     BS.forEach(c=>{(COM[c.id]=COM[c.id]||[]).push(c)});
