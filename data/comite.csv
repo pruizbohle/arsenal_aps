@@ -11,34 +11,26 @@ B34,20,2025-08-21,"Se incorporó como 40 mg y/o 80 mg; el subcomité (Acta N°11
 B37,3,2024-03-13,"Restringida a exacerbación de EPOC, neumonía atípica y NAC resistente a betalactámicos, según guías MINSAL."
 B37,6,2024-07-22,"Odontología: SOLO para gingivitis aguda o ulceronecrotizante aguda; 1 g al día por 3 días, según guía clínica de urgencias odontológicas ambulatorias."
 P36,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-P37,25,2026-04-17,GES 90 (cese del tabaco): requiere protocolo de uso y seguimiento del equipo clínico; se analiza restringirla a prescripción presencial (no telemedicina).
+B29,25,2026-04-17,GES 90 (cese del tabaco): requiere protocolo de uso y seguimiento del equipo clínico; se analiza restringirla a prescripción presencial (no telemedicina).
 B56,29,2026-08-05,"Revisión PROA por equipos. Uso SAR/SAPU/SUR, en unidades de no urgencia más de 48-72 horas (redacción tal como figura en el acta; confirmar el alcance con el comité)."
 B59,6,2024-07-22,"Odontología: SOLO para bloqueo articular (luxación del maxilar), 5 mg en la noche, máximo 14 días, en adultos."
 B59,17,2025-06-26,Se amplía su uso a SAR/SAPU/SUR.
-B77,6,2024-07-22,Colutorio para embarazadas: su uso excepcional se consulta siempre con la jefatura de farmacia.
+P75,6,2024-07-22,Colutorio para embarazadas: su uso excepcional se consulta siempre con la jefatura de farmacia.
 B78,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B78,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-P81,11,2025-05-07,"No se continúa comprando. El stock disponible se prescribe SOLO a apoderados/cuidadores/padres de usuarios del PRAPS, como morbilidad uso SOS (1 tratamiento por centro)."
-P81,27,2026-04-27,Saldo de canasta 2024: se sugiere liberar para pacientes de CESFAM; el criterio se definirá en el subcomité.
-P81,29,2026-08-05,"Coadyuvante en inicio de tratamiento de salud mental, máximo 1 mes (30 comp), en receta de morbilidad. Hasta agotar stock (quedaban ~3.210). Se pedirá V°B° a la encargada del convenio."
-P85,29,2026-08-05,"Priorización de uso: indicar solo en pacientes con diagnóstico de anemia, neuropatía, gastrostomizados o déficit de vitamina B12."
-B106,20,2025-08-21,"Dapagliflozina 10 mg: la entrega el SSAS vía PRAPS Continuidad de los Cuidados; no la adquiere el DSM. Criterios: DM2 con ERC G3 (3a y 3b), ERC G4 o insuficiencia cardíaca grado C (≥20 años, desde 06-08-2025). Indicación por cédula de Diabetología (Hospital Digital); receta en RAYEN; atención farmacéutica. Empagliflozina 10 mg: uso restringido a indicación de cédula de Nefrología de HD y contrarreferidos de esa especialidad."
+B85,29,2026-08-05,"Priorización de uso: indicar solo en pacientes con diagnóstico de anemia, neuropatía, gastrostomizados o déficit de vitamina B12."
+P87,20,2025-08-21,"Dapagliflozina 10 mg: la entrega el SSAS vía PRAPS Continuidad de los Cuidados; no la adquiere el DSM. Criterios: DM2 con ERC G3 (3a y 3b), ERC G4 o insuficiencia cardíaca grado C (≥20 años, desde 06-08-2025). Indicación por cédula de Diabetología (Hospital Digital); receta en RAYEN; atención farmacéutica. Empagliflozina 10 mg: uso restringido a indicación de cédula de Nefrología de HD y contrarreferidos de esa especialidad."
 B87,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B88,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B87,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B88,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-B91,11,2025-05-07,Se incorpora como analgésico tópico (30 a 60 g); Droguería gestiona la compra por intermediación CENABAST.
-B92,11,2025-05-07,Se incorpora como analgésico tópico (30 a 60 g); Droguería gestiona la compra por intermediación CENABAST.
-B93,11,2025-05-07,Se incorpora como analgésico tópico (30 a 60 g); Droguería gestiona la compra por intermediación CENABAST.
-B91,21,2025-09-10,"Analgésico tópico que reemplaza al salicilato de metilo, según la guía clínica de artrosis."
-B92,21,2025-09-10,"Analgésico tópico que reemplaza al salicilato de metilo, según la guía clínica de artrosis."
-B93,21,2025-09-10,"Analgésico tópico que reemplaza al salicilato de metilo, según la guía clínica de artrosis."
+P97,11,2025-05-07,Se incorpora como analgésico tópico (30 a 60 g); Droguería gestiona la compra por intermediación CENABAST.
+P97,21,2025-09-10,"Analgésico tópico que reemplaza al salicilato de metilo, según la guía clínica de artrosis."
 B99,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-B100,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B105,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B106,20,2025-08-21,"Dapagliflozina 10 mg: la entrega el SSAS vía PRAPS Continuidad de los Cuidados; no la adquiere el DSM. Criterios: DM2 con ERC G3 (3a y 3b), ERC G4 o insuficiencia cardíaca grado C (≥20 años, desde 06-08-2025). Indicación por cédula de Diabetología (Hospital Digital); receta en RAYEN; atención farmacéutica. Empagliflozina 10 mg: uso restringido a indicación de cédula de Nefrología de HD y contrarreferidos de esa especialidad."
-B132,17,2025-06-26,Canasta CPU: se amplía su uso a SAR y PADI CPU.
-B132,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
+P111,17,2025-06-26,Canasta CPU: se amplía su uso a SAR y PADI CPU.
+P111,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B111,13,2025-05-29,"Urgencia obstétrica de postas (Ord. N°1161): no está en CENABAST; se gestiona la compra (Oxitocina 10 UI/ml, Ergometrina 0,2 mg/ml, Labetalol 5 mg/ml)."
 B113,7,2024-09-27,"GES 34 depresión >15 años (psicosis, alto riesgo suicida o refractariedad en fase aguda); NO es tratamiento de primera línea. Puede indicarse por psiquiatra en consultoría de salud mental."
 B113,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
@@ -56,7 +48,6 @@ B176,17,2025-06-26,Canasta CPU: el que corresponde es el de 10 mg; revisar con D
 B176,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B175,17,2025-06-26,Canasta CPU: el que corresponde es el de 10 mg; revisar con Droguería.
 B175,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-P194,13,2025-05-29,"Urgencia obstétrica de postas (Ord. N°1161): no está en CENABAST; se gestiona la compra (Oxitocina 10 UI/ml, Ergometrina 0,2 mg/ml, Labetalol 5 mg/ml)."
 B179,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B198,5,2024-06-12,Frascos multidosis de 20 ml: las matronas usan 3 ml por implanon y el frasco rinde para 6 usuarias; coordinar inserciones y traspasar el frasco a urgencia. Alternativas: lidocaína CENABAST o 1%.
 B199,5,2024-06-12,Frascos multidosis de 20 ml: las matronas usan 3 ml por implanon y el frasco rinde para 6 usuarias; coordinar inserciones y traspasar el frasco a urgencia. Alternativas: lidocaína CENABAST o 1%.
@@ -81,12 +72,8 @@ P239,7,2024-09-27,Verificar en cada centro qué presentación (10 mg o 20 mg LP)
 P239,11,2025-05-07,"Se prioriza su compra en el PRAPS AIDIA (solo algunas marcas se pueden fraccionar sin perder la liberación prolongada). Prescribe el médico del PRAPS por 1 mes, anotando «PRAPS AIDIA» en observaciones; los meses siguientes, en el centro de origen."
 P239,27,2026-04-27,Liberado para pacientes del CESFAM por sobre stock; compras mínimas en 2026. Objetivo: ningún paciente con 20 mg LP desde enero 2027 (traslape a 10 mg convencional).
 P239,29,2026-08-05,"Sobre stock de PRAPS AIDIA; ya no es parte de la canasta. Disponible solo por sobre stock; no se elimina para 2027. No deben existir nuevas prescripciones: traslapar a metilfenidato 10 mg; si hay mala compensación, derivar a nivel secundario."
-B100,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B217,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B218,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-B219,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-B100,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-B217,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B219,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B223,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B223,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
@@ -104,7 +91,6 @@ B243,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, 
 B242,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B243,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B242,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-P272,13,2025-05-29,"Urgencia obstétrica de postas (Ord. N°1161): no está en CENABAST; se gestiona la compra (Oxitocina 10 UI/ml, Ergometrina 0,2 mg/ml, Labetalol 5 mg/ml)."
 B260,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B265,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B266,17,2025-06-26,"No se autoriza su prescripción por matrona, porque ya no hay vitamina D sola. Pendiente: solicitud formal de vitamina D gotas (programa infantil) o aclaración por ordinario al SSAS."
@@ -112,20 +98,13 @@ B273,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, 
 B282,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B293,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B294,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-B293,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-B294,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-B293,27,2026-04-27,AIDIA 2026: parte de la canasta. Prescripción solo por el médico del PRAPS: la lista de espera se canaliza con el referente TEA; no se autoriza que la indique un médico de CESFAM.
 B294,27,2026-04-27,AIDIA 2026: parte de la canasta. Prescripción solo por el médico del PRAPS: la lista de espera se canaliza con el referente TEA; no se autoriza que la indique un médico de CESFAM.
 B305,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B6,12,2025-05-13,Salió de la canasta CPU 2025; el stock se ofrece a la red.
 P330,3,2024-03-13,Se ingresó con restricción: con interconsulta realizada o indicación de especialista.
 P330,7,2024-09-27,"Restricción: solo diagnóstico de HPB; iniciar tratamiento solo con interconsulta realizada (la HPB, GES 35, no pertenece a APS). Revisar y cerrar interconsultas pendientes."
-B318,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-B319,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B321,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B318,4,2024-05-10,"Se amplía el uso a otras artrosis, como complemento del GES/PM Artrosis cuando lo sugerido por OOTT no basta, si hay contraindicación de AINE o dolor de difícil manejo sin otra opción (ej. espolón calcáneo)."
-B319,4,2024-05-10,"Se amplía el uso a otras artrosis, como complemento del GES/PM Artrosis cuando lo sugerido por OOTT no basta, si hay contraindicación de AINE o dolor de difícil manejo sin otra opción (ej. espolón calcáneo)."
-B321,4,2024-05-10,"Se amplía el uso a otras artrosis, como complemento del GES/PM Artrosis cuando lo sugerido por OOTT no basta, si hay contraindicación de AINE o dolor de difícil manejo sin otra opción (ej. espolón calcáneo)."
 B322,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
 B320,4,2024-05-10,"Se amplía el uso a otras artrosis, como complemento del GES/PM Artrosis cuando lo sugerido por OOTT no basta, si hay contraindicación de AINE o dolor de difícil manejo sin otra opción (ej. espolón calcáneo)."
 B324,29,2026-08-05,"Aumento de demanda, difícil de programar. Stock limitado por incumplimiento de CENABAST; se compró por licitación a casi 4 veces el costo. Hay trazodona 100 mg fraccionable hasta enero 2027. Seguimiento de prescripción en demencia y CPU."
@@ -134,4 +113,4 @@ B332,9,2024-12-11,"Solicitud de incorporación para mayores de 65 años sin ERC,
 B332,17,2025-06-26,Se amplía el uso a diabetes con ERC (VFG <60) y pacientes menores de 65 años.
 B332,28,2026-06-25,Fármaco trazador de la canasta cardiovascular PM. Uso según Vía Clínica DM2: segundo paso del tratamiento; primer paso en DM2 con ERC etapa 4. Varios centros llegaron a stock 0 por incumplimiento de entrega de CENABAST; se capacitará en la vía clínica.
 B333,26,2026-04-21,"Canasta CPU 2026 (convenio Cuidados Paliativos Universales, Ord. N°752 marzo 2026). Se mantiene stock de toda la canasta; las compras se concentran en los de mayor uso."
-B6,17,2025-06-26,"Eliminado del arsenal SSASUR 2025; el comité local lo mantiene, sin restricción."
+P360,17,2025-06-26,"Eliminado del arsenal SSASUR 2025; el comité local lo mantiene, sin restricción."

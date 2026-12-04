@@ -44,36 +44,30 @@ function card(m){
   const res=m.origen==='Resolución';
   const locs=LOCS.filter(([k])=>mark(m[k]));
   const cp=split(m.carro_paro);
-  const desc=(m.descriptor_ssasur||'').split(' || ').filter(Boolean);
-  const nom=(m.nombre_ssasur||'').split(' || ');
-  const cod=(m.codigo_ssasur||'').split(' || ');
-  const dBlock=desc.length?desc.map((d,i)=>`<div class="dss"><span class="lbl">Descriptor SSASUR</span><strong>${esc(d)}</strong>${cod[i]?` <code>${esc(cod[i])}</code>`:''} <button class="copy" data-copy="${esc(d)}" type="button">Copiar</button>${nom[i]&&nom[i]!==d?`<div class="sub2">Nombre en catálogo: ${esc(nom[i])}</div>`:''}</div>`).join('')
-    :`<div class="dss none"><span class="lbl">Descriptor SSASUR</span>Sin descriptor equivalente en la planilla${m.cotejo_detalle?` · ${esc(m.cotejo_detalle)}`:''}</div>`;
+  const desc=m.nombre_ssasur?[m.nombre_ssasur]:[];
+  const dBlock=m.nombre_ssasur?`<div class="dss"><span class="lbl">Descriptor SSASUR</span><strong>${esc(m.nombre_ssasur)}</strong>${m.codigo_ssasur?` <code>${esc(m.codigo_ssasur)}</code>`:''} <button class="copy" data-copy="${esc(m.nombre_ssasur)}" type="button">Copiar</button></div>`
+    :`<div class="dss none"><span class="lbl">Descriptor SSASUR</span>Sin descriptor vigente en la planilla${m.cotejo_detalle?` · ${esc(m.cotejo_detalle)}`:''}</div>`;
   return `<article class="card ${res?'':'off'}">
     <h3>${esc(m.nombre)}</h3>
     <div class="meta">
-      ${m.clasificacion?`<span class="tag">${esc(m.clasificacion)}</span>`:''}
       ${m.alerta?'<span class="tag warn">⚠️ Alerta</span>':''}
       ${res&&m.observacion?'<span class="tag restr">Uso regulado</span>':''}
       ${res&&m.cotejo!=='Coincide'?`<span class="tag warn">Cotejo: ${esc(m.cotejo)}</span>`:''}
       ${!res?'<span class="tag off">No figura en la resolución</span>':''}
-      ${m.estado_sistema&&m.estado_sistema!=='Vigente'?`<span class="tag off">Sistema: ${esc(m.estado_sistema)}</span>`:''}
     </div>
     ${locs.length||cp.length?`<p class="where">${locs.map(([k,n,t])=>`<span class="loc" title="${esc(t)}">${n}${k==='dsm'?' <span class="info" tabindex="0" aria-label="DSM y Centros de Salud">ⓘ</span>':''}</span>`).join('')}${cp.length?`<span class="loc cp">Carro de paro: ${esc(cp.join(', '))}</span>`:''}</p>`:''}
     ${dBlock}
     ${res&&m.observacion?`<p class="note"><span class="lbl">Uso restringido / observación (resolución)</span><br>${esc(m.observacion)}</p>`:''}
     ${m.cotejo==='Revisar'&&m.cotejo_detalle&&desc.length?`<p class="desc"><span class="lbl">Revisar</span> ${esc(m.cotejo_detalle)}</p>`:''}
-    ${m.nota_planilla?`<p class="desc"><span class="lbl">Nota planilla</span> ${esc(m.nota_planilla)}</p>`:''}
     ${proaLinks(m)}
     ${comite(m)}
   </article>`;
 }
 function renderArsenal(){
-  const q=norm($('#q').value),cl=$('#f-clas').value,es=$('#f-est').value,st=$('#f-estado').value;
+  const q=norm($('#q').value),es=$('#f-est').value,st=$('#f-estado').value;
   const reg=$('#c-reg').checked,al=$('#c-alerta').checked,cp=$('#c-carro').checked;
   const out=ARS.filter(m=>{
     if(st==='' ? m.origen!=='Resolución' : m.cotejo!==st)return false;
-    if(cl&&m.clasificacion!==cl)return false;
     if(es&&!mark(m[es]))return false;
     if(reg&&!m.observacion)return false;
     if(al&&!m.alerta)return false;
@@ -87,9 +81,9 @@ function renderCotejo(ct,cp){
   const q=norm($('#q-cot').value),f=$('#f-cot').value;
   const A=ct.filter(r=>(!f||r.estado===f)&&(!q||norm(Object.values(r).join(' ')).includes(q)));
   const B=cp.filter(r=>!f||f==='Solo en planilla').filter(r=>!q||norm(Object.values(r).join(' ')).includes(q));
-  $('#cot-count').textContent=`${A.length} filas de la base (resolución) · ${B.length} filas solo en planilla`;
-  $('#list-cot').innerHTML=A.map(r=>`<article class="card ${r.estado==='Coincide'?'':'off'}"><h3>${esc(r.base_principio_activo)} ${esc(r.base_dosis)} ${esc(r.base_forma)}</h3><div class="meta"><span class="tag ${r.estado==='Coincide'?'':'warn'}">${esc(r.estado)}</span></div>${r.descriptor_planilla?`<p class="desc"><span class="lbl">Descriptor SSASUR (planilla)</span> ${esc(r.descriptor_planilla)}</p>`:''}${r.nombre_catalogo_ssasur?`<p class="ss"><span class="lbl">Nombre SSASUR</span> ${esc(r.nombre_catalogo_ssasur)} · <code>${esc(r.codigos)}</code></p>`:''}${r.detalle?`<p class="note">${esc(r.detalle)}</p>`:''}${r.base_observacion?`<p class="desc"><span class="lbl">Obs. base</span> ${esc(r.base_observacion)}</p>`:''}</article>`).join('')
-   +(B.length?'<h2>Solo en la planilla (no figuran en la resolución)</h2>'+B.map(r=>`<article class="card off"><h3>${esc(r.descriptor_planilla)}</h3><p class="ss">${esc(r.nombre_catalogo_ssasur)} · <code>${esc(r.codigo)}</code></p><p class="desc">${esc(r.estado_planilla)}</p></article>`).join(''):'');
+  $('#cot-count').textContent=`${A.length} filas de la resolución · ${B.length} descriptores de la planilla no usados`;
+  $('#list-cot').innerHTML=A.map(r=>`<article class="card ${r.estado==='Coincide'?'':'off'}"><h3>${esc(r.base_principio_activo)} ${esc(r.base_dosis)} ${esc(r.base_forma)}</h3><div class="meta"><span class="tag ${r.estado==='Coincide'?'':'warn'}">${esc(r.estado)}</span></div>${r.nombre_ssasur?`<div class="dss"><span class="lbl">Descriptor SSASUR</span><strong>${esc(r.nombre_ssasur)}</strong> <code>${esc(r.codigo)}</code></div>`:''}${r.detalle?`<p class="note">${esc(r.detalle)}</p>`:''}</article>`).join('')
+   +(B.length?'<h2>Descriptores de la planilla sin fila en la resolución (o sin stock / no ingresados)</h2>'+B.map(r=>`<article class="card off"><h3>${esc(r.nombre_ssasur)}</h3><p class="ss"><code>${esc(r.codigo)}</code> · ${esc(r.estado_planilla)}</p></article>`).join(''):'');
 }
 function renderAtb(){
   const q=norm($('#q-atb').value);
@@ -109,7 +103,7 @@ function view(v){
   ['arsenal','atb','mat','cot','info'].forEach(x=>$('#view-'+x).hidden=x!==v);
 }
 document.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>view(b.dataset.view));
-['q','f-clas','f-est','f-estado','c-reg','c-alerta','c-carro'].forEach(id=>$('#'+id).addEventListener('input',renderArsenal));
+['q','f-est','f-estado','c-reg','c-alerta','c-carro'].forEach(id=>$('#'+id).addEventListener('input',renderArsenal));
 $('#q-atb').addEventListener('input',renderAtb);
 document.addEventListener('click',e=>{
   const b=e.target.closest('.copy'); if(!b)return;
@@ -123,8 +117,6 @@ document.addEventListener('click',e=>{
     BS.forEach(c=>{(COM[c.id]=COM[c.id]||[]).push(c)});
     CT0=CT;CP0=CP;renderCotejo(CT,CP);
     ATB=ARS.filter(isAtb);
-    const cl=[...new Set(ARS.map(m=>m.clasificacion).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'));
-    $('#f-clas').innerHTML='<option value="">Todas las clasificaciones</option>'+cl.map(g=>`<option>${esc(g)}</option>`).join('');
     renderArsenal();renderAtb();renderProt();renderMat();
     try{const v=await (await fetch('data/vigencia.txt')).text();$('#vigencia').innerHTML=v.trim().split('\n').map(l=>`<p>${esc(l)}</p>`).join('')}catch(e){}
   }catch(e){

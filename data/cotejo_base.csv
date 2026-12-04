@@ -1,335 +1,335 @@
-base_principio_activo,base_dosis,base_forma,base_observacion,estado,descriptor_planilla,nombre_catalogo_ssasur,codigos,detalle,pagina
-Aciclovir,200 mg y/o 400 mg,CM,,Coincide,Aciclovir 400 mg comp,ACICLOVIR CM 400 MG,51142031-474-3-24,"La planilla cubre solo una de las presentaciones (""y/o""): falta 200",3
-Aciclovir,5%,Crema / Ung.,,Coincide,Aciclovir 5% Crema,ACICLOVIR 5% CREMA X 5 GR,51142031-32-113-113,,3
-Ácido acetil salicílico,100 mg,CM,GES / PRAPS FOFAR. KIT IAM,Coincide,Ácido acetilsalicílico 100 mg comp,ACIDO ACETILSALICILICO CM 100 MG,51142032-164-3-24,,3
-Ácido acetil salicílico,500 mg,CM,GES. KIT IAM,Coincide,Ácido acetilsalicílico 500 mg comp,ACIDO ACETILSALICILICO CM 500 MG,51142032-547-3-24,,3
-Ácido Fólico,1 mg,CM,GES/PM Cirrosis Hepática al alta Hospitalaria,Coincide,"Ácido fólico 0,4 mg comp y/o 1 mg comp || Ácido fólico 0,4 mg comp y/o 1 mg comp","ACIDO FOLICO CM 1 MG || ACIDO FOLICO CM 0,4 MG",51142046-112-3-24 || 51142046-28-82-956,,3
-Ácido Fólico,5 mg,CM,GES / Alternativa Ácido Fólico 1 mg,Coincide,Ácido Fólico 5 mg comp || Ácido Valproico 250mg/5ml Solución Oral,ACIDO FOLICO CM 5 MG || ACIDO VALPROICO 250 MG/5 ML FC 120 ML,51142046-496-3-24 || 51143729-45-378-30,,3
-Ácido Tranexámico,500 mg,CM,,Coincide,Acido Valproico 500 mg comp LP || sin codigo - acido tranexamico 500 comp || Ácido acetilsalicílico 500 mg comp || Ácido mefenámico 500 mg comp,DIVALPROATO SODICO CM 500 MG LIBRACION MODIFICADA || ACIDO TRANEXAMICO CM 500 MG || ACIDO ACETILSALICILICO CM 500 MG || ACIDO MEFENAMICO CM 500 MG,51143893-28-3-24 || 51131811-547-3-24 || 51142032-547-3-24 || 51142012-547-3-24,,3
-Ácido Tranexámico,1 g/10 ml,FA,,Coincide,"Ácido fólico 0,4 mg comp y/o 1 mg comp || Ácido fólico 0,4 mg comp y/o 1 mg comp || Ácido Tranexámico 1000 mg/10 ml amp","ACIDO FOLICO CM 1 MG || ACIDO FOLICO CM 0,4 MG || ACIDO TRANEXAMICO AMP 1000 MG/10 ML",51142046-112-3-24 || 51142046-28-82-956 || 51131811-187-3-1,,3
-Ácido Valproico,200 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,Ácido Valproico 200 mg comp,ACIDO VALPROICO 200 MG COMPRIMIDO,51143708-321-3-25,,3
-Ácido Valproico,250 mg LP,CM,GES / PM APS Epilepsia No Refractaria,Coincide,Ácido Valproico 250 mg comp LP || Ácido Valproico 250mg/5ml Solución Oral,ACIDO VALPROICO 250 MG COMPRIMIDO LIBERACION MODIFICADA || ACIDO VALPROICO 250 MG/5 ML FC 120 ML,51143729-28-375-704 || 51143729-45-378-30,,3
-Ácido Valproico,250 mg/5 ml,Sol. Oral,GES / PM APS Epilepsia No Refractaria,Coincide,Ácido Fólico 5 mg comp || Ácido Valproico 250 mg comp LP || Ácido Valproico 250mg/5ml Solución Oral,ACIDO FOLICO CM 5 MG || ACIDO VALPROICO 250 MG COMPRIMIDO LIBERACION MODIFICADA || ACIDO VALPROICO 250 MG/5 ML FC 120 ML,51142046-496-3-24 || 51143729-28-375-704 || 51143729-45-378-30,,3
-Ácido Valproico,375 mg/ml,FR Gts.,GES / PM APS Epilepsia No Refractaria,Coincide,Ácido Valproico 375 mg/ml Gotas,ACIDO VALPROICO 375 MG/ML GOTAS 25 ML,51143729-45-145-42,,3
-Adapaleno,"0,10%",Gel,Uso exclusivo Programa Resolutividad a través de Célula Dermatología H. Digital,Coincide,"Adapaleno 0,1 % gel","ADAPALENO 0,1% (1 MG/G) GEL",51241233-7-3-48,,3
-Adenosina,6 mg/2 ml,AM,,Coincide,Adenosina 6 mg/2 ml amp,ADENOSINA AMP 6 MG/2 ML-,51121501-579-3-1,,3
-Agua para inyectable,500 ml,Bolsa / Matraz,,Sin par en planilla,,,,,3
-Agua para inyectable,5 ml y/o 10 ml,AM,,Sin par en planilla,,,,,3
-Albendazol,200 mg y/o 400 mg,CM,Alternativa Mebendazol 100 mg,Coincide,Albendazol 200 mg comp,ALBENDAZOL CM 200 MG,51142078-321-3-24,"La planilla cubre solo una de las presentaciones (""y/o""): falta 400",3
-Alcohol etílico,70º,Unidad,,Sin par en planilla,,,,,3
-Alopurinol,100 mg,CM,Alternativa Alopurinol 300 mg,Coincide,Alopurinol 100 mg comp,ALOPURINOL 100 MG COMPRIMIDO,51142098-164-3-24,,3
-Alprazolam,"0,5 mg",CM,Criterios de Beers,Coincide,"Alprazolam 0,5 mg comp","ALPRAZOLAM CM 0,5 MG",51142099-87-3-24,,3
-Amikacina,500 mg/2 ml,FA,Uso exclusivo según lineamiento de PROA SSAS,Sin par en planilla,,,,,3
-Amiodarona,200 mg,CM,Criterios de Beers,Coincide,Amiodarona 200 mg comp,AMIODARONA 200 MG COMPRIMIDO,51142114-321-3-24,,3
-Amitriptilina,25 mg,CM,GES / PRAPS CPU APS / Criterios de Beers,Coincide,Amitriptilina 25 mg comp,AMITRIPTILINA 25 MG COMPRIMIDO,51142115-355-3-15,,4
-Amlodipino,10 mg,CM,GES / PRAPS FOFAR,Coincide,Amlodipino 10 mg comp,AMLODIPINO 10 MG COMPRIMIDO,51260124-28-3-24,,4
-Amlodipino,5 mg,CM,GES / PRAPS FOFAR,Coincide,Amlodipino 5 mg comp,AMLODIPINO 5 MG COMPRIMIDO,51142117-508-3-24,,4
-Amoxicilina,500 mg,CM,GES,Coincide,Amoxicilina 500 mg comp || Amoxicilina 500 mg/5 ml Suspensión Oral,AMOXICILINA 500 MG CAPSULA || AMOXICILINA 500 MG/5 ML FC 60 ML,51142119-547-3-15 || 51142126-45-557-134,,4
-Amoxicilina,500 mg/5 ml,Susp. Oral,GES / Alternativa Amoxicilina 250 mg/ml,Coincide,"Amoxicilina + Ac. Clavulánico 400/57mg/5ml Suspensión Oral y/o Amoxicilina + Ac. Clavulánico 250/62,5mg/5ml Suspensión Oral || Amoxicilina 500 mg comp || Amoxicilina 500 mg/5 ml Suspensión Oral",AMOXICILINA + AC. CLAVULANICO 400 MG/57 MG X 5 ML FC || AMOXICILINA 500 MG CAPSULA || AMOXICILINA 500 MG/5 ML FC 60 ML,51260127-45-479-114 || 51142119-547-3-15 || 51142126-45-557-134,,4
-Amoxicilina + Ac. Clavulánico,"250/62,5 mg/ml",Susp. Oral,GES / Alternativa Amox. + Ac. Clavul. 400/57 mg/ml,Coincide,"Amoxicilina + Ac. Clavulánico 400/57mg/5ml Suspensión Oral y/o Amoxicilina + Ac. Clavulánico 250/62,5mg/5ml Suspensión Oral",AMOXICILINA + AC. CLAVULANICO 400 MG/57 MG X 5 ML FC,51260127-45-479-114,,4
-Amoxicilina + Ac. Clavulánico,875/125 mg,CM,GES / Alternativa Amox. + Ac. Clavul. 500/125mg CM,Coincide,Amoxicilina + Ac. Clavulánico 875/125 mg comp,AMOXICILINA 875 MG - ACIDO CLAVULANICO 125 MG COMPRIMIDO.,51142119-649-3-24,,4
-Anfebutamona,150 mg,CM LP,GES/PM Cesación consumo de tabaco,Sin par en planilla,,,,,4
-Antiácido,Según disponibilidad,Sol. Oral,,Sin par en planilla,,,,,4
-Aripiprazol,10 mg,CM,,Coincide,Aripiprazol 10 mg comp,ARIPIPRAZOL 10 MG CM,51142137-140-3-24,,4
-Atenolol,50 mg,CM,GES / PRAPS FOFAR,Coincide,Atenolol 50 mg comp,ATENOLOL 50 MG COMPRIMIDO,51151801-532-3-24,,4
-Atorvastatina,20 mg,CM,GES / PRAPS FOFAR,Coincide,Atorvastatina 20 mg comp,ATORVASTATINA 20 MG COMPRIMIDO,51121818-310-3-24,,4
-Atorvastatina,40 mg y/o 80 mg,CM,Uso Exclusivo y restringido a protocolo de uso en pacientes Cardiovasculares en APS,Coincide,Atorvastatina 40 mg comp,ATORVASTATINA 40 MG COMPRIMIDO,51121818-28-466-147,"La planilla cubre solo una de las presentaciones (""y/o""): falta 80",4
-Atropina,1 mg/ml,AM,En cajón de ronda PSR,Coincide,Atropina 1 mg/ml amp,ATROPINA SULFATO 1 MG/ML AMPOLLA,51151616-118-3-1,,4
-Atropina + Papaverina,"0,5 mg/40 mg",CM,,Coincide,"Atropina + Papaverina 0,5 mg/40 mg comp","ATROPINA SULFATO 0,5 MG + PAPAVERINA 40 MG COMPRIMIDO",51151616-91-3-24,,4
-Azitromicina,500 mg,CM,GES,Coincide,Azitromicina 500 mg cm,AZITROMICINA 500 MG COMPRIMIDO,51142158-547-3-24,,4
-Azitromicina,200 mg/5 ml,Susp. Oral,GES,Revisar,,,,mismo principio activo con otra dosis en planilla: Azitromicina 500 mg cm,4
-Betametasona,"0,05%",Crema / Ung.,,Coincide,"Betametasona 0,05% crema","BETAMETASONA 0,05 % CREMA",51260194-32-6-956,,4
-Betametasona,4 mg/ml,AM,GES,Coincide,Betametasona 4 mg/ml amp,BETAMETASONA FOSFATO DISODICO 4 MG/1ML AM,51142195-460-3-1,,4
-Betaxolol,"0,50%",Sol. Oft.,Uso exclusivo y restringido para UAPO (Programa Resolutividad),Coincide,"Betaxolol 0,5 % solución oftálmica","BETAXOLOL 0,5% COLIRIO FC X 5ML",51142196-86-519-114,,4
-Bicarbonato de sodio,"8,40%",AM,,Coincide,Bicarbonato de sodio 8.4%,"BICARBONATO DE SODIO AL 8,4% AM 20ML",51142205-28-59-1,,4
-Bromuro de Ipratropio,20 mcg/dosis,FR Inh.,GES / PM APS IRA-ERA,Coincide,Bromuro de Ipratropio 20 mcg inhalador,BROMURO DE IPRATROPIO 20 MCG/DO AEROSOL PARA INHALACION,51144339-45-89-57,,4
-Budesónida,200 mcg/dosis,FR Inh.,GES / PM APS IRA-ERA,Coincide,Budesonida 200 mcg inhalador,BUDESONIDA 200 MCG/DO INH FC,51142234-320-60-41,,4
-Budesónida/Formoterol,"160 mcg/4,5 mcg/dosis",FR Inh.,PM APS IRA-ERA,Revisar,,,,mismo principio activo con otra dosis en planilla: Budesonida 200 mcg inhalador,4
-Calcio / Colecalciferol (Vitamina D),500 mg / 800 UI,CP,GES/PM Cirrosis Hepatica al alta Hospitalaria,Coincide,Calcio carbonato 500 mg + vitamina D3 400 ui comp || Calcio carbonato 500 mg + vitamina D3 800 ui comp,CALCIO CARBONATO 500 MG + VIT D 400 UI CPS. || CALCIO CARBONATO+ VITAMINA D3 500 MG/800 UI CM,51143820-19-3-956 || 51191708-28-1706-5881,,5
-Carbamazepina,200 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,Carbamazepina 200 mg com LP || Carbamazepina 200 mg comp,CARBAMAZEPINA 200 MG CM CAPSULA DE LIBERACIÓN MODIFICADA || CARBAMAZEPINA 200 MG COMPRIMIDO,51260277-28-321-6841 || 51142276-321-3-24,,5
-Carbamazepina,200 mg,CM LP,GES / PM APS Epilepsia No Refractaria,Coincide,Carbamazepina 200 mg com LP || Carbamazepina 200 mg comp,CARBAMAZEPINA 200 MG CM CAPSULA DE LIBERACIÓN MODIFICADA || CARBAMAZEPINA 200 MG COMPRIMIDO,51260277-28-321-6841 || 51142276-321-3-24,,5
-Carbamazepina,400 mg,CM / CM LP,GES / PM APS Epilepsia No Refractaria,Coincide,Carbamazepina 400 mg comp LP,CARBAMAZEPINA 400 MG COMPRIMIDO LIBERACION MODIFICADA,51260277-28-3-105,,5
-Carbón activado,Según disponibilidad,Unidad,,Coincide,Carbon Activado Polvo 30 gr,CARBON ACTIVADO 30 G POLVO,11101522-55-88-92,,5
-Carvedilol,"12,5 mg",CM,PRAPS FOFAR,Coincide,"Carvedilol 12,5 mg comp","CARVEDILOL 12,5 MG COMPRIMIDO",51260287-28-204-956,,5
-Carvedilol,25 mg,CM,PRAPS FOFAR,Coincide,Carvedilol 25 mg comp,CARVEDILOL 25 MG COMPRIMIDO,51260287-28-355-956,,5
-Carvedilol,"6,25 mg",CM,PRAPS FOFAR / PM Politicas Publicas (Cirrosis Hepatica al alta Hospitalaria),Coincide,"Carvedilol 6,25 mg comp","CARVEDILOL 6,25 MG COMPRIMIDO",51260287-28-582-956,,5
-Cefadroxilo,250 mg/5 ml,Susp. Oral,,Coincide,Cefadroxilo 250 mg/5 ml Suspensión Oral,CEFADROXILO 250 MG/5 ML FC 60 ML,51260293-45-378-134,,5
-Cefadroxilo,500 mg,CM,,Coincide,Cefadroxilo 500 mg comp,CEFADROXILO 500 MG CAPSULA,51142292-547-3-24,,5
-Ceftriaxona,1 gr,FA,,Coincide,Ceftriaxona 1 gr amp,CEFTRIAXONA 1G FA,51142306-103-3-1,,5
-Celecoxib,200 mg,CM,GES / PM APS Artrosis Leve y Moderada de Cadera / Uso restringido solo tratamiento de crisis / Alternativa Etoricoxib 120 mg,Coincide,Celecoxib 200 mg cap,CELECOXIB 200 MG CAPSULA,51142309-321-3-15,,5
-Cianocobalamina,"0,1 mg/1 ml",AM,,Coincide,"Cianocobalamina 0,1 mg/1ml amp","CIANOCOBALAMINA AMP 0,1 MG/1 ML",51260329-5-118-704,,5
-Ciclobenzaprina,10 mg,CM,Criterios de Beers,Coincide,Ciclobenzaprina 10 mg comp,CICLOBENZAPRINA CM 10 MG,51260332-28-3-24,,5
-Ciprofloxacino,500 mg,CM,,Coincide,Ciprofloxacino 500 mg comp,CIPROFLOXACINO 500 MG COMPRIMIDO,51142324-547-3-24,,5
-Ciprofloxacino,"0,30%",Gotas Ótica,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),Revisar,Ciprofloxacino 0.3 % sol. otica || Ciprofloxacino 0.3% sol. oftálmica,"CIPROFLOXACINO OTICO 0,3 % FC 10 ML || CIPROFLOXACINO 0,3% COLIRIO 5 ML",51260334-45-11-14 || 51260334-45-402-114,forma base LIQ vs planilla OFT,5
-Citalopram,20 mg,CM,GES,Coincide,Citalopram 20 mg comp,CITALOPRAM 20 MG COMPRIMIDO,51142332-310-3-24,,5
-Claritromicina,250 mg/ 5ml,Susp. Oral,GES / Alternativa 125mg/ 5 ml,Coincide,Claritromicina 250 mg/ 5ml Suspensión Oral,CLARITROMICINA 250 MG/5 ML SUSPENSION ORAL,51260343-129-378-956,,5
-Claritromicina,500 mg,CM,GES / Alternativa Azitromicina 500 mg y/o Eritromicina 500 mg,Coincide,Claritromicina 500 mg,CLARITROMICINA 500 MG COMPRIMIDO,51142335-547-3-24,,5
-Clindamicina,300 mg,CM,GES,Revisar,,,,mismo principio activo con otra dosis en planilla: Clindamicina 600 mg comp,5
-Clobazam,10 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,Clobazam 10 mg comp,CLOBAZAM 10 MG COMPRIMIDO,51142344-140-3-24,,6
-Clobetasol,"0,05%",Crema / Ung.,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,Coincide,"Clobetasol 0,05 % crema topica","CLOBETASOL 0,05% (500 MCG/G) CREMA",51260351-32-6-957,,6
-Clonazepam,"0,5 mg",CM,GES,Coincide,Clonazepam 0.5 mg comp,"CLONAZEPAM CM 0,5 MG",51260359-28-87-704,,6
-Clonazepam,2 mg,CM,,Coincide,Clonazepam 2 mg comp,CLONAZEPAM CM 2 MG,51260359-28-278-704,,6
-Clonixinato de Lisina,100 mg/2 ml,AM,,Coincide,Clonixinato de Lisina 100 mg/2 ml amp,CLONIXINATO DE LISINA AMP 100 MG/2 ML,51260361-85-169-956,,6
-Clonixinato de Lisina,125 mg,CM,,Coincide,Clonixinato de Lisina 125 mg comp,CLONIXINATO DE LISINA 125 MG COMPRIMIDO,51142355-217-3-25,,6
-Clopidogrel,75 mg,CM,GES,Coincide,Clopidogrel 75 mg comp,CLOPIDOGREL 75 MG COMPRIMIDO,51142357-618-3-25,,6
-Clorfenamina,10 mg/ml,AM,Criterios de Beers,Coincide,Clorfenamina 10 mg/ml amp,CLORFENAMINA 10 MG/ML INYECTABLE,51142362-146-3-80,,6
-Clorfenamina,4 mg,CM,Criterios de Beers,Coincide,Clorfenamina 4 mg comp,CLORFENAMINA 4 MG COMPRIMIDO,51142362-456-3-24,,6
-Clorfenamina,"2,5 mg/5 ml",Sol. Oral,,Revisar,,,,mismo principio activo con otra dosis en planilla: Clorfenamina 10 mg/ml amp | Clorfenamina 4 mg comp,6
-Clorhexidina,2%,Unidad,,Revisar,,,,mismo principio activo con otra dosis en planilla: Clorhexidina al 0.12% fco 120 ml,6
-Clorhexidina Colutorio,"0,12%",según disponibilidad,GES,Coincide,Clorhexidina al 0.12% fco 120 ml,CLORHEXIDINA AL 0.12% UNIDAD,96171772-260-5922,,6
-Clorpromazina,100 mg,CM,PRAPS CPU APS,Coincide,Clorpromazina 100 mg comp y/o Clorpromazina 25 mg comp || Clorpromazina 100 mg comp y/o Clorpromazina 25 mg comp,CLORPROMAZINA 100 MG COMPRIMIDO || CLORPROMAZINA 25 MG COMPRIMIDO,51141732-164-3-24 || 51141732-355-3-24,,6
-Clorpromazina,"12,5 mg/ml",AM,,Revisar,,,,mismo principio activo con otra dosis en planilla: Clorpromazina 100 mg comp y/o Clorpromazina 25 mg comp | Clorpromazina 100 mg comp y/o Clorpromazina 25 mg comp | Clorpromazina clorhidrato 25 mg / 2 ml amp,6
-Cloruro de Potasio,10%,AM,,Coincide,Cloruro de potasio 10% 10 ml,CLORURO DE POTASIO 10 % AM 10 ML SOLUCION INYECTABLE.,51142375-31-17-81,,6
-Clotrimazol,1%,Crema / Ung.,,Coincide,Clotrimazol 1% Crema,CLOTRIMAZOL 1% (10 MG/G) CREMA,51142382-16-57-28,,6
-Clotrimazol,500 mg,Ovulo,Alternativa 100 mg,Coincide,Clotrimazol 500 mg Ovulo,CLOTRIMAZOL 500 MG OVULO,51260384-73-547-956,,6
-Cloxacilina,500 mg,FA,,Coincide,Cloxacilina 500 mg amp,CLOXACILINA SODICA FA 500 MG,51260386-46-547-704,,6
-Cloxacilina,500 mg,CM,Alternativa Flucloxacilina 500 mg,Revisar,Cloxacilina 500 mg amp,CLOXACILINA SODICA FA 500 MG,51260386-46-547-704,forma base SOL vs planilla INY,6
-Complejo vitamínico B1 B6 B12,10.000 UI,AM,,Sin par en planilla,,,,,6
-Desloratadina,5 mg,CM,GES / PM APS IRA-ERA,Coincide,Desloratadina 5 mg comp,DESLORATADINA 5 MG COMPRIMIDO,51142458-508-3-25,,6
-Dexametasona,4 mg/ml,AM,PRAPS CPU APS,Coincide,Dexametasona 4 mg comp || Dexametasona 4 mg/ml amp,DEXAMETASONA 4 MG COMPRIMIDO || DEXAMETASONA 4 MG/ML INYECTABLE,51142465-456-3-24 || 51142465-460-3-42,,6
-Dexametasona,4 mg,CM,PRAPS CPU APS,Coincide,Dexametasona 4 mg comp || Dexametasona 4 mg/ml amp,DEXAMETASONA 4 MG COMPRIMIDO || DEXAMETASONA 4 MG/ML INYECTABLE,51142465-456-3-24 || 51142465-460-3-42,,6
-Diazepam,10 mg,CM,GES,Coincide,Diazepam 10 mg CM || Diazepam 10 mg/2 ml amp,DIAZEPAM 10 MG COMPRIMIDO || DIAZEPAM 10 MG/2 ML (5 MG/ML) INYECTABLE,51142483-140-3-24 || 51142483-142-3-81,,6
-Diazepam,5 mg/ml,AM,,Revisar,,,,mismo principio activo con otra dosis en planilla: Diazepam 10 mg CM | Diazepam 10 mg/2 ml amp,6
-Diclofenaco,"12,5 mg",Supositorio,,Revisar,"Diclofenaco 12,5 mg Supositorio y/o Diclofenaco 1.5% Gotas || Diclofenaco 12,5 mg Supositorio y/o Diclofenaco 1.5% Gotas || Diclofenaco Gel","DICLOFENACO SODICO 12,5 MG SUPOSITORIO || DICLOFENACO SODICO 15 MG/ML GOTAS ORALES || DICLOFENACO SÓDICO 1% (10 MG/G) GEL",51142485-204-3-86 || 51260477-41-3-41 || 51260477-51-275-86,forma base SUP vs planilla LIQ/TOP,6
-Diclofenaco,50 mg,CM,GES,Coincide,Diclofenaco 50 mg comp || Diclofenaco Gel,DICLOFENACO SODICO 50 MG COMPRIMIDO || DICLOFENACO SÓDICO 1% (10 MG/G) GEL,51142485-532-3-24 || 51260477-51-275-86,,6
-Diclofenaco,15 mg/ml,FR Gts.,,Revisar,Diclofenaco Gel,DICLOFENACO SÓDICO 1% (10 MG/G) GEL,51260477-51-275-86,forma base LIQ vs planilla TOP,7
-Didrogesterona/Estradiol,5mg/1 mg,CM,PM APS Salud Sexual y Reproductiva,Coincide,Didrogesterona/Estradiol 5/1 Mg comp || Estradiol micronizado 1 mg comp,DIDROGESTERONA/ESTRADIOL 5/1 MG CICLO X 28 CM || ESTRADIOL 1 MG CM,51181904-24-1532-956 || 51260613-28-112-956,,7
-Difenidol,25 mg,CM,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),Coincide,Difenidol 25 mg comp,DIFENIDOL CM 25 MG,51143889-28-356-24,,7
-Digoxina,"0,25 mg",CM,Criterios de Beers,Coincide,"Digoxina 0,25 mg comp","DIGOXINA 0,25 MG COMPRIMIDO",51121502-75-3-24,,7
-Disulfiram,500 mg,CM,,Coincide,Disulfiram 500 mg comp,DISULFIRAM 500 MG COMPRIMIDO,51142520-547-3-24,,7
-Divalproato Sodico,500 mg,CM / CM LP,PM APS Epilepsia No Refractaria,Sin par en planilla,,,,,7
-Domperidona,10 mg/ml,FR Gts.,PRAPS CPU APS,Coincide,Domperidona 10 mg / ml susp.gotas orales || Domperidona 10 mg comp,DOMPERIDONA 10 MG/ML GOTAS ORALES FRASCO DE 20 A 30 ML || DOMPERIDONA 10 MG CAPSULA,51260524-87-55-961 || 51142527-140-3-24,,7
-Domperidona y/o Metoclopramida,10 mg,CM,,Coincide,Domperidona 10 mg / ml susp.gotas orales || Domperidona 10 mg comp || Metoclopramida 10 mg/2 ml amp || Metoclopramida clorhidrato 10 mg comp,DOMPERIDONA 10 MG/ML GOTAS ORALES FRASCO DE 20 A 30 ML || DOMPERIDONA 10 MG CAPSULA || METOCLOPRAMIDA 10 MG/2 ML (5 MG/ML) INYECTABLE || METOCLOPRAMIDA 10 MG COMPRIMIDO,51260524-87-55-961 || 51142527-140-3-24 || 51171806-142-3-1 || 51171806-140-3-24,,7
-Dopamina,40 mg/ml,AM,,Revisar,,,,mismo principio activo con otra dosis en planilla: Dopamina 200 mg/5ml AM,7
-Dorzolamida,2%,Sol. Oft.,Uso exclusivo y restringido para UAPO (Programa Resolutividad),Coincide,"Dorzolamida 2% solucion oftalmica || Dorzolamida/ Timolol 2% / 0,5% solucion oftalmica","DORZOLAMIDA 2% (20 MG/ML) COLIRIO || DORZOLAMIDA + TIMOLOL 2G/0,5G/100 ML SOL. OFT. FC 5 ML",51260529-54-18-57 || 51260529-85-276-131,,7
-Dorzolamida/ Timolol,"2%/0,5%",Sol. Oft.,Uso exclusivo y restringido para UAPO (Programa Resolutividad),Coincide,"Dorzolamida 2% solucion oftalmica || Dorzolamida/ Timolol 2% / 0,5% solucion oftalmica || Timolol 0,5% solución oftálmica","DORZOLAMIDA 2% (20 MG/ML) COLIRIO || DORZOLAMIDA + TIMOLOL 2G/0,5G/100 ML SOL. OFT. FC 5 ML || TIMOLOL 0,5% (5 MG/ML) COLIRIO",51260529-54-18-57 || 51260529-85-276-131 || 51241115-86-12-14,,7
-Doxiciclina,100 mg,CM,Alternativa Tetraciclina 500 mg,Coincide,Doxiciclina 100 mg cap,DOXICICLINA 100 MG CAPSULA,51142535-164-3-15,,7
-Duloxetina,30 mg,CM,Otro uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades) / PRAPS CPU APS,Coincide,Duloxetina 30 mg comp,DULOXETINA 30 MG CAPSULA,51260539-28-411-704,,7
-Empagliflozina y/o Dapagliflozina,10 mg,CM,Uso exclusivo según via clínica Diabetes Mellitus tipo 2,Coincide,Dapagliflozina 10 mg comp || Empagliflozina 10 mg comp,DAPAGLIFLOZINA 10 MG CR || EMPAGLIFLOZINA 10 MG CM UD,51260431-29-140-5881 || 51260558-28-140-956,,7
-Enalapril,10 mg,CM,GES / PRAPS FOFAR,Coincide,Enalapril 10 mg CM,ENALAPRIL 10 MG COMPRIMIDO,51142567-140-3-24,,7
-Enoxaparina,"60 mg/0,6 ml y/o 40 mg /0,4 ml",AM,GES,Coincide,"Enoxaparina 60mg/0,6ml y/o 40 mg/0,4ml amp || Enoxaparina 60mg/0,6ml y/o 40 mg/0,4ml amp","ENOXAPARINA DE SODIO 60 MG/0,6 ML (100 MG/ML) INYECTABLE || ENOXAPARINA DE SODIO 40 MG/0,4 ML (100 MG/ML) INYECTABLE",51142573-589-3-1 || 51142573-467-3-42,,7
-Epinefrina,1 mg/ml,AM,GES / En cajón de ronda PSR,Coincide,Epinefrina 1 mg/ ml amp,"EPINEFRINA 0,1% (1 MG/ML) INYECTABLE",51142578-118-3-81,,7
-Epinefrina,"2,25%",Sol. p/nebulizar,GES,Revisar,,,,mismo principio activo con otra dosis en planilla: Epinefrina 1 mg/ ml amp,7
-Ergometrina,"0,2 mg/ml",AM,En cajón de ronda PSR,Coincide,"Ergometrina 0,2 mg/ml ampolla",ERGOMETRINA AMP 200 MCG/ML,51143881-69-3-1,,7
-Escabicidas y/o pediculicidas,Según disponibilidad,Shampoo,,Coincide,Escabicidas y/o pediculicidas en Loción,DIMETICONA LOCION CAPILAR FC 100 ML,51241222-45-55-18,,8
-Escitalopram,10 mg,CM,Uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades) / PRAPS CPU APS,Coincide,Escitalopram 10 mg comp,ESCITALOPRAM 10 MG COMPRIMIDO,51143921-28-140-956,,8
-Escitalopram,20 mg,CM,Uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades),Coincide,Escitalopram 20 mg comp,ESCITALOPRAM 20 MG COMPRIMIDO,51260592-28-3-25,,8
-Escopolamina,20 mg/ml,AM,PRAPS CPU APS,Coincide,Escopolamina 20 mg/ml amp,ESCOPOLAMINA N-BUTIL BROMURO 20 MG/ML AMPOLLA.,51142599-316-3-1,,8
-Esomeprazol y/o Lansoprazol,40 mg y/o 30 mg,CM,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),Sin par en planilla,,,,,8
-Espironolactona,25 mg,CM,GES / PRAPS FOFAR /PM Politicas Publicas (Cirrosis Hepatica al alta Hospitalaria),Coincide,Espironolactona 25 mg comp,ESPIRONOLACTONA 25 MG COMPRIMIDO,51142606-355-3-24,,8
-Estradiol,"0,5 mg",Gel,PM APS Salud Sexual y Reproductiva,Coincide,"Estradiol 0,5 mg Gel","ESTRADIOL 0,5 % MG/PULSACIÓN",51260613-95-12-704,,8
-Estradiol,1 mg,CM / CP,PM APS Salud Sexual y Reproductiva,Coincide,Didrogesterona/Estradiol 5/1 Mg comp || Estradiol micronizado 1 mg comp,DIDROGESTERONA/ESTRADIOL 5/1 MG CICLO X 28 CM || ESTRADIOL 1 MG CM,51181904-24-1532-956 || 51260613-28-112-956,,8
-Etambutol,100 mg,CM,Programa TBC. Abastecimiento centralizado,Coincide,Etambutol 100 mg comp,ETAMBUTOL 100 MG CM UD,51260621-28-164-956,,8
-Etambutol,400 mg,CM,Programa TBC. Abastecimiento centralizado,Coincide,Etambutol 400 mg comp,ETAMBUTOL 400 MG CM,51260621-28-474-704,,8
-Etinilestradiol/ Etonogestrel,"2,7/11,7 mg y/o 3,474/11 mg",Anillo Vaginal,PM APS Salud Sexual y Reproductiva,Coincide,"Etinilestradiol/ Etonogestrel 2,7/11,7 MG O 3,474/11 mg Anillo Vaginal",ETINILESTRADIOL/ETONOGESTREL- ANILLO VAGINAL,51181805-291-55-956,,8
-Etinilestradiol/levonorgestrel,"0,03 mg/0,15 mg",CM,PM APS Salud Sexual y Reproductiva,Coincide,"Etinilestradiol/levonorgestrel 0,03 mg/0,15 mg comp || Levonorgestrel 0,03 mg comp","LEVONORGESTREL + ETINILESTRADIOL 0.15 MG / 0.03MG X 28 COMPRIMIDOS. || LEVONORGESTREL 0,03 MG CICLO 28 Ó 35 CM",51144226-11-3-79 || 51260963-24-410-1018,,8
-Etonogestrel,68 mg,Implante SC,PM APS Salud Sexual y Reproductiva,Coincide,Etonogestrel 68 mg Implante SC,ETONOGESTREL 68 MG IMPLANTE,51260627-136-607-956,,8
-Famotidina,40 mg,CM,,Coincide,Famotidina 40 mg comp,FAMOTIDINA 40 MG COMPRIMIDO,51142636-466-3-24,,8
-Fenitoína,100 mg,CM,GES /PM APS Epilepsia No Refractaria,Coincide,Fenitoína 100 mg comp,FENITOINA 100 MG COMPRIMIDO,51142649-164-3-24,,8
-Fenobarbital,15 mg,CM,GES,Revisar,,,,mismo principio activo con otra dosis en planilla: Fenobarbital 100 mg comp | Fenobarbital 200 mg/ ml amp y/o Fenobarbital 200 mg/2 ml amp,9
-Fentanilo,25 mcg/h y/o 50 mcg/h,Parche,Coordinación territorial con Hospital para Cuidado Paliativo y alivio del dolor GES,Coincide,Fentanilo 25 mcg/h y/o 50 mcg/h Parches,PENDIENTE,,,9
-Ferroso Sulfato y/o Fumarato ferroso,200 mg y/o 330 mg,CM,,Coincide,Fumarato ferroso 330 mg comp,FUMARATO FERROSO + CIANOCOBALAMINA + ACIDO ASCORBICO + ACIDO FOLICO 330/1/100/2 MG CP,51143955-28-55-956,"La planilla cubre solo una de las presentaciones (""y/o""): falta 200",9
-Ferroso Sulfato y/o Polimaltosa Férrica,"125 mg/ml y/o 166,6 mg/ml",FR Gts.,,Coincide,"Ferroso Sulfato 125 mg/ml y/o Polimaltosa Férrica 166,6 mg/ml Gotas || Ferroso Sulfato 125 mg/ml y/o Polimaltosa Férrica 166,6 mg/ml Gotas",FIERRO COMPLEJO HIERRO III POLIMALTOSADO 50 MG/ML FC 30 ML || FERROSO SULFATO 125 MG/ML SOL. ORAL EN GOTAS FC 30 ML.,51143940-45-541-87 || 51144449-45-415-956,,9
-Fitomenadiona,10 mg/ml,AM,,Sin par en planilla,,,,,9
-Fleet enema rectal,"4,4 gr",Unidad,PRAPS CPU APS,Coincide,Enema fleet,SODIO FOSFATO ENEMA ADULTO 133 ML,51143914-45-226-947,,9
-Flucloxacilina,250 mg/5 ml,Susp. Oral,,Coincide,Flucloxacilina 250 mg/ 5 ml Suspensión Oral,FLUCLOXACILINA 250 MG/5 ML SUSPENSION ORAL,51143909-378-135-41,,9
-Fluconazol y/o Terbinafina,150 mg y/o 250 mg,CM,,Coincide,Fluconazol 150 mg || Terbinafina 250 mg comp,FLUCONAZOL 150 MG CAPSULA || TERBINAFINA 250 MG COMPRIMIDO,51142676-240-3-24 || 51143523-375-3-24,,9
-Flufenazina,25 mg/2 ml,AM,GES,Coincide,Flufenazina 25 mg/2 ml amp y/o Flufenazina 250 mg/10 ml amp,FLUFENAZINA 250 MG/10 ML SOL. INY. FA.,51141709-376-3-81,,9
-Flumazenil,"0,5 mg/5 ml",AM,,Revisar,"Flumazenil 0,5 mg/ml amp",FLUMAZENIL 500 MCG/5 ML (100 MCG/ML) INYECTABLE,51142679-92-3-81,dosis en base sin par: 5,9
-Fluoresceina,1%,Sol. Oft.,Uso exclusivo SAR. Alternativas en presentación de tiras,Sin par en planilla,,,,,9
-Fluoruro de sodio,"0,05%",según disponibilidad,,Sin par en planilla,,,,,9
-Fluoxetina,20 mg,CM,GES / Criterios de Beers,Coincide,Fluoxetina 20 mg comp,FLUOXETINA 20 MG COMPRIMIDO,51142701-310-3-24,,9
-Fluticasona,125 mg,FR Inh.,GES / PM APS IRA-ERA,Coincide,Fluticasona 125 mcg inhalador,FLUTICASONA 125 MCG INH UNIDAD,51260711-57-214-5881,,9
-Fluticasona/Salmeterol,250 mg/25 mg,FR Inh.,GES / PM APS IRA-ERA,Coincide,Fluticasona/Salmeterol 125 mg / 25 mg inhalador || Fluticasona/Salmeterol 250 mg / 25 mg inhalador || Salmeterol 25 mcg inhalador,SALMETEROL /FLUTICASONA 125 MG/25 MG INHALADOR X 120 DO || SALMETEROL /FLUTICASONA 250 MG/25 MG INH UD || SALMETEROL 25 MCG/DOSIS AEROSOL PARA INHALACION,51144434-57-218-29 || 51144434-57-377-956 || 51143411-351-3-41,,9
-Fluticasona/Salmeterol,125 mg/25 mg,FR Inh.,GES / PM APS IRA-ERA,Coincide,Fluticasona 125 mcg inhalador || Fluticasona/Salmeterol 125 mg / 25 mg inhalador || Fluticasona/Salmeterol 250 mg / 25 mg inhalador || Salmeterol 25 mcg inhalador,FLUTICASONA 125 MCG INH UNIDAD || SALMETEROL /FLUTICASONA 125 MG/25 MG INHALADOR X 120 DO || SALMETEROL /FLUTICASONA 250 MG/25 MG INH UD || SALMETEROL 25 MCG/DOSIS AEROSOL PARA INHALACION,51260711-57-214-5881 || 51144434-57-218-29 || 51144434-57-377-956 || 51143411-351-3-41,,9
-Furosemida,20 mg/1 ml,AM,En cajón de ronda PSR / PRAPS CPU APS,Coincide,Furosemida 20 mg/1 ml amp,FUROSEMIDA 20 MG/2 ML (10 MG/ML) INYECTABLE,51142736-316-3-1,,9
-Furosemida,40 mg,CM,GES / PRAPS FOFAR,Coincide,Furosemida 40 mg comp,FUROSEMIDA 40 MG COMPRIMIDO,51142736-466-3-24,,9
-Gemfibrozilo,300 mg y/o 600 mg,CM,,Coincide,Gemfibrozilo 600 mg comp,GEMFIBROZILO 600 MG COMPRIMIDO,51121805-593-3-24,"La planilla cubre solo una de las presentaciones (""y/o""): falta 300",9
-Gentamicina,"0,03%",Sol. Oft.,"Alternativa CAF Sol. Oftál. 0,5%",Coincide,"Cloranfenicol 0.5 % Sol. Oftálmica y/o Gentamicina Solución oftálmica 0,03%.","CLORANFENICOL COLIRIO 0,5% FC 10 ML",51260365-27-12-14,,9
-Gentamicina,"0,30%",Ung. Oft.,Alternativa CAF Ung. Oftál. 1%,Revisar,,,,"mismo principio activo con otra dosis en planilla: Cloranfenicol 0.5 % Sol. Oftálmica y/o Gentamicina Solución oftálmica 0,03%. | Gentamicina 80 mg/2ml FA",9
-Glibenclamida,5 mg,CM,GES / PRAPS FOFAR (solo para el año 2026. Despues no corersponde tener en el arsenal de APS),Coincide,Glibenclamida 5 mg comp,GLIBENCLAMIDA 5 MG COMPRIMIDO,51142760-508-3-25,,9
-Gluconato de Calcio,10%,AM,,Coincide,Cloruro de calcio 10% de 10 ml || Gluconato de calcio 10% de 10 ml,CALCIO CLORURO 10 % AM 10 ML || GLUCONATO DE CALCIO AMP 10%,96101071-5-31-14 || 51142771-31-17-1,,9
-Glucosa,30% 250 ml y/o 500 ml,Bolsa / Matraz,,Sin par en planilla,,,,,10
-Haloperidol,1 mg,CM,GES / PRAPS CPU APS / Alternativa 5 mg,Coincide,Haloperidol 1 mg comp,HALOPERIDOL 1 MG COMPRIMIDO,51141702-112-3-24,,10
-Haloperidol,5 mg/ml,AM,GES / PRAPS CPU APS,Coincide,Haloperidol 5 mg comp || Haloperidol 5 mg/ml amp,HALOPERIDOL 5 MG COMPRIMIDO || HALOPERIDOL AMP 5 MG/ML,51141702-508-3-24 || 51141702-518-3-81,,10
-Heparina,25000 UI/5 ml,FA,,Sin par en planilla,,,,,10
-Hidralazina,50 mg,CM,,Coincide,Hidralazina 50 mg comp,HIDRALAZINA 50 MG COMPRIMIDO,51142795-532-3-24,,10
-Hidralazina,20 mg/ml,AM,En cajón de ronda PSR,Coincide,Hidralazina 20 mg/ml amp,PENDIENTE,,,10
-Hidroclorotiazida,50 mg,CM,GES / PRAPS FOFAR,Coincide,Hidroclorotiazida + Triamtereno 50 mg/25 mg CM || Hidroclorotiazida 50 mg CM,HIDROCLOROTIAZIDA 25 MG + TRIAMTERENO 50 MG COMPRIMIDO || HIDROCLOROTIAZIDA 50 MG CM,51260792-28-3 || 51142796-532-3-24,,10
-Hidroclorotiazida + Triamterene,50 mg/25 mg,CM,,Coincide,Hidroclorotiazida + Triamtereno 50 mg/25 mg CM || Hidroclorotiazida 50 mg CM,HIDROCLOROTIAZIDA 25 MG + TRIAMTERENO 50 MG COMPRIMIDO || HIDROCLOROTIAZIDA 50 MG CM,51260792-28-3 || 51142796-532-3-24,,10
-Hidrocortisona,1%,Crema / Ung.,,Coincide,Hidrocortisona 1% Pomada,HIDROCORTISONA 1% CREMA,51144140-80-25-25,,10
-Hidrocortisona,500 mg,FA,,Coincide,Hidrocortisona 500 y /o 100 mg FA,HIDROCORTISONA SUCCINATO SODICO 100 MG INYECTABLE,51142798-164-3-73,,10
-Hidrocortisona,100 mg,FA,,Coincide,Hidrocortisona 500 y /o 100 mg FA,HIDROCORTISONA SUCCINATO SODICO 100 MG INYECTABLE,51142798-164-3-73,,10
-Hidroxicina,20 mg,CM,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,Coincide,Hidroxicina 20 mg comp,HIDROXIZINA 20 MG CM,51143982-28-310-704,,10
-Ibuprofeno,100 mg/5ml,AM,GES / Alternativa 200 mg/5ml,Revisar,Ibuprofeno 200 mg/5 ml solución oral,IBUPROFENO 200 MG/5 ML SUSP 100 ML,51260829-129-327-18,dosis en base sin par: 100; forma base INY vs planilla LIQ,10
-Ibuprofeno,400 mg,CM,GES / Criterios de Beers. Alternativa 600 mg CM,Coincide,Ibuprofeno 400 mg comp,IBUPROFENO 400 MG COMPRIMIDO,51142832-474-3-24,,10
-Imipramina,25 mg,CM,GES / Criterios de Beers,Coincide,Imipramina 25 mg comp,IMIPRAMINA 25 MG COMPRIMIDO,51142847-355-3-24,,10
-Insulina Cristalina,100 UI/ml,FA,PM APS Cardiovascular,Coincide,Insulina cristalina 100 ui / ml sol.iny || Insulina insulatard 100 ui/ ml susp.iny.,INSULINA CRISTALINA 100 UI/ML FC 10 ML || INSULINA HUMANA NPH 1000 UI/10 ML (100 UI/ML) INYECTABLE,51144487-45-180-14 || 96121249-45-180-14,,10
-Insulina Retardada NPH,100.000 UI/ml,FA,GES / PM APS Cardiovascular,Revisar,,,,mismo principio activo con otra dosis en planilla: Insulina cristalina 100 ui / ml sol.iny | Insulina insulatard 100 ui/ ml susp.iny.,10
-Ipratropio + Fenoterol,"0,5 mg/0,25 mg",Sol. p/nebulizar,,Sin par en planilla,,,,,10
-Isoniazida,100 mg,CM,Programa TBC. Abastecimiento centralizado,Coincide,Isoniazida 100 mg comp,ISONIAZIDA 100 MG CM,51260895-28-164-956,,10
-Isoniazida,100 mg,CM / CM DIS,Programa TBC. Abastecimiento centralizado,Coincide,Isoniazida 100 mg comp,ISONIAZIDA 100 MG CM,51260895-28-164-956,,10
-Isoniazida,100 mg/5 ml,Sol. Oral,Programa TBC. Abastecimiento centralizado,Coincide,Isoniazida 100 mg comp || Isoniazida 20 mg/5 ml jarabe || Isoniazida 300 mg/ 5 ml amp,ISONIAZIDA 100 MG CM || ISONIAZIDA FC 20 MG/5 ML || ISONIAZIDA 300 MG AMP 5 ML,51260895-28-164-956 || 51260895-58-315-956 || 51260895-5-419-114,,10
-Isoniazida,300 mg,CM,Programa TBC. Abastecimiento centralizado,Coincide,Isoniazida 300 mg comp || Isoniazida 300 mg/ 5 ml amp,ISONIAZIDA CM 300 MG || ISONIAZIDA 300 MG AMP 5 ML,51260895-28-5-88 || 51260895-5-419-114,,10
-Isoniazida,300 mg/5 ml,FA,Programa TBC. Abastecimiento centralizado,Coincide,Isoniazida 20 mg/5 ml jarabe || Isoniazida 300 mg comp || Isoniazida 300 mg/ 5 ml amp,ISONIAZIDA FC 20 MG/5 ML || ISONIAZIDA CM 300 MG || ISONIAZIDA 300 MG AMP 5 ML,51260895-58-315-956 || 51260895-28-5-88 || 51260895-5-419-114,,10
-Ketoconazol,2% Shampoo y/o loc. Capilar,Unidad,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,Coincide,Ketoconazol Shampoo,KETOCONAZOL 2% SHAMPOO 100 ML,51260920-45-18-956,,11
-Ketoprofeno,100 mg/2 ml,FA,,Coincide,Ketoprofeno 100 mg/2 ml amp,KETOPROFENO ENDOVENOSO 100 MG/2 ML (50 MG/ML) INYECTABLE,51260921-5-164-956,,11
-ketorolaco,30 mg/ml,AM,PRAPS CPU APS,Coincide,Ketorolaco 30 mg/ml amp,KETOROLACO AMP 30 MG/ML,51260923-5-414-956,,11
-ketorolaco,10 mg,CM,PRAPS CPU APS,Coincide,Ketorolaco 10 mg comp,KETOROLACO 10 MG CM,51260923-28-140-956,,11
-Labetalol,"5mg/ml 40, 60 y/o 80 ml",AM,En cajón de ronda PSR,Revisar,,,,mismo principio activo con otra dosis en planilla: Labetalol 100 mg/20 ml,11
-Lacosamida,100 mg,CM,PM APS Epilepsia No Refractaria,Coincide,Lacosamida 100 mg compo,LACOSAMIDA 100 MG COMPRIMIDO,51260927-28-164-704,,11
-Lactulosa oral,65 gr/100 ml,Unidad,PRAPS CPU APS / GES/PM Cirrosis Hepatica al alta Hospitalaria,Revisar,Lactulosa 65 % sol . oral,LACTULOSA 65 % FC 200 ML,51260931-45-45-60,dosis en base sin par: 100,11
-Lágrimas Artificiales,Según disponibilidad,Sol. Oft.,,Coincide,Lágrimas Artificiales || Lágrimas Artificiales,"LAGRIMAS ARTIFICIALES 0,4% X 10 ML || LAGRIMAS ARTIFICIALES 0,4% X 10 ML",51241120-45-661-57 || 51241120-45-661-57,,11
-Lamotrigina,100 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,Lamotrigina 100 mg comp,LAMOTRIGINA 100 MG COMPRIMIDO,51260935-28-164-956,,11
-Lamotrigina,50 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,Lamotrigina 50 mg CM,LAMOTRIGINA 50 MG COMPRIMIDO,51142944-532-3-24,,11
-Lamotrigina,25 mg,CM Bucodispersable,GES / PM APS Epilepsia No Refractaria,Coincide,Lamotrigina 25 mg comp bucodispersable,LAMOTRIGINA 25 MG CM,,,11
-Lanatósido C,"0,2 mg/ml",AM,,Revisar,,,,"mismo principio activo con otra dosis en planilla: Lanatosido C 0,4mg/2ml amp",11
-Latanoprost,"0,01%",Sol. Oft.,Uso exclusivo y restringido para UAPO (Programa Resolutividad),Revisar,,,,"mismo principio activo con otra dosis en planilla: Latanoprost 0,005% solución oftálmica | Latanoprost 0,005% solución oftálmica",11
-Levetiracetam,100 mg/ml,Sol. Oral,GES / PM APS Epilepsia No Refractaria,Coincide,Levetiracetam 100 mg/ml Solución Oral,LEVETIRACETAM 100 MG/ML FC 300 ML,51260952-45-175-89,,11
-Levetiracetam,1000 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,Levetiracetam 1000 mg comp,LEVETIRACETAM 1000 MG COMPRIMIDO,51260952-28-186-956,,11
-Levetiracetam,500 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,Levetiracetam 500 mg comp,LEVETIRACETAM 500 MG COMPRIMIDO,51260952-28-547-956,,11
-Levocetirizina,5 mg,CM,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital y UAPORRINO,Coincide,Levocetirizina 5 mg comp || Levocetirizina 5 mg/ml gotas y/o 2.5 mg/5ml jarabe,"LEVOCETIRIZINA 5 MG COMPRIMIDO || LEVOCETIRIZINA 2,5 MG/5 ML FC 100 A 150 ML",51142967-508-3-25 || 51260957-45-289-40,,11
-Levocetirizina,5 mg/ml y/o 2.5 mg/5 ml,FR Gts. y/o Sol. Oral,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,Coincide,Levocetirizina 5 mg comp || Levocetirizina 5 mg/ml gotas y/o 2.5 mg/5ml jarabe,"LEVOCETIRIZINA 5 MG COMPRIMIDO || LEVOCETIRIZINA 2,5 MG/5 ML FC 100 A 150 ML",51142967-508-3-25 || 51260957-45-289-40,,11
-Levodopa/Carbidopa,250/25 mg,CM,GES / PM APS Parkinson,Coincide,Levodopa/Carbidopa 250/25 mg comp,LEVODOPA 250 MG - CARBIDOPA 25 MG COMPRIMIDO,51144041-28-377-956,,12
-Levonorgestrel,"0,03 mg",CM,PM APS Salud Sexual y Reproductiva,Coincide,"Etinilestradiol/levonorgestrel 0,03 mg/0,15 mg comp || Levonorgestrel 0,03 mg comp","LEVONORGESTREL + ETINILESTRADIOL 0.15 MG / 0.03MG X 28 COMPRIMIDOS. || LEVONORGESTREL 0,03 MG CICLO 28 Ó 35 CM",51144226-11-3-79 || 51260963-24-410-1018,,12
-Levonorgestrel,"0,75 mg",Implante SC,PM APS Salud Sexual y Reproductiva,Coincide,"Levonorgestrel 0,75 Implante || Levonorgestrel 0,75 mg DIU || Levonorgestrel 1,5 mg comp y/o levonorgestrel 0.75 mg comp || Levonorgestrel 1,5 mg comp y/o levonorgestrel 0.75 mg comp","LEVONORGESTREL IMPLANTE 2 X 0,75 MG || LEVONORGESTREL 20 MCG/24 HRS SISTEMA INTRAUTERINO || LEVONORGESTREL 1,5 MG CM || LEVONORGESTREL 750 MCG COMPRIMIDO",51260964-136-100-956 || 51260963-3-306-956 || 51260963-28-122-956 || 51260963-28-100-956,,12
-Levonorgestrel,20 mcg/hora,DIU,PM APS Salud Sexual y Reproductiva,Revisar,,,,"mismo principio activo con otra dosis en planilla: Etinilestradiol/levonorgestrel 0,03 mg/0,15 mg comp | Levonorgestrel 0,03 mg comp | Levonorgestrel 0,75 Implante | Levonorgestrel 0,75 mg DIU",12
-Levonorgestrel,"0,75 mg y/o 1,5 mg",CM,PM APS Salud Sexual y Reproductiva,Coincide,"Levonorgestrel 0,75 Implante || Levonorgestrel 0,75 mg DIU || Levonorgestrel 1,5 mg comp y/o levonorgestrel 0.75 mg comp || Levonorgestrel 1,5 mg comp y/o levonorgestrel 0.75 mg comp","LEVONORGESTREL IMPLANTE 2 X 0,75 MG || LEVONORGESTREL 20 MCG/24 HRS SISTEMA INTRAUTERINO || LEVONORGESTREL 1,5 MG CM || LEVONORGESTREL 750 MCG COMPRIMIDO",51260964-136-100-956 || 51260963-3-306-956 || 51260963-28-122-956 || 51260963-28-100-956,,12
-Levotiroxina,100 mcg,CM,GES / PM APS Hipotiroidismo,Coincide,Levotiroxina 100 mcg comp,LEVOTIROXINA 100 MCG COMPRIMIDO.,51144001-160-3-24,,12
-Levotiroxina,50 mcg,CM,GES / PM APS Hipotiroidismo,Coincide,Levotiroxina 50 mcg comp,LEVOTIROXINA 50 MCG COMPRIMIDO,51144042-28-525-956,,12
-Lidocaína,2% c/vasoconstrictor,AM,Uso Odontológico / Alternativa Mepivacaína,Coincide,Lidocaína 2% ampolla 5 ml,LIDOCAINA CLORHIDRATO 2 % AM 5ML,51260967-5-115-1,,12
-Lidocaína,2%/5 ml,AM,,Coincide,Lidocaína 2% ampolla 5 ml,LIDOCAINA CLORHIDRATO 2 % AM 5ML,51260967-5-115-1,,12
-Lidocaína,3% s/vasoconstrictor,AM,Uso odontológico / Alternativa Mepivacaína,Revisar,,,,mismo principio activo con otra dosis en planilla: Lidocaína 2% ampolla 5 ml,12
-Loratadina,10 mg,CM,GES,Coincide,Loratadina 10 mg CM,LORATADINA 10 MG COMPRIMIDO,51143002-140-3-24,,12
-Lorazepam,4mg/ml,AM,,Coincide,Lorazepam 4 mg/2 ml amp,LORAZEPAM AMP 4 MG/2 ML,51260989-5-457-704,,12
-Lorazepam,2 mg,CM,,Coincide,Lorazepam 2mg comp. || Lorazepam 4 mg/2 ml amp,LORAZEPAM 2 MG COMPRIMIDO || LORAZEPAM AMP 4 MG/2 ML,51260989-28-278-704 || 51260989-5-457-704,,12
-Losarán,50 mg,CM,GES / PRAPS FOFAR,Sin par en planilla,,,,,12
-Lubricante gel hidrosoluble,Según disponibilidad,Gel,PM APS Salud Sexual y Reproductiva,Coincide,Gel lubricante intimo || Preservativo lubricado,GEL LUBRICANTE INTIMO 50 GR || PRESERVATIVOS LUBRICADOS 1 UD,15121520-95-116 || 53131606-3-704,,12
-Medroxiprogesterona Acetato,"104 mg/0,65 ml",FA,PM APS Salud Sexual y Reproductiva,Coincide,"Medroxiprogesterona Acetato 104 mg/0,65 ml amp","MEDROXIPROGESTERONA 104 MG/0,65 ML (160 MG/ML) INYECTABLE",51181801-62-801-956,,12
-Medroxiprogesterona Acetato,150 mg,FA,PM APS Salud Sexual y Reproductiva,Coincide,Medroxiprogesterona Acetato 150 mg FA,MEDROXIPROGESTERONA ACET. 150 MG,51143024-62-3-1,,12
-Medroxiprogesterona/Estradiol,25/5 mg/ml,FA,PM APS Salud Sexual y Reproductiva,Coincide,Didrogesterona/Estradiol 5/1 Mg comp || Medroxiprogesterona Acetato/Estradiol Cipionato 25/5 mg amp,DIDROGESTERONA/ESTRADIOL 5/1 MG CICLO X 28 CM || MEDROXIPROGESTERONA ESTRADIOL 25/5MG JRP,51181904-24-1532-956 || 51143020-5-55-147,,12
-Melatonina,3 mg,CM,PRAPS CPU APS,Coincide,Melatonina 3 mg comp,MELATONINA 3 MG CAPSULAS,12162207-21-6935,,12
-Meloxicam,15 mg,CM,GES / Criterios de Beers,Coincide,Meloxicam 15 mg comp,MELOXICAM 15 MG COMPRIMIDO,51143032-234-3-24,,12
-Metadona,10 mg,CM,Coordinación territorial con Hospital para Cuidado Paliativo y alivio del dolor GES,Coincide,Metadona 10 mg comp,METADONA 10 MG COMPRIMIDO,51143047-140-3-24,,12
-Metamizol,1 gr/2 ml,AM,PRAPS CPU APS,Revisar,Metamizol 1 gr amp,METAMIZOL SODICO AMP 1000 MG/2 ML,51142009-106-3-1,dosis en base sin par: 2,12
-Metamizol,300 mg,CM,PRAPS CPU APS,Coincide,Metamizol 300 mg comp,METAMIZOL SODICO 300 MG COMPRIMIDO,51142009-419-3-24,,12
-Metformina,1000 mg,CM LP,GES / PRAPS FOFAR,Coincide,Metformina 1000 mg comp LP,METFORMINA 1000 MG CM LIBERACIÓN MODIFICADA,51143044-28-186-6841,,12
-Metildopa,250 mg,CM,GES,Coincide,Metildopa 250 mg comp,METILDOPA 250 MG COMPRIMIDO,51144058-28-77,,13
-Metilfenidato,10 mg,CM,GES / Criterios de Beers,Coincide,Metilfenidato 10 mg comp,METILFENIDATO 10 MG COMPRIMIDO,51143063-140-3-24,,13
-Metoclopramida,10 mg/2 ml,AM,PRAPS CPU APS,Coincide,Metoclopramida 10 mg/2 ml amp || Metoclopramida clorhidrato 10 mg comp,METOCLOPRAMIDA 10 MG/2 ML (5 MG/ML) INYECTABLE || METOCLOPRAMIDA 10 MG COMPRIMIDO,51171806-142-3-1 || 51171806-140-3-24,,13
-Metoclopramida,2mg/ml,Gotas,PRAPS CPU APS,Revisar,Metoclopramida 10 mg/2 ml amp,METOCLOPRAMIDA 10 MG/2 ML (5 MG/ML) INYECTABLE,51171806-142-3-1,forma base LIQ vs planilla INY,13
-Metoclopramida,10 mg,CM,PRAPS CPU APS,Coincide,Metoclopramida 10 mg/2 ml amp || Metoclopramida clorhidrato 10 mg comp,METOCLOPRAMIDA 10 MG/2 ML (5 MG/ML) INYECTABLE || METOCLOPRAMIDA 10 MG COMPRIMIDO,51171806-142-3-1 || 51171806-140-3-24,,13
-Metronidazol,"0,75%",Gel,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,Coincide,"Metronidazol 0,75% GEL","METRONIDAZOL 0,75% (7,5 MG/G) GEL",51101603-3-100-1141,,13
-Metronidazol,500 mg,CM,GES,Coincide,Metronidazol 500 mg comp || Metronidazol 500 mg Ovulos,METRONIDAZOL 500 MG COMPRIMIDO || METRONIDAZOL 500 MG OVULO,51101603-547-3-25 || 51101603-547-0-69,,13
-Metronidazol,500 mg,Ovulo,,Coincide,Metronidazol 500 mg comp || Metronidazol 500 mg Ovulos,METRONIDAZOL 500 MG COMPRIMIDO || METRONIDAZOL 500 MG OVULO,51101603-547-3-25 || 51101603-547-0-69,,13
-Midazolam,5mg/ml,AM,En cajón de ronda PSR / PRAPS CPU APS,Coincide,Midazolam 5mg/ml amp y/o 15mg/3ml amp || Midazolam 5mg/ml amp y/o 15mg/3ml amp,MIDAZOLAM 5 MG/5 ML (1 MG/ML) INYECTABLE || MIDAZOLAM 15 MG/3 ML AMP,51143082-509-3-1 || 51143082-235-3-81,,13
-Mirtazapina,15 mg,CM,Uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades),Coincide,Mirtazapina 15 mg comp,MIRTAZAPINA 15 MG COMPRIMIDO,51143086-28-234-1113,,13
-Mirtazapina,30 mg,CM,GES. Otro uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades) / PRAPS CPU APS,Coincide,Mirtazapina 30 mg comp,MIRTAZAPINA 30 MG COMPRIMIDO,51143086-28-411-956,,13
-Misoprostol,200 mcg/dosis,Ovulo,Uso exclusivo y restringido en SAR,Sin par en planilla,,,,,13
-Mometasona,50 mcg/dosis,FR Inh.,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),Sin par en planilla,,,,,13
-Morfina,10 mg/ml,AM,GES / PRAPS CPU APS,Coincide,Morfina 10 mg/ml AM,MORFINA 10 MG/ML INYECTABLE,51144302-146-3-1,,13
-Morfina,30 mg,CM,PRAPS CPU APS,Coincide,Morfina 30 mg comp,MORFINA 30 MG CAPSULA LIBERACION MODIFICADA,51144302-411-3-24,,13
-Morfina,20 mg/ml,FR Gts.,PRAPS CPU APS,Coincide,Morfina 20 mg/ml solución oral fr 20 a 60 ml,MORFINA 20 MG/ML SOL.ORA 60 ML,51143097-87-316-134,,13
-Naloxona,"0,4 mg/ml",AM,,Coincide,"Naloxona 0,4 mg/ml AM","NALOXONA 0,4 MG/ML INYECTABLE",51143128-83-3-1,,13
-Naproxeno,550 mg,CM,,Coincide,Naproxeno sodico 550 mg comp.rec.,NAPROXENO 550 MG COMPRIMIDO,51143127-28-577-956,,13
-Nifedipino,20 mg,CM,GES / Criterios de Beers,Revisar,,,,mismo principio activo con otra dosis en planilla: Nifedipino 10 mg comprimidos,13
-Nifedipino,10 mg,CM,,Coincide,Nifedipino 10 mg comprimidos,NIFEDIPINO 10 MG COMPRIMIDO,51143146-28-140-956,,13
-Nistatina,100.000 UI,Susp. Oral,PRAPS CPU APS,Coincide,Nistatina 100.000UI Suspensión Oral,NISTATINA 100.000 UI/ML SUSPENSION ORAL,51144028-183-89-41,,13
-Nitroglicerina,50 mg/10 ml,AM,,Coincide,Nitroglicerina 50 mg/ 10 ml AM,NITROGLICERINA 50 MG/10 ML (5 MG/ML) INYECTABLE,51144079-5-3-741,,14
-Norepinefrina,4mg/4ml,AM,Uso exclusivo SAR,Coincide,Norepinefrina 4mg/4ml sol.iny.,NOREPINEFRINA 4 MG/4 ML (1 MG/ML) INYECTABLE,51143165-458-3-1,,14
-Noretisterona/Estradiol,50/5 mg/ml,AM,PM APS Salud Sexual y Reproductiva,Coincide,Didrogesterona/Estradiol 5/1 Mg comp || Noretisterona enantato/Estradiol valerato 50/5 mg amp,DIDROGESTERONA/ESTRADIOL 5/1 MG CICLO X 28 CM || NORETISTERONA/ESTRADIOL 50/5MG JRP,51181904-24-1532-956 || 51144386-85-362-8,,14
-Olanzapina,10 mg,FA,Uso exclusivo SAR,Sin par en planilla,,,,,14
-Omeprazol,40 mg,FA,Uso exclusivo SAR,Revisar,,,,mismo principio activo con otra dosis en planilla: Omeprazol 20 mg CP,14
-Omeprazol,20 mg,CM / CP,GES / PRAPS CPU APS,Coincide,Omeprazol 20 mg CP,OMEPRAZOL 20 MG CAPSULA,51143188-310-3-25,,14
-Ondansetrón,8 mg,CM,PRAPS CPU APS,Coincide,Ondansetron 8 mg / 4 ml amp || Ondansetron 8 mg comprimidos,ONDANSETRON 8 MG/4 ML (2 MG/ML) INYECTABLE || ONDANSETRON 8 MG COMPRIMIDO,51171816-626-3-81 || 51171816-625-3-24,,14
-Ondansetrón,2 mg/ml 4 ml,FA,PRAPS CPU APS,Coincide,Ondansetron 4 mg/2ml amp || Ondansetron 8 mg / 4 ml amp,ONDANSETRON 4 MG/2 ML (2 MG/ML) INYECTABLE || ONDANSETRON 8 MG/4 ML (2 MG/ML) INYECTABLE,51171816-457-3-1 || 51171816-626-3-81,,14
-Oseltamivir,12mg/ml,Sol. Oral,,Coincide,Oseltamivir 12 mg/ml Solución Oral y/o 6 mg/ml,OSELTAMIVIR 12 MG/ML JAR 75 ML,51143182-58-203-7253,,14
-Oseltamivir,75 mg,CM,,Coincide,Oseltamivir 75 mg comp,OSELTAMIVIR 75 MG CAPSULA,51143190-618-3-15,,14
-Oxcarbazepina,300 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,Oxcarbazepina 300 mg comp,OXCARBAZEPINA CM 300 MG,51143188-28-419-956,,14
-Oxcarbazepina,60 mg/ml,Sol. Oral,GES / PM APS Epilepsia No Refractaria,Coincide,Oxcarbazepina 60 mg/ml suspensión oral,OXCARBAZEPINA 60 MG/ML SOL.ORA FRASCO,51143188-87-592-1501,,14
-Oxicodona,10 mg y/o 20 mg y/o 40 mg,CM / CM LP,Coordinación territorial con Hospital para Cuidado Paliativo y alivio del dolor GES,Coincide,Oxicodona 10 mg y/o 20 mg y/o 40 mg comp L.P,PENDIENTE,,,14
-Oxido de Zinc,Según disponibilidad,Crema / Ung.,,Coincide,Oxido de Zinc (P. Lassar o P. Cocedura) 30 gr,OXIDO DE ZINC (P. LASSAR O P. COCEDURAS) POMADA 30 GRS.,51143680-55-3-76,,14
-Oxitocina,100 UI/ml,AM,En cajón de ronda PSR,Revisar,,,,mismo principio activo con otra dosis en planilla: Oxitocina 10 UI/ml ampolla,14
-Paracetamol,100 mg/ml,FA,Uso exclusivo SAR,Revisar,Paracetamol 100 mg/ml Gotas,PARACETAMOL 100 MG/ML GOTAS ORALES,51143224-31-44-80,forma base INY vs planilla LIQ,14
-Paracetamol,100 mg/ml,FR Gts.,GES,Coincide,Paracetamol 100 mg/ml Gotas,PARACETAMOL 100 MG/ML GOTAS ORALES,51143224-31-44-80,,14
-Paracetamol,125 mg,Supositorio,Alternativa Metamizol 250 mg,Coincide,Paracetamol 125 mg Supositorio,PARACETAMOL 125 MG SUPOSITORIO,51143224-217-3-86,,14
-Paracetamol,500 mg,CM,GES,Coincide,Paracetamol 500 mg comp,PARACETAMOL 500 MG COMPRIMIDO,51143222-28-547-956,,14
-Paracetamol,160 mg,CM,Alternativa 80 mg CM,Revisar,,,,mismo principio activo con otra dosis en planilla: Paracetamol 100 mg/ml Gotas | Paracetamol 125 mg Supositorio | Paracetamol 500 mg comp | Paracetamol 80 mg comp,14
-Pargeverina Clorhidrato,5 mg/ml y/o 2.5 mg/5 ml,FR Gts. y/o Sol. Oral,,Coincide,Pargeverina 5 mg / 1 ml amp || Pargeverina 5 mg/ml gotas,PARGEVERINA 5 MG/ML GOTAS ORALES FCO X 15 ML || PARGEVERINA CLORHIDRATO 5 MG/ML AM UNIDAD,51143770-335-518-1501 || 51144096-5-518-5881,"La planilla cubre solo una de las presentaciones (""y/o""): falta 2.5",14
-Paroxetina,20 mg,CM,GES,Coincide,Paroxetina 20 mg CM,PAROXETINA 20 MG COMPRIMIDO,51143233-310-3-25,,14
-Penicilina Benzatina,1.200.000 UI,FA,,Coincide,Penicilina Benzatina 1.200.000 UI FA,PENICILINA-G BENZATINA FA 1.200.000 UI,51144322-129-3-42,,14
-Penicilina sódica,1.000.000 y/o 2.000.000 UI,FA,GES,Coincide,Penicilina sódica 1.000.000 UI FA,PENICILINA-G SODICA 1.000.000 U.I IV/IM FA,51144322-128-3-81,"La planilla cubre solo una de las presentaciones (""y/o""): falta 2000000",14
-Picosulfato de sodio,"7,5 mg/ml",FR Gts.,PRAPS CPU APS,Coincide,"Picosulfato de sodio 7,5 mg/ml gotas","PICOSULFATO DE SODIO 7,5 MG/ML FC",51143258-45-609-956,,14
-Pirazinamida,500 mg,CM,Programa TBC. Abastecimiento centralizado,Coincide,Pirazinamida 500 mg comp,PIRAZINAMIDA 500 MG COMPRIMIDO,51143275-547-3-24,,14
-Piridoxina,100 mg/ml,AM,,Coincide,Piridoxina 100 mg/ml amp,PIRIDOXINA 100 MG/ML INYECTABLE,51144330-175-3-1,,14
-Piridoxina,50 mg,CM / CM LP,Programa TBC. Abastecimiento centralizado,Coincide,Piridoxina 50 mg comp,PIRIDOXINA 50 MG,51144126-28-532-4101,,15
-Piridoxina,10 mg,CM / CM LP,Programa TBC. Abastecimiento centralizado,Revisar,,,,mismo principio activo con otra dosis en planilla: Piridoxina 100 mg/ml amp | Piridoxina 50 mg comp,15
-Polietilenglicol,Según disponibilidad,Unidad,PRAPS CPU APS,Coincide,Polietilenglicol 3350 sobre,POLIETILENGLICOL (3350) 1 GR PLOV FRASCO,51144132-77-103-1501,,15
-Polivitaminicos ACD,Según disponibilidad,FR Gts.,,Coincide,Polivitamínicos ACD Gotas,POLIVITAMINICO ACD GOTAS FC 30 mL,51142420-415-3-41,,15
-Pomada Azufrada,6%,Crema / Ung.,,Coincide,Pomada Azufrada 6% crema,VASELINA AZUFRADA 6% PT 40 GR.,51143653-80-3-103,,15
-Pramipexole,"0,25 mg",CM,GES / PM APS Parkinson,Coincide,"Pramipexol 0,25 mg comp","PRAMIPEXOL 0,25 MG COMPRIMIDO",51143300-75-3-24,,15
-Pramipexole,1 mg,CM,GES / PM APS Parkinson,Coincide,Pramipexole 1 mg CM,PRAMIPEXOL 1 MG COMPRIMIDO,51143300-112-3-24,,15
-Prednisona,20 mg,CM,GES,Coincide,Prednisona 20 mg comp || Prednisona 20 mg/5ml Solución Oral,PREDNISONA 20 MG COMPRIMIDO || PREDNISONA 20 MG/5 ML SUSPENSION ORAL,51143312-310-3-24 || 51143312-339-3-41,,15
-Prednisona,20 mg/5 ml,Sol. Oral,GES / PM APS IRA-ERA,Coincide,Prednisona 20 mg comp || Prednisona 20 mg/5ml Solución Oral || Prednisona 5 mg CM,PREDNISONA 20 MG COMPRIMIDO || PREDNISONA 20 MG/5 ML SUSPENSION ORAL || PREDNISONA 5 MG COMPRIMIDO,51143312-310-3-24 || 51143312-339-3-41 || 51143312-508-3-24,,15
-Prednisona,5 mg,CM,GES,Coincide,Prednisona 20 mg/5ml Solución Oral || Prednisona 5 mg CM,PREDNISONA 20 MG/5 ML SUSPENSION ORAL || PREDNISONA 5 MG COMPRIMIDO,51143312-339-3-41 || 51143312-508-3-24,,15
-Pregabalina,75 mg y/o 75 mg LP,CM / CP,PRAPS CPU APS,Coincide,Pregabalina 75 mg cap,PREGABALINA 75 MG CAPSULA,51143314-618-3-24,,15
-Preservativo lubricado,Según disponibilidad,Unidad,PM APS Salud Sexual y Reproductiva,Coincide,Gel lubricante intimo || Preservativo lubricado,GEL LUBRICANTE INTIMO 50 GR || PRESERVATIVOS LUBRICADOS 1 UD,15121520-95-116 || 53131606-3-704,,15
-Primidona,250 mg,CM,,Coincide,Primidona 250 mg comp,PRIMIDONA 250 MG COMPRIMIDO,51143318-28-375-956,,15
-Progesterona micronizada,100 mg,CM,PM APS Salud Sexual y Reproductiva,Coincide,Progesterona micronizada 100 mg comp,PROGESTERONA 100 MG CAPSULA,51143324-164-3-92,,15
-Progesterona micronizada,200 mg,CM,PM APS Salud Sexual y Reproductiva,Coincide,Progesterona micronizada 200 mg comp,PROGESTERONA 200 MG CM MICRONIZADA,51143324-28-321-147,,15
-Propanolol,40 mg,CM,GES,Coincide,Propanolol 40 mg comp,PROPANOLOL 40 MG COMPRIMIDO,51143333-466-3-24,,15
-Propanolol,1 mg/ml,AM,,Coincide,Propanolol 1 mg/ml amp,PROPANOLOL AM 1MG/1ML,51143333-118-3-1,,15
-Proparacaína,"0,50%",Sol. Oft.,,Coincide,"Proparacaína 0,5% solución oftálmica","PROPARACAINA 0,5% (5 MG/ML) COLIRIO",51143330-518-41-82,,15
-Propinoxato y/o Pargeverina,5 mg/mL,AM,,Coincide,Pargeverina 5 mg / 1 ml amp || Pargeverina 5 mg/ml gotas,PARGEVERINA 5 MG/ML GOTAS ORALES FCO X 15 ML || PARGEVERINA CLORHIDRATO 5 MG/ML AM UNIDAD,51143770-335-518-1501 || 51144096-5-518-5881,,15
-Quetiapina,100 mg,CM,PRAPS CPU APS,Coincide,Quetiapina 100 mg comp,QUETIAPINA 100 MG COMPRIMIDO,51143344-164-3-25,,15
-Quetiapina,25 mg,CM,GES / PM APS Parkinson,Coincide,Quetiapina 25 mg comp,QUETIAPINA 25 MG COMPRIMIDO,51143344-355-3-25,,15
-Ranitidina,50 mg/2 ml,AM,,Coincide,Ranitidina 50 mg/2 ml amp,RANITIDINA 50MG/2ML SOL INY IV-IM AM/FAM,51143359-535-3-81,,15
-Rifampicina,100 mg/5 ml,Sol. Oral,Programa TBC. Abastecimiento centralizado,Revisar,Rifampicina 100 mg/5 ml Suspensión Oral,RIFAMPICINA 100 MG/5 ML SUSPENSION ORAL,51143375-173-3-41,forma base LIQ vs planilla INY,15
-Rifampicina,150 mg,CP,Programa TBC. Abastecimiento centralizado,Revisar,Rifampicina 150 mg cap || Rifampicina/Isoniazida comp 150 mg/150 mg comp,RIFAMPICINA 150 MG CAPSULA || RIFAMPICINA E ISONIAZIDA CM 150/150,51143375-240-3-15 || 51143375-28-240-704,forma base SOL vs planilla INY,15
-Rifampicina,600 mg,FA,Programa TBC. Abastecimiento centralizado,Coincide,Rifampicina 600 mg amp,RIFAMPICINA 600 MG FA,51143374-46-593-956,,15
-Rifampicina/ Isoniazida/ Pirazinamida/ Etambutol,150/75/400/275 mg,CM / CP,Programa TBC. Abastecimiento centralizado,Revisar,Rifampicina/Isoniazida 75 mg/50 mg comp || Rifampicina/Isoniazida comp 150 mg/150 mg comp,RIFAMPICINA/ISONIAZIDA 75/50 MG CM UNIDAD || RIFAMPICINA E ISONIAZIDA CM 150/150,51102003-28-1483-5881 || 51143375-28-240-704,"dosis en base sin par: 275, 400; forma base SOL vs planilla INY",16
-Rifampicina/Isoniazida,150/75 mg,CM / CP,Programa TBC. Abastecimiento centralizado,Revisar,Rifampicina 150 mg cap || Rifampicina/Isoniazida 75 mg/50 mg comp || Rifampicina/Isoniazida comp 150 mg/150 mg comp,RIFAMPICINA 150 MG CAPSULA || RIFAMPICINA/ISONIAZIDA 75/50 MG CM UNIDAD || RIFAMPICINA E ISONIAZIDA CM 150/150,51143375-240-3-15 || 51102003-28-1483-5881 || 51143375-28-240-704,forma base SOL vs planilla INY,16
-Rifampicina/Isoniazida,75/50 mg,CM / CM DIS,Programa TBC. Abastecimiento centralizado,Revisar,Rifampicina/Isoniazida 75 mg/50 mg comp,RIFAMPICINA/ISONIAZIDA 75/50 MG CM UNIDAD,51102003-28-1483-5881,forma base SOL vs planilla INY,16
-Rifampicina/Isoniazida,300/300 mg,CM / CP,Programa TBC. Abastecimiento centralizado,Coincide,Isoniazida 300 mg comp || Isoniazida 300 mg/ 5 ml amp,ISONIAZIDA CM 300 MG || ISONIAZIDA 300 MG AMP 5 ML,51260895-28-5-88 || 51260895-5-419-114,,16
-Rifapentina,150 mg,CM,Programa TBC. Abastecimiento centralizado,Coincide,Rifapentina 150 mg comp,RIFAPENTINA 150 MG CM,51101606-28-240-704,,16
-Risperidona,1 mg,CM,GES / PRAPS CPU APS,Coincide,Risperidona 1 mg comp || Risperidona 1mg/ml gotas,RISPERIDONA 1 MG COMPRIMIDO || RISPERIDONA 1 MG/ ML FC X 30 ML.,51141704-112-3-24 || 51141704-118-89-41,,16
-Risperidona,1 mg/ml,FR Gts.,GES / Otros usos exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades) / PRAPS CPU APS,Coincide,Risperidona 1 mg comp || Risperidona 1mg/ml gotas,RISPERIDONA 1 MG COMPRIMIDO || RISPERIDONA 1 MG/ ML FC X 30 ML.,51141704-112-3-24 || 51141704-118-89-41,,16
-S.P Glucosa,10% 250 y/o 500 y/o 1000 ml,Bolsa / Matraz,,Sin par en planilla,,,,,16
-S.P Glucosa,5% 100 ml y/o 250 ml,Bolsa / Matraz,,Sin par en planilla,,,,,16
-S.P Glucosa,5% 500 ml y/o 1000 ml,Bolsa / Matraz,,Sin par en planilla,,,,,16
-S.P Glucosalino,500 ml y/o 1000 ml,Bolsa / Matraz,,Sin par en planilla,,,,,16
-S.P Ringer Lactato,500 ml,Bolsa / Matraz,,Sin par en planilla,,,,,16
-Salbutamol,100 mcg/dosis,FR Inh.,GES / PM APS IRA-ERA,Revisar,,,,mismo principio activo con otra dosis en planilla: Salbutamol 5mg/ml solución p/nebulización,16
-Salbutamol,5mg/ml,Sol. p/nebulizar,,Coincide,Salbutamol 5mg/ml solución p/nebulización,SALBUTAMOL 5MG/ML SOL.NEBU FRA 20ML,51143414-45-3-41,,16
-Sales de Rehidratación Oral,60 mEq de sodio/lt,Unidad,,Coincide,Sales de Rehidratación Oral 60 mEq de sodio/lt y/o 75 mEq,SALES PARA REHIDRATACION ORAL 60 A 75 MEQ/LT,51144426-587-79-79,,16
-Sales de Rehidratación Oral,90 mEq de sodio/lt,Unidad,,Coincide,Sales de Rehidratación Oral 90 mEq de sodio/lt,SALES PARA REHIDRATACION ORAL 90 MEQ,51143417-77-651-20,,16
-Salmeterol,25 mcg,FR Inh.,PM APS IRA-ERA,Coincide,Salmeterol 25 mcg inhalador,SALMETEROL 25 MCG/DOSIS AEROSOL PARA INHALACION,51143411-351-3-41,,16
-Sertralina,50 mg,CM,GES / PRAPS CPU APS. Alternativa 100 mg CM,Coincide,Sertralina 50 mg comp,SERTRALINA CM 50 MG,51143424-532-3-24,,16
-Sodio Cloruro,"0,90%",AM,,Revisar,,,,mismo principio activo con otra dosis en planilla: Cloruro de potasio 10% 10 ml,16
-Sodio Cloruro,"0,9% 500 ml y/o 1000 ml",Bolsa / Matraz,,Revisar,,,,mismo principio activo con otra dosis en planilla: Cloruro de potasio 10% 10 ml,17
-Sulfadiazina de Plata,1%,Crema / Ung.,,Revisar,,,,mismo principio activo con otra dosis en planilla: Sulfadiazina de Plata Pote 30 gr,17
-Sulfato de Magnesio,25%,AM,En cajón de ronda PSR,Coincide,Sulfato de magnesio 25% de 5 ml,SULFATO DE MAGNESIO AMP 25%,51143464-37-115-1,,17
-Suxametonio,100 mg/5 ml,AM,,Coincide,Suxametonio 100 mg/5 ml amp,SUCCINILCOLINA (SUXAMETONIO) AMP 100 MG/5 ML,51144146-164-3-1,,17
-T de Cobre,Según disponibilidad,Unidad,PM APS Salud Sexual y Reproductiva,Coincide,T de Cobre,DISPOSITIVO INTRAUTERINO (TCU),96134113-96-8431,,17
-Tenecteplase,50 mg,FA,GES,Coincide,Tenecteplase 50 mg amp,TENECTEPLASA 50 MG INYECTABLE,51143515-5-532-14,,17
-Tiamazol,10 mg y/o 5 mg,CM,Según indicación de especialidad,Coincide,Tiamazol 10 mg comp,TIAMAZOL 10 MG COMPRIMIDO,51143543-140-3-24,"La planilla cubre solo una de las presentaciones (""y/o""): falta 5",17
-Tiamina clorhidrato,30 mg/ml,AM,,Coincide,Tiamina clorhidrato 30 mg/1 ml amp,TIAMINA 30 MG/ML INYECTABLE,51143544-414-3-1,,17
-Tibolona,"2,5 mg",CM,PM APS Salud Sexual y Reproductiva,Coincide,"Tibolona 2,5 mg comp","TIBOLONA 2,5 MG COMPRIMIDO",51143547-285-3-24,,17
-Timolol,"0,50%",Sol. Oft.,Uso exclusivo y restringido para UAPO (Programa Resolutividad),Coincide,"Dorzolamida/ Timolol 2% / 0,5% solucion oftalmica || Timolol 0,5% solución oftálmica","DORZOLAMIDA + TIMOLOL 2G/0,5G/100 ML SOL. OFT. FC 5 ML || TIMOLOL 0,5% (5 MG/ML) COLIRIO",51260529-85-276-131 || 51241115-86-12-14,,17
-Topiramato,100 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,Topiramato 100 mg compo,TOPIRAMATO 100 MG CM,51143574-164-3-25,,17
-Tramadol,100 mg/ml,FR Gts.,GES / PM APS Artrosis Leve y Moderada de Cadera,Coincide,Tramadol 100 mg comp LP || Tramadol 100 mg/ml Gotas || Tramadol 100mg/2 ml amp,TRAMADOL 100 MG CM L.P || TRAMADOL FRASCO GOTAS 100 MG/ML /10 ML || TRAMADOL AMPOLLAS 100 MG/2 ML,51143579-164-3-24 || 51143589-45-175-14 || 51143579-169-3-1,,17
-Tramadol,100mg/2 ml,AM,,Coincide,Tramadol 100 mg comp LP || Tramadol 100 mg/ml Gotas || Tramadol 100mg/2 ml amp,TRAMADOL 100 MG CM L.P || TRAMADOL FRASCO GOTAS 100 MG/ML /10 ML || TRAMADOL AMPOLLAS 100 MG/2 ML,51143579-164-3-24 || 51143589-45-175-14 || 51143579-169-3-1,,17
-Tramadol,50 mg,CM,GES / PM APS Artrosis Leve y Moderada de Cadera,Coincide,Tramadol 50 mg comp,TRAMADOL CP 50 MG,51143578-532-3-15,,17
-Tramadol,100 mg,CM LP,PRAPS CPU APS,Coincide,Tramadol 100 mg comp LP || Tramadol 100 mg/ml Gotas || Tramadol 100mg/2 ml amp,TRAMADOL 100 MG CM L.P || TRAMADOL FRASCO GOTAS 100 MG/ML /10 ML || TRAMADOL AMPOLLAS 100 MG/2 ML,51143579-164-3-24 || 51143589-45-175-14 || 51143579-169-3-1,,17
-Tramadol / Paracetamol,"37,5/325 mg",CM,Uso exclusivo PRAPS CPU APS,Coincide,"Tramadol 37,5 mg+ paracetamol 325 mg comp LP","TRAMADOL + PARACETAMOL 37,5 MG/325 MG CM",51143590-28-450-147,,17
-Trazodona,100 mg,CM,GES / Otro uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades),Coincide,Trazodona 100 mg comp,TRAZODONA CM 100 MG,51143597-28-164-24,,17
-Trazodona,25 mg,CM,GES /. Otro uso exclusivo y restringido a pacientes contra referidos desde especialidad de Psiquiatría (no aplica a otras especialidades),Coincide,Trazodona 25 mg comp,TRAZODONA CLORHIDRATO 25 MG CM,51143597-28-355-956,,17
-Trihexifenidilo,2 mg,CM,GES / PM APS Parkinson,Coincide,Trihexifenidilo 2 mg comp,TRIHEXIFENIDILO CM 2 MG,51143597-278-3-24,,17
-Ungüento Endonasal (Bacitracina-Neomicina- Xilometazolina-Antazolina),(50.000 UI-350 mg-50 mg- 500mg) / 100g.,Ung.,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),Revisar,"Bacitracina 50.000 u.i + neomicina 0,35g + xilometazolina 0.05g (otorrino) ungüento nasal","BACITRACINA / NEOMICINA / XILOMETAZOLINA / ANTAZOLINA 500 U.I./ 3,5 MG / 0,5 MG / 5 MG UNGUENTO NASAL X 10 G",51241301-243-1671-8891,"dosis en base sin par: 100, 350, 50, 500",18
-Vaselina Liquida esterial,Según disponibilidad,10 ml,,Coincide,Vaselina liquida medicinal 125 ml,VASELINA LIQUIDA MEDICINAL FC 120 ML,51143653-45-30,,18
-Vaselina medicinal y/o glicerina,"250 ml, 1 lt y/o 2,5 mg",FC y/o Supositorios,,Revisar,,,,mismo principio activo con otra dosis en planilla: Vaselina liquida medicinal 125 ml,18
-Venlafaxina,75 mg y/o 75 mg,CM / CM LP,GES,Coincide,Venlafaxina 75 mg xr lib.prolongada caps,VENLAFAXINA 75 MG COMPRIMIDOS LIBERACION MODIFICADA,51143657-29-618-704,,18
-Verapamilo,"2,5 mg/ml",AM,,Revisar,,,,mismo principio activo con otra dosis en planilla: Verapamilo 5 mg/2 ml amp,18
-Vigabatrina,500 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,Vigabatrina 500 mg comp,VIGABATRINA 500 MG COMPRIMIDO,51143649-547-3-24,,18
-Vildagliptina,50 mg,CM,PM APS Cardiovascular,Coincide,Vildagliptina 50 mg CM,VILDAGLIPTINA 50 MG CM,51143664-28-532-5881,,18
-Zopiclona,"7,5 mg",CM,PRAPS CPU APS,Coincide,Zopiclona 7.5 mg comp.rec.,"ZOPICLONA CM 7,5 MG",51143686-608-3-24,,18
+base_principio_activo,base_dosis,base_forma,base_observacion,estado,nombre_ssasur,codigo,detalle,pagina
+Aciclovir,200 mg y/o 400 mg,CM,,Coincide,ACICLOVIR CM 400 MG,51142031-474-3-24,"La planilla cubre una sola de las presentaciones (""y/o""); se muestra la mejor opción.",3
+Aciclovir,5%,Crema / Ung.,,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: ACICLOVIR 5% CREMA X 5 GR (Sin stock),3
+Ácido acetil salicílico,100 mg,CM,GES / PRAPS FOFAR. KIT IAM,Coincide,ACIDO ACETILSALICILICO CM 100 MG,51142032-164-3-24,,3
+Ácido acetil salicílico,500 mg,CM,GES. KIT IAM,Coincide,ACIDO ACETILSALICILICO CM 500 MG,51142032-547-3-24,,3
+Ácido Fólico,1 mg,CM,GES/PM Cirrosis Hepática al alta Hospitalaria,Coincide,ACIDO FOLICO CM 1 MG,51142046-112-3-24,,3
+Ácido Fólico,5 mg,CM,GES / Alternativa Ácido Fólico 1 mg,Coincide,ACIDO FOLICO CM 5 MG,51142046-496-3-24,,3
+Ácido Tranexámico,500 mg,CM,,Coincide,ACIDO TRANEXAMICO CM 500 MG,51131811-547-3-24,,3
+Ácido Tranexámico,1 g/10 ml,FA,,Revisar,ACIDO TRANEXAMICO AMP 1000 MG/10 ML,51131811-187-3-1,dosis de la resolución sin par exacto: 1,3
+Ácido Valproico,200 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,ACIDO VALPROICO 200 MG COMPRIMIDO,51143708-321-3-25,,3
+Ácido Valproico,250 mg LP,CM,GES / PM APS Epilepsia No Refractaria,Coincide,ACIDO VALPROICO 250 MG COMPRIMIDO LIBERACION MODIFICADA,51143729-28-375-704,,3
+Ácido Valproico,250 mg/5 ml,Sol. Oral,GES / PM APS Epilepsia No Refractaria,Coincide,ACIDO VALPROICO 250 MG/5 ML FC 120 ML,51143729-45-378-30,,3
+Ácido Valproico,375 mg/ml,FR Gts.,GES / PM APS Epilepsia No Refractaria,Coincide,ACIDO VALPROICO 375 MG/ML GOTAS 25 ML,51143729-45-145-42,,3
+Adapaleno,"0,10%",Gel,Uso exclusivo Programa Resolutividad a través de Célula Dermatología H. Digital,Coincide,"ADAPALENO 0,1% (1 MG/G) GEL",51241233-7-3-48,,3
+Adenosina,6 mg/2 ml,AM,,Coincide,ADENOSINA AMP 6 MG/2 ML-,51121501-579-3-1,,3
+Agua para inyectable,500 ml,Bolsa / Matraz,,Sin par en planilla,,,,3
+Agua para inyectable,5 ml y/o 10 ml,AM,,Sin par en planilla,,,,3
+Albendazol,200 mg y/o 400 mg,CM,Alternativa Mebendazol 100 mg,Coincide,ALBENDAZOL CM 200 MG,51142078-321-3-24,"La planilla cubre una sola de las presentaciones (""y/o""); se muestra la mejor opción.",3
+Alcohol etílico,70º,Unidad,,Sin par en planilla,,,,3
+Alopurinol,100 mg,CM,Alternativa Alopurinol 300 mg,Coincide,ALOPURINOL 100 MG COMPRIMIDO,51142098-164-3-24,,3
+Alprazolam,"0,5 mg",CM,Criterios de Beers,Coincide,"ALPRAZOLAM CM 0,5 MG",51142099-87-3-24,,3
+Amikacina,500 mg/2 ml,FA,Uso exclusivo según lineamiento de PROA SSAS,Sin par en planilla,,,,3
+Amiodarona,200 mg,CM,Criterios de Beers,Coincide,AMIODARONA 200 MG COMPRIMIDO,51142114-321-3-24,,3
+Amitriptilina,25 mg,CM,GES / PRAPS CPU APS / Criterios de Beers,Coincide,AMITRIPTILINA 25 MG COMPRIMIDO,51142115-355-3-15,,4
+Amlodipino,10 mg,CM,GES / PRAPS FOFAR,Coincide,AMLODIPINO 10 MG COMPRIMIDO,51260124-28-3-24,,4
+Amlodipino,5 mg,CM,GES / PRAPS FOFAR,Coincide,AMLODIPINO 5 MG COMPRIMIDO,51142117-508-3-24,,4
+Amoxicilina,500 mg,CM,GES,Coincide,AMOXICILINA 500 MG CAPSULA,51142119-547-3-15,,4
+Amoxicilina,500 mg/5 ml,Susp. Oral,GES / Alternativa Amoxicilina 250 mg/ml,Coincide,AMOXICILINA 500 MG/5 ML FC 60 ML,51142126-45-557-134,,4
+Amoxicilina + Ac. Clavulánico,"250/62,5 mg/ml",Susp. Oral,GES / Alternativa Amox. + Ac. Clavul. 400/57 mg/ml,Coincide,AMOXICILINA + AC. CLAVULANICO 400 MG/57 MG X 5 ML FC,51260127-45-479-114,,4
+Amoxicilina + Ac. Clavulánico,875/125 mg,CM,GES / Alternativa Amox. + Ac. Clavul. 500/125mg CM,Coincide,AMOXICILINA 875 MG - ACIDO CLAVULANICO 125 MG COMPRIMIDO.,51142119-649-3-24,,4
+Anfebutamona,150 mg,CM LP,GES/PM Cesación consumo de tabaco,Coincide,BUPROPION (ANFEBUTAMONA) 150 MG CM LIBERACION MODIFICADA,51260247-28-240-4329,,4
+Antiácido,Según disponibilidad,Sol. Oral,,Sin par en planilla,,,,4
+Aripiprazol,10 mg,CM,,Coincide,ARIPIPRAZOL 10 MG CM,51142137-140-3-24,,4
+Atenolol,50 mg,CM,GES / PRAPS FOFAR,Coincide,ATENOLOL 50 MG COMPRIMIDO,51151801-532-3-24,,4
+Atorvastatina,20 mg,CM,GES / PRAPS FOFAR,Coincide,ATORVASTATINA 20 MG COMPRIMIDO,51121818-310-3-24,,4
+Atorvastatina,40 mg y/o 80 mg,CM,Uso Exclusivo y restringido a protocolo de uso en pacientes Cardiovasculares en APS,Coincide,ATORVASTATINA 40 MG COMPRIMIDO,51121818-28-466-147,"La planilla cubre una sola de las presentaciones (""y/o""); se muestra la mejor opción.",4
+Atropina,1 mg/ml,AM,En cajón de ronda PSR,Coincide,ATROPINA SULFATO 1 MG/ML AMPOLLA,51151616-118-3-1,,4
+Atropina + Papaverina,"0,5 mg/40 mg",CM,,Coincide,"ATROPINA SULFATO 0,5 MG + PAPAVERINA 40 MG COMPRIMIDO",51151616-91-3-24,,4
+Azitromicina,500 mg,CM,GES,Coincide,AZITROMICINA 500 MG COMPRIMIDO,51142158-547-3-24,,4
+Azitromicina,200 mg/5 ml,Susp. Oral,GES,Sin par en planilla,,,Mismo principio activo con otra dosis/forma: AZITROMICINA 500 MG COMPRIMIDO,4
+Betametasona,"0,05%",Crema / Ung.,,Coincide,"BETAMETASONA 0,05 % CREMA",51260194-32-6-956,,4
+Betametasona,4 mg/ml,AM,GES,Coincide,BETAMETASONA FOSFATO DISODICO 4 MG/1ML AM,51142195-460-3-1,,4
+Betaxolol,"0,50%",Sol. Oft.,Uso exclusivo y restringido para UAPO (Programa Resolutividad),Coincide,"BETAXOLOL 0,5% COLIRIO FC X 5ML",51142196-86-519-114,,4
+Bicarbonato de sodio,"8,40%",AM,,Sin par en planilla,,,"Solo figura en la planilla sin stock/no ingresado: BICARBONATO DE SODIO AL 8,4% AM 20ML (Sin stock)",4
+Bromuro de Ipratropio,20 mcg/dosis,FR Inh.,GES / PM APS IRA-ERA,Coincide,BROMURO DE IPRATROPIO 20 MCG/DO AEROSOL PARA INHALACION,51144339-45-89-57,,4
+Budesónida,200 mcg/dosis,FR Inh.,GES / PM APS IRA-ERA,Coincide,BUDESONIDA 200 MCG/DO INH FC,51142234-320-60-41,,4
+Budesónida/Formoterol,"160 mcg/4,5 mcg/dosis",FR Inh.,PM APS IRA-ERA,Sin par en planilla,,,,4
+Calcio / Colecalciferol (Vitamina D),500 mg / 800 UI,CP,GES/PM Cirrosis Hepatica al alta Hospitalaria,Sin par en planilla,,,,5
+Carbamazepina,200 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,CARBAMAZEPINA 200 MG COMPRIMIDO,51142276-321-3-24,,5
+Carbamazepina,200 mg,CM LP,GES / PM APS Epilepsia No Refractaria,Coincide,CARBAMAZEPINA 200 MG CM CAPSULA DE LIBERACIÓN MODIFICADA,51260277-28-321-6841,,5
+Carbamazepina,400 mg,CM / CM LP,GES / PM APS Epilepsia No Refractaria,Coincide,CARBAMAZEPINA 400 MG COMPRIMIDO LIBERACION MODIFICADA,51260277-28-3-105,,5
+Carbón activado,Según disponibilidad,Unidad,,Coincide,CARBON ACTIVADO 30 G POLVO,11101522-55-88-92,,5
+Carvedilol,"12,5 mg",CM,PRAPS FOFAR,Coincide,"CARVEDILOL 12,5 MG COMPRIMIDO",51260287-28-204-956,,5
+Carvedilol,25 mg,CM,PRAPS FOFAR,Coincide,CARVEDILOL 25 MG COMPRIMIDO,51260287-28-355-956,,5
+Carvedilol,"6,25 mg",CM,PRAPS FOFAR / PM Politicas Publicas (Cirrosis Hepatica al alta Hospitalaria),Coincide,"CARVEDILOL 6,25 MG COMPRIMIDO",51260287-28-582-956,,5
+Cefadroxilo,250 mg/5 ml,Susp. Oral,,Coincide,CEFADROXILO 250 MG/5 ML FC 60 ML,51260293-45-378-134,,5
+Cefadroxilo,500 mg,CM,,Coincide,CEFADROXILO 500 MG CAPSULA,51142292-547-3-24,,5
+Ceftriaxona,1 gr,FA,,Coincide,CEFTRIAXONA 1G FA,51142306-103-3-1,,5
+Celecoxib,200 mg,CM,GES / PM APS Artrosis Leve y Moderada de Cadera / Uso restringido solo tratamiento de crisis / Alternativa Etoricoxib 120 mg,Coincide,CELECOXIB 200 MG CAPSULA,51142309-321-3-15,,5
+Cianocobalamina,"0,1 mg/1 ml",AM,,Sin par en planilla,,,"Solo figura en la planilla sin stock/no ingresado: CIANOCOBALAMINA AMP 0,1 MG/1 ML (Sin stock)",5
+Ciclobenzaprina,10 mg,CM,Criterios de Beers,Coincide,CICLOBENZAPRINA CM 10 MG,51260332-28-3-24,,5
+Ciprofloxacino,500 mg,CM,,Coincide,CIPROFLOXACINO 500 MG COMPRIMIDO,51142324-547-3-24,,5
+Ciprofloxacino,"0,30%",Gotas Ótica,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),Coincide,"CIPROFLOXACINO OTICO 0,3 % FC 10 ML",51260334-45-11-14,,5
+Citalopram,20 mg,CM,GES,Coincide,CITALOPRAM 20 MG COMPRIMIDO,51142332-310-3-24,,5
+Claritromicina,250 mg/ 5ml,Susp. Oral,GES / Alternativa 125mg/ 5 ml,Coincide,CLARITROMICINA 250 MG/5 ML SUSPENSION ORAL,51260343-129-378-956,,5
+Claritromicina,500 mg,CM,GES / Alternativa Azitromicina 500 mg y/o Eritromicina 500 mg,Coincide,CLARITROMICINA 500 MG COMPRIMIDO,51142335-547-3-24,,5
+Clindamicina,300 mg,CM,GES,Sin par en planilla,,,,5
+Clobazam,10 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,CLOBAZAM 10 MG COMPRIMIDO,51142344-140-3-24,,6
+Clobetasol,"0,05%",Crema / Ung.,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,Coincide,"CLOBETASOL 0,05% (500 MCG/G) CREMA",51260351-32-6-957,,6
+Clonazepam,"0,5 mg",CM,GES,Coincide,"CLONAZEPAM CM 0,5 MG",51260359-28-87-704,,6
+Clonazepam,2 mg,CM,,Coincide,CLONAZEPAM CM 2 MG,51260359-28-278-704,,6
+Clonixinato de Lisina,100 mg/2 ml,AM,,Coincide,CLONIXINATO DE LISINA AMP 100 MG/2 ML,51260361-85-169-956,,6
+Clonixinato de Lisina,125 mg,CM,,Coincide,CLONIXINATO DE LISINA 125 MG COMPRIMIDO,51142355-217-3-25,,6
+Clopidogrel,75 mg,CM,GES,Coincide,CLOPIDOGREL 75 MG COMPRIMIDO,51142357-618-3-25,,6
+Clorfenamina,10 mg/ml,AM,Criterios de Beers,Coincide,CLORFENAMINA 10 MG/ML INYECTABLE,51142362-146-3-80,,6
+Clorfenamina,4 mg,CM,Criterios de Beers,Coincide,CLORFENAMINA 4 MG COMPRIMIDO,51142362-456-3-24,,6
+Clorfenamina,"2,5 mg/5 ml",Sol. Oral,,Sin par en planilla,,,Mismo principio activo con otra dosis/forma: CLORFENAMINA 10 MG/ML INYECTABLE | CLORFENAMINA 4 MG COMPRIMIDO,6
+Clorhexidina,2%,Unidad,,Sin par en planilla,,,Mismo principio activo con otra dosis/forma: CLORHEXIDINA AL 0.12% UNIDAD,6
+Clorhexidina Colutorio,"0,12%",según disponibilidad,GES,Sin par en planilla,,,,6
+Clorpromazina,100 mg,CM,PRAPS CPU APS,Coincide,CLORPROMAZINA 100 MG COMPRIMIDO,51141732-164-3-24,,6
+Clorpromazina,"12,5 mg/ml",AM,,Sin par en planilla,,,Mismo principio activo con otra dosis/forma: CLORPROMAZINA 100 MG COMPRIMIDO | CLORPROMAZINA AMP 25 MG/2 ML,6
+Cloruro de Potasio,10%,AM,,Coincide,CLORURO DE POTASIO 10 % AM 10 ML SOLUCION INYECTABLE.,51142375-31-17-81,,6
+Clotrimazol,1%,Crema / Ung.,,Coincide,CLOTRIMAZOL 1% (10 MG/G) CREMA,51142382-16-57-28,,6
+Clotrimazol,500 mg,Ovulo,Alternativa 100 mg,Coincide,CLOTRIMAZOL 500 MG OVULO,51260384-73-547-956,,6
+Cloxacilina,500 mg,FA,,Coincide,CLOXACILINA SODICA FA 500 MG,51260386-46-547-704,,6
+Cloxacilina,500 mg,CM,Alternativa Flucloxacilina 500 mg,Revisar,CLOXACILINA SODICA FA 500 MG,51260386-46-547-704,forma distinta (resolución: CM; planilla: CLOXACILINA SODICA FA 500 MG),6
+Complejo vitamínico B1 B6 B12,10.000 UI,AM,,Coincide,VITAMINAS B1/B6/B12 100 MG/100 MG/10 MG AMP,51143663-55-3-1,,6
+Desloratadina,5 mg,CM,GES / PM APS IRA-ERA,Coincide,DESLORATADINA 5 MG COMPRIMIDO,51142458-508-3-25,,6
+Dexametasona,4 mg/ml,AM,PRAPS CPU APS,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: DEXAMETASONA 4 MG COMPRIMIDO (Sin stock) | DEXAMETASONA 4 MG/ML INYECTABLE (Sin stock),6
+Dexametasona,4 mg,CM,PRAPS CPU APS,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: DEXAMETASONA 4 MG COMPRIMIDO (Sin stock) | DEXAMETASONA 4 MG/ML INYECTABLE (Sin stock),6
+Diazepam,10 mg,CM,GES,Coincide,DIAZEPAM 10 MG COMPRIMIDO,51142483-140-3-24,,6
+Diazepam,5 mg/ml,AM,,Coincide,DIAZEPAM 10 MG/2 ML (5 MG/ML) INYECTABLE,51142483-142-3-81,,6
+Diclofenaco,"12,5 mg",Supositorio,,Coincide,"DICLOFENACO SODICO 12,5 MG SUPOSITORIO",51142485-204-3-86,,6
+Diclofenaco,50 mg,CM,GES,Coincide,DICLOFENACO SODICO 50 MG COMPRIMIDO,51142485-532-3-24,,6
+Diclofenaco,15 mg/ml,FR Gts.,,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: DICLOFENACO SODICO 15 MG/ML GOTAS ORALES (No ingresado),7
+Didrogesterona/Estradiol,5mg/1 mg,CM,PM APS Salud Sexual y Reproductiva,Coincide,DIDROGESTERONA/ESTRADIOL 5/1 MG CICLO X 28 CM,51181904-24-1532-956,,7
+Difenidol,25 mg,CM,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: DIFENIDOL CM 25 MG (Sin stock),7
+Digoxina,"0,25 mg",CM,Criterios de Beers,Coincide,"DIGOXINA 0,25 MG COMPRIMIDO",51121502-75-3-24,,7
+Disulfiram,500 mg,CM,,Coincide,DISULFIRAM 500 MG COMPRIMIDO,51142520-547-3-24,,7
+Divalproato Sodico,500 mg,CM / CM LP,PM APS Epilepsia No Refractaria,Coincide,DIVALPROATO SODICO CM 500 MG LIBRACION MODIFICADA,51143893-28-3-24,,7
+Domperidona,10 mg/ml,FR Gts.,PRAPS CPU APS,Coincide,DOMPERIDONA 10 MG/ML GOTAS ORALES FRASCO DE 20 A 30 ML,51260524-87-55-961,,7
+Domperidona y/o Metoclopramida,10 mg,CM,,Coincide,DOMPERIDONA 10 MG CAPSULA,51142527-140-3-24,,7
+Dopamina,40 mg/ml,AM,,Sin par en planilla,,,Mismo principio activo con otra dosis/forma: DOPAMINA AMP 200 MG/5 ML,7
+Dorzolamida,2%,Sol. Oft.,Uso exclusivo y restringido para UAPO (Programa Resolutividad),Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: DORZOLAMIDA 2% (20 MG/ML) COLIRIO (No ingresado),7
+Dorzolamida/ Timolol,"2%/0,5%",Sol. Oft.,Uso exclusivo y restringido para UAPO (Programa Resolutividad),Coincide,"DORZOLAMIDA + TIMOLOL 2G/0,5G/100 ML SOL. OFT. FC 5 ML",51260529-85-276-131,,7
+Doxiciclina,100 mg,CM,Alternativa Tetraciclina 500 mg,Coincide,DOXICICLINA 100 MG CAPSULA,51142535-164-3-15,,7
+Duloxetina,30 mg,CM,Otro uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades) / PRAPS CPU APS,Coincide,DULOXETINA 30 MG CAPSULA,51260539-28-411-704,,7
+Empagliflozina y/o Dapagliflozina,10 mg,CM,Uso exclusivo según via clínica Diabetes Mellitus tipo 2,Coincide,EMPAGLIFLOZINA 10 MG CM UD,51260558-28-140-956,,7
+Enalapril,10 mg,CM,GES / PRAPS FOFAR,Coincide,ENALAPRIL 10 MG COMPRIMIDO,51142567-140-3-24,,7
+Enoxaparina,"60 mg/0,6 ml y/o 40 mg /0,4 ml",AM,GES,Coincide,"ENOXAPARINA DE SODIO 60 MG/0,6 ML (100 MG/ML) INYECTABLE",51142573-589-3-1,,7
+Epinefrina,1 mg/ml,AM,GES / En cajón de ronda PSR,Coincide,"EPINEFRINA 0,1% (1 MG/ML) INYECTABLE",51142578-118-3-81,,7
+Epinefrina,"2,25%",Sol. p/nebulizar,GES,Sin par en planilla,,,"Mismo principio activo con otra dosis/forma: EPINEFRINA 0,1% (1 MG/ML) INYECTABLE",7
+Ergometrina,"0,2 mg/ml",AM,En cajón de ronda PSR,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: ERGOMETRINA AMP 200 MCG/ML (No ingresado),7
+Escabicidas y/o pediculicidas,Según disponibilidad,Shampoo,,Coincide,DIMETICONA LOCION CAPILAR FC 100 ML,51241222-45-55-18,,8
+Escitalopram,10 mg,CM,Uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades) / PRAPS CPU APS,Coincide,ESCITALOPRAM 10 MG COMPRIMIDO,51143921-28-140-956,,8
+Escitalopram,20 mg,CM,Uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades),Coincide,ESCITALOPRAM 20 MG COMPRIMIDO,51260592-28-3-25,,8
+Escopolamina,20 mg/ml,AM,PRAPS CPU APS,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: ESCOPOLAMINA N-BUTIL BROMURO 20 MG/ML AMPOLLA. (Sin stock),8
+Esomeprazol y/o Lansoprazol,40 mg y/o 30 mg,CM,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),Sin par en planilla,,,,8
+Espironolactona,25 mg,CM,GES / PRAPS FOFAR /PM Politicas Publicas (Cirrosis Hepatica al alta Hospitalaria),Coincide,ESPIRONOLACTONA 25 MG COMPRIMIDO,51142606-355-3-24,,8
+Estradiol,"0,5 mg",Gel,PM APS Salud Sexual y Reproductiva,Coincide,"ESTRADIOL 0,5 % MG/PULSACIÓN",51260613-95-12-704,,8
+Estradiol,1 mg,CM / CP,PM APS Salud Sexual y Reproductiva,Coincide,ESTRADIOL 1 MG CM,51260613-28-112-956,,8
+Etambutol,100 mg,CM,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: ETAMBUTOL 100 MG CM UD (No ingresado),8
+Etambutol,400 mg,CM,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: ETAMBUTOL 400 MG CM (No ingresado),8
+Etinilestradiol/ Etonogestrel,"2,7/11,7 mg y/o 3,474/11 mg",Anillo Vaginal,PM APS Salud Sexual y Reproductiva,Coincide,ETINILESTRADIOL/ETONOGESTREL- ANILLO VAGINAL,51181805-291-55-956,,8
+Etinilestradiol/levonorgestrel,"0,03 mg/0,15 mg",CM,PM APS Salud Sexual y Reproductiva,Coincide,LEVONORGESTREL + ETINILESTRADIOL 0.15 MG / 0.03MG X 28 COMPRIMIDOS.,51144226-11-3-79,,8
+Etonogestrel,68 mg,Implante SC,PM APS Salud Sexual y Reproductiva,Coincide,ETONOGESTREL 68 MG IMPLANTE,51260627-136-607-956,,8
+Famotidina,40 mg,CM,,Coincide,FAMOTIDINA 40 MG COMPRIMIDO,51142636-466-3-24,,8
+Fenitoína,100 mg,CM,GES /PM APS Epilepsia No Refractaria,Coincide,FENITOINA 100 MG COMPRIMIDO,51142649-164-3-24,,8
+Fenobarbital,15 mg,CM,GES,Sin par en planilla,,,Mismo principio activo con otra dosis/forma: FENOBARBITAL 100 MG COMPRIMIDO,9
+Fentanilo,25 mcg/h y/o 50 mcg/h,Parche,Coordinación territorial con Hospital para Cuidado Paliativo y alivio del dolor GES,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: PENDIENTE (Sin código),9
+Ferroso Sulfato y/o Fumarato ferroso,200 mg y/o 330 mg,CM,,Coincide,FUMARATO FERROSO + CIANOCOBALAMINA + ACIDO ASCORBICO + ACIDO FOLICO 330/1/100/2 MG CP,51143955-28-55-956,"La planilla cubre una sola de las presentaciones (""y/o""); se muestra la mejor opción.",9
+Ferroso Sulfato y/o Polimaltosa Férrica,"125 mg/ml y/o 166,6 mg/ml",FR Gts.,,Coincide,FIERRO COMPLEJO HIERRO III POLIMALTOSADO 50 MG/ML FC 30 ML,51143940-45-541-87,,9
+Fitomenadiona,10 mg/ml,AM,,Sin par en planilla,,,,9
+Fleet enema rectal,"4,4 gr",Unidad,PRAPS CPU APS,Sin par en planilla,,,,9
+Flucloxacilina,250 mg/5 ml,Susp. Oral,,Coincide,FLUCLOXACILINA 250 MG/5 ML SUSPENSION ORAL,51143909-378-135-41,,9
+Fluconazol y/o Terbinafina,150 mg y/o 250 mg,CM,,Coincide,FLUCONAZOL 150 MG CAPSULA,51142676-240-3-24,"La planilla cubre una sola de las presentaciones (""y/o""); se muestra la mejor opción.",9
+Flufenazina,25 mg/2 ml,AM,GES,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: FLUFENAZINA 250 MG/10 ML SOL. INY. FA. (Sin stock),9
+Flumazenil,"0,5 mg/5 ml",AM,,Coincide,FLUMAZENIL 500 MCG/5 ML (100 MCG/ML) INYECTABLE,51142679-92-3-81,,9
+Fluoresceina,1%,Sol. Oft.,Uso exclusivo SAR. Alternativas en presentación de tiras,Sin par en planilla,,,,9
+Fluoruro de sodio,"0,05%",según disponibilidad,,Sin par en planilla,,,,9
+Fluoxetina,20 mg,CM,GES / Criterios de Beers,Coincide,FLUOXETINA 20 MG COMPRIMIDO,51142701-310-3-24,,9
+Fluticasona,125 mg,FR Inh.,GES / PM APS IRA-ERA,Coincide,FLUTICASONA 125 MCG INH UNIDAD,51260711-57-214-5881,,9
+Fluticasona/Salmeterol,250 mg/25 mg,FR Inh.,GES / PM APS IRA-ERA,Revisar,SALMETEROL /FLUTICASONA 125 MG/25 MG INHALADOR X 120 DO,51144434-57-218-29,dosis de la resolución sin par exacto: 250,9
+Fluticasona/Salmeterol,125 mg/25 mg,FR Inh.,GES / PM APS IRA-ERA,Coincide,SALMETEROL /FLUTICASONA 125 MG/25 MG INHALADOR X 120 DO,51144434-57-218-29,,9
+Furosemida,20 mg/1 ml,AM,En cajón de ronda PSR / PRAPS CPU APS,Coincide,FUROSEMIDA 20 MG/2 ML (10 MG/ML) INYECTABLE,51142736-316-3-1,,9
+Furosemida,40 mg,CM,GES / PRAPS FOFAR,Coincide,FUROSEMIDA 40 MG COMPRIMIDO,51142736-466-3-24,,9
+Gemfibrozilo,300 mg y/o 600 mg,CM,,Coincide,GEMFIBROZILO 600 MG COMPRIMIDO,51121805-593-3-24,"La planilla cubre una sola de las presentaciones (""y/o""); se muestra la mejor opción.",9
+Gentamicina,"0,03%",Sol. Oft.,"Alternativa CAF Sol. Oftál. 0,5%",Coincide,"CLORANFENICOL COLIRIO 0,5% FC 10 ML",51260365-27-12-14,,9
+Gentamicina,"0,30%",Ung. Oft.,Alternativa CAF Ung. Oftál. 1%,Coincide,CLORANFENICOL 1% UNG. POMO,51260365-78-16-147,,9
+Glibenclamida,5 mg,CM,GES / PRAPS FOFAR (solo para el año 2026. Despues no corersponde tener en el arsenal de APS),Coincide,GLIBENCLAMIDA 5 MG COMPRIMIDO,51142760-508-3-25,,9
+Gluconato de Calcio,10%,AM,,Coincide,GLUCONATO DE CALCIO AMP 10%,51142771-31-17-1,,9
+Glucosa,30% 250 ml y/o 500 ml,Bolsa / Matraz,,Sin par en planilla,,,,10
+Haloperidol,1 mg,CM,GES / PRAPS CPU APS / Alternativa 5 mg,Coincide,HALOPERIDOL 1 MG COMPRIMIDO,51141702-112-3-24,,10
+Haloperidol,5 mg/ml,AM,GES / PRAPS CPU APS,Coincide,HALOPERIDOL AMP 5 MG/ML,51141702-518-3-81,,10
+Heparina,25000 UI/5 ml,FA,,Sin par en planilla,,,,10
+Hidralazina,50 mg,CM,,Coincide,HIDRALAZINA 50 MG COMPRIMIDO,51142795-532-3-24,,10
+Hidralazina,20 mg/ml,AM,En cajón de ronda PSR,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: PENDIENTE (Sin código),10
+Hidroclorotiazida,50 mg,CM,GES / PRAPS FOFAR,Coincide,HIDROCLOROTIAZIDA 50 MG CM,51142796-532-3-24,,10
+Hidroclorotiazida + Triamterene,50 mg/25 mg,CM,,Coincide,HIDROCLOROTIAZIDA 25 MG + TRIAMTERENO 50 MG COMPRIMIDO,51260792-28-3,,10
+Hidrocortisona,1%,Crema / Ung.,,Coincide,HIDROCORTISONA 1% CREMA,51144140-80-25-25,,10
+Hidrocortisona,500 mg,FA,,Coincide,HIDROCORTISONA SUCCINATO SODICO 100 MG INYECTABLE,51142798-164-3-73,,10
+Hidrocortisona,100 mg,FA,,Coincide,HIDROCORTISONA SUCCINATO SODICO 100 MG INYECTABLE,51142798-164-3-73,,10
+Hidroxicina,20 mg,CM,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,Coincide,HIDROXIZINA 20 MG CM,51143982-28-310-704,,10
+Ibuprofeno,100 mg/5ml,AM,GES / Alternativa 200 mg/5ml,Revisar,IBUPROFENO 200 MG/5 ML SUSP 100 ML,51260829-129-327-18,forma distinta (resolución: AM; planilla: IBUPROFENO 200 MG/5 ML SUSP 100 ML),10
+Ibuprofeno,400 mg,CM,GES / Criterios de Beers. Alternativa 600 mg CM,Coincide,IBUPROFENO 400 MG COMPRIMIDO,51142832-474-3-24,,10
+Imipramina,25 mg,CM,GES / Criterios de Beers,Coincide,IMIPRAMINA 25 MG COMPRIMIDO,51142847-355-3-24,,10
+Insulina Cristalina,100 UI/ml,FA,PM APS Cardiovascular,Coincide,INSULINA CRISTALINA 100 UI/ML FC 10 ML,51144487-45-180-14,,10
+Insulina Retardada NPH,100.000 UI/ml,FA,GES / PM APS Cardiovascular,Sin par en planilla,,,,10
+Ipratropio + Fenoterol,"0,5 mg/0,25 mg",Sol. p/nebulizar,,Coincide,FENOTEROL/IPRATROPIO 05/025 MG/ML SOL. P/NEBULIZAR FC 20 ML,51143810-37-307-5881,,10
+Isoniazida,100 mg,CM,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: ISONIAZIDA 100 MG CM (No ingresado),10
+Isoniazida,100 mg,CM / CM DIS,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: ISONIAZIDA 100 MG CM (No ingresado),10
+Isoniazida,100 mg/5 ml,Sol. Oral,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: ISONIAZIDA 100 MG CM (No ingresado) | ISONIAZIDA FC 20 MG/5 ML (No ingresado) | ISONIAZIDA 300 MG AMP 5 ML (No ingresado),10
+Isoniazida,300 mg,CM,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: ISONIAZIDA CM 300 MG (No ingresado) | ISONIAZIDA 300 MG AMP 5 ML (No ingresado),10
+Isoniazida,300 mg/5 ml,FA,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: ISONIAZIDA FC 20 MG/5 ML (No ingresado) | ISONIAZIDA CM 300 MG (No ingresado) | ISONIAZIDA 300 MG AMP 5 ML (No ingresado),10
+Ketoconazol,2% Shampoo y/o loc. Capilar,Unidad,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,Coincide,KETOCONAZOL 2% SHAMPOO 100 ML,51260920-45-18-956,,11
+Ketoprofeno,100 mg/2 ml,FA,,Coincide,KETOPROFENO ENDOVENOSO 100 MG/2 ML (50 MG/ML) INYECTABLE,51260921-5-164-956,,11
+ketorolaco,30 mg/ml,AM,PRAPS CPU APS,Coincide,KETOROLACO AMP 30 MG/ML,51260923-5-414-956,,11
+ketorolaco,10 mg,CM,PRAPS CPU APS,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: KETOROLACO 10 MG CM (Sin stock),11
+Labetalol,"5mg/ml 40, 60 y/o 80 ml",AM,En cajón de ronda PSR,Sin par en planilla,,,,11
+Lacosamida,100 mg,CM,PM APS Epilepsia No Refractaria,Coincide,LACOSAMIDA 100 MG COMPRIMIDO,51260927-28-164-704,,11
+Lactulosa oral,65 gr/100 ml,Unidad,PRAPS CPU APS / GES/PM Cirrosis Hepatica al alta Hospitalaria,Revisar,LACTULOSA 65 % FC 200 ML,51260931-45-45-60,dosis de la resolución sin par exacto: 100,11
+Lágrimas Artificiales,Según disponibilidad,Sol. Oft.,,Coincide,"LAGRIMAS ARTIFICIALES 0,4% X 10 ML",51241120-45-661-57,,11
+Lamotrigina,100 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,LAMOTRIGINA 100 MG COMPRIMIDO,51260935-28-164-956,,11
+Lamotrigina,50 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,LAMOTRIGINA 50 MG COMPRIMIDO,51142944-532-3-24,,11
+Lamotrigina,25 mg,CM Bucodispersable,GES / PM APS Epilepsia No Refractaria,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: LAMOTRIGINA 25 MG CM (Sin código),11
+Lanatósido C,"0,2 mg/ml",AM,,Sin par en planilla,,,Mismo principio activo con otra dosis/forma: LANATOSIDO C 400 MCG/2 ML (200 MCG/ML) INYECTABLE,11
+Latanoprost,"0,01%",Sol. Oft.,Uso exclusivo y restringido para UAPO (Programa Resolutividad),Sin par en planilla,,,"Mismo principio activo con otra dosis/forma: LATANOPROST 0,005% COLIRIO | LATANOPROST 0,005% COLIRIO",11
+Levetiracetam,100 mg/ml,Sol. Oral,GES / PM APS Epilepsia No Refractaria,Coincide,LEVETIRACETAM 100 MG/ML FC 300 ML,51260952-45-175-89,,11
+Levetiracetam,1000 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,LEVETIRACETAM 1000 MG COMPRIMIDO,51260952-28-186-956,,11
+Levetiracetam,500 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,LEVETIRACETAM 500 MG COMPRIMIDO,51260952-28-547-956,,11
+Levocetirizina,5 mg,CM,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital y UAPORRINO,Coincide,LEVOCETIRIZINA 5 MG COMPRIMIDO,51142967-508-3-25,,11
+Levocetirizina,5 mg/ml y/o 2.5 mg/5 ml,FR Gts. y/o Sol. Oral,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,Revisar,LEVOCETIRIZINA 5 MG COMPRIMIDO,51142967-508-3-25,forma distinta (resolución: FR Gts. y/o Sol. Oral; planilla: LEVOCETIRIZINA 5 MG COMPRIMIDO),11
+Levodopa/Carbidopa,250/25 mg,CM,GES / PM APS Parkinson,Coincide,LEVODOPA 250 MG - CARBIDOPA 25 MG COMPRIMIDO,51144041-28-377-956,,12
+Levonorgestrel,"0,03 mg",CM,PM APS Salud Sexual y Reproductiva,Coincide,"LEVONORGESTREL 0,03 MG CICLO 28 Ó 35 CM",51260963-24-410-1018,,12
+Levonorgestrel,"0,75 mg",Implante SC,PM APS Salud Sexual y Reproductiva,Coincide,"LEVONORGESTREL 1,5 MG CM",51260963-28-122-956,,12
+Levonorgestrel,20 mcg/hora,DIU,PM APS Salud Sexual y Reproductiva,Coincide,LEVONORGESTREL 20 MCG/24 HRS SISTEMA INTRAUTERINO,51260963-3-306-956,,12
+Levonorgestrel,"0,75 mg y/o 1,5 mg",CM,PM APS Salud Sexual y Reproductiva,Coincide,"LEVONORGESTREL 1,5 MG CM",51260963-28-122-956,,12
+Levotiroxina,100 mcg,CM,GES / PM APS Hipotiroidismo,Coincide,LEVOTIROXINA 100 MCG COMPRIMIDO.,51144001-160-3-24,,12
+Levotiroxina,50 mcg,CM,GES / PM APS Hipotiroidismo,Coincide,LEVOTIROXINA 50 MCG COMPRIMIDO,51144042-28-525-956,,12
+Lidocaína,2% c/vasoconstrictor,AM,Uso Odontológico / Alternativa Mepivacaína,Coincide,LIDOCAINA CLORHIDRATO 2 % AM 5ML,51260967-5-115-1,,12
+Lidocaína,2%/5 ml,AM,,Coincide,LIDOCAINA CLORHIDRATO 2 % AM 5ML,51260967-5-115-1,,12
+Lidocaína,3% s/vasoconstrictor,AM,Uso odontológico / Alternativa Mepivacaína,Sin par en planilla,,,Mismo principio activo con otra dosis/forma: LIDOCAINA CLORHIDRATO 2 % AM 5ML,12
+Loratadina,10 mg,CM,GES,Coincide,LORATADINA 10 MG COMPRIMIDO,51143002-140-3-24,,12
+Lorazepam,4mg/ml,AM,,Coincide,LORAZEPAM AMP 4 MG/2 ML,51260989-5-457-704,,12
+Lorazepam,2 mg,CM,,Coincide,LORAZEPAM 2 MG COMPRIMIDO,51260989-28-278-704,,12
+Losarán,50 mg,CM,GES / PRAPS FOFAR,Sin par en planilla,,,,12
+Lubricante gel hidrosoluble,Según disponibilidad,Gel,PM APS Salud Sexual y Reproductiva,Sin par en planilla,,,,12
+Medroxiprogesterona Acetato,"104 mg/0,65 ml",FA,PM APS Salud Sexual y Reproductiva,Coincide,"MEDROXIPROGESTERONA 104 MG/0,65 ML (160 MG/ML) INYECTABLE",51181801-62-801-956,,12
+Medroxiprogesterona Acetato,150 mg,FA,PM APS Salud Sexual y Reproductiva,Coincide,MEDROXIPROGESTERONA ACET. 150 MG,51143024-62-3-1,,12
+Medroxiprogesterona/Estradiol,25/5 mg/ml,FA,PM APS Salud Sexual y Reproductiva,Coincide,MEDROXIPROGESTERONA ESTRADIOL 25/5MG JRP,51143020-5-55-147,,12
+Melatonina,3 mg,CM,PRAPS CPU APS,Coincide,MELATONINA 3 MG CAPSULAS,12162207-21-6935,,12
+Meloxicam,15 mg,CM,GES / Criterios de Beers,Coincide,MELOXICAM 15 MG COMPRIMIDO,51143032-234-3-24,,12
+Metadona,10 mg,CM,Coordinación territorial con Hospital para Cuidado Paliativo y alivio del dolor GES,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: METADONA 10 MG COMPRIMIDO (No ingresado),12
+Metamizol,1 gr/2 ml,AM,PRAPS CPU APS,Coincide,METAMIZOL SODICO AMP 1000 MG/2 ML,51142009-106-3-1,,12
+Metamizol,300 mg,CM,PRAPS CPU APS,Coincide,METAMIZOL SODICO 300 MG COMPRIMIDO,51142009-419-3-24,,12
+Metformina,1000 mg,CM LP,GES / PRAPS FOFAR,Coincide,METFORMINA 1000 MG CM LIBERACIÓN MODIFICADA,51143044-28-186-6841,,12
+Metildopa,250 mg,CM,GES,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: METILDOPA 250 MG COMPRIMIDO (Sin stock),13
+Metilfenidato,10 mg,CM,GES / Criterios de Beers,Coincide,METILFENIDATO 10 MG COMPRIMIDO,51143063-140-3-24,,13
+Metoclopramida,10 mg/2 ml,AM,PRAPS CPU APS,Coincide,METOCLOPRAMIDA 10 MG/2 ML (5 MG/ML) INYECTABLE,51171806-142-3-1,,13
+Metoclopramida,2mg/ml,Gotas,PRAPS CPU APS,Revisar,METOCLOPRAMIDA 10 MG/2 ML (5 MG/ML) INYECTABLE,51171806-142-3-1,forma distinta (resolución: Gotas; planilla: METOCLOPRAMIDA 10 MG/2 ML (5 MG/ML) INYECTABLE),13
+Metoclopramida,10 mg,CM,PRAPS CPU APS,Coincide,METOCLOPRAMIDA 10 MG COMPRIMIDO,51171806-140-3-24,,13
+Metronidazol,"0,75%",Gel,Uso exclusivo Programa Resolutividad a traves de Célula Dermatología H. Digital,Coincide,"METRONIDAZOL 0,75% (7,5 MG/G) GEL",51101603-3-100-1141,,13
+Metronidazol,500 mg,CM,GES,Coincide,METRONIDAZOL 500 MG COMPRIMIDO,51101603-547-3-25,,13
+Metronidazol,500 mg,Ovulo,,Coincide,METRONIDAZOL 500 MG OVULO,51101603-547-0-69,,13
+Midazolam,5mg/ml,AM,En cajón de ronda PSR / PRAPS CPU APS,Coincide,MIDAZOLAM 15 MG/3 ML AMP,51143082-235-3-81,,13
+Mirtazapina,15 mg,CM,Uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades),Coincide,MIRTAZAPINA 15 MG COMPRIMIDO,51143086-28-234-1113,,13
+Mirtazapina,30 mg,CM,GES. Otro uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades) / PRAPS CPU APS,Coincide,MIRTAZAPINA 30 MG COMPRIMIDO,51143086-28-411-956,,13
+Misoprostol,200 mcg/dosis,Ovulo,Uso exclusivo y restringido en SAR,Sin par en planilla,,,,13
+Mometasona,50 mcg/dosis,FR Inh.,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),Coincide,MOMETASONA 50 MCG/DOSIS SUSPENSION NASAL,51143094-57-3-3,,13
+Morfina,10 mg/ml,AM,GES / PRAPS CPU APS,Coincide,MORFINA 10 MG/ML INYECTABLE,51144302-146-3-1,,13
+Morfina,30 mg,CM,PRAPS CPU APS,Revisar,MORFINA 30 MG CAPSULA LIBERACION MODIFICADA,51144302-411-3-24,liberación prolongada/convencional no coincide,13
+Morfina,20 mg/ml,FR Gts.,PRAPS CPU APS,Coincide,MORFINA 20 MG/ML SOL.ORA 60 ML,51143097-87-316-134,,13
+Naloxona,"0,4 mg/ml",AM,,Coincide,"NALOXONA 0,4 MG/ML INYECTABLE",51143128-83-3-1,,13
+Naproxeno,550 mg,CM,,Coincide,NAPROXENO 550 MG COMPRIMIDO,51143127-28-577-956,,13
+Nifedipino,20 mg,CM,GES / Criterios de Beers,Revisar,NIFEDIPINO 20 MG COMPRIMIDO LIBERACION MODIFICADA,51143152-310-3-24,liberación prolongada/convencional no coincide,13
+Nifedipino,10 mg,CM,,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: NIFEDIPINO 10 MG COMPRIMIDO (No ingresado),13
+Nistatina,100.000 UI,Susp. Oral,PRAPS CPU APS,Coincide,NISTATINA 100.000 UI/ML SUSPENSION ORAL,51144028-183-89-41,,13
+Nitroglicerina,50 mg/10 ml,AM,,Coincide,NITROGLICERINA 50 MG/10 ML (5 MG/ML) INYECTABLE,51144079-5-3-741,,14
+Norepinefrina,4mg/4ml,AM,Uso exclusivo SAR,Coincide,NOREPINEFRINA 4 MG/4 ML (1 MG/ML) INYECTABLE,51143165-458-3-1,,14
+Noretisterona/Estradiol,50/5 mg/ml,AM,PM APS Salud Sexual y Reproductiva,Coincide,NORETISTERONA/ESTRADIOL 50/5MG JRP,51144386-85-362-8,,14
+Olanzapina,10 mg,FA,Uso exclusivo SAR,Sin par en planilla,,,,14
+Omeprazol,40 mg,FA,Uso exclusivo SAR,Sin par en planilla,,,Mismo principio activo con otra dosis/forma: OMEPRAZOL 20 MG CAPSULA,14
+Omeprazol,20 mg,CM / CP,GES / PRAPS CPU APS,Coincide,OMEPRAZOL 20 MG CAPSULA,51143188-310-3-25,,14
+Ondansetrón,8 mg,CM,PRAPS CPU APS,Coincide,ONDANSETRON 8 MG COMPRIMIDO,51171816-625-3-24,,14
+Ondansetrón,2 mg/ml 4 ml,FA,PRAPS CPU APS,Coincide,ONDANSETRON 4 MG/2 ML (2 MG/ML) INYECTABLE,51171816-457-3-1,,14
+Oseltamivir,12mg/ml,Sol. Oral,,Coincide,OSELTAMIVIR 12 MG/ML JAR 75 ML,51143182-58-203-7253,,14
+Oseltamivir,75 mg,CM,,Coincide,OSELTAMIVIR 75 MG CAPSULA,51143190-618-3-15,,14
+Oxcarbazepina,300 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,OXCARBAZEPINA CM 300 MG,51143188-28-419-956,,14
+Oxcarbazepina,60 mg/ml,Sol. Oral,GES / PM APS Epilepsia No Refractaria,Coincide,OXCARBAZEPINA 60 MG/ML SOL.ORA FRASCO,51143188-87-592-1501,,14
+Oxicodona,10 mg y/o 20 mg y/o 40 mg,CM / CM LP,Coordinación territorial con Hospital para Cuidado Paliativo y alivio del dolor GES,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: PENDIENTE (Sin código),14
+Oxido de Zinc,Según disponibilidad,Crema / Ung.,,Coincide,OXIDO DE ZINC (P. LASSAR O P. COCEDURAS) POMADA 30 GRS.,51143680-55-3-76,,14
+Oxitocina,100 UI/ml,AM,En cajón de ronda PSR,Sin par en planilla,,,,14
+Paracetamol,100 mg/ml,FA,Uso exclusivo SAR,Revisar,PARACETAMOL 100 MG/ML GOTAS ORALES,51143224-31-44-80,forma distinta (resolución: FA; planilla: PARACETAMOL 100 MG/ML GOTAS ORALES),14
+Paracetamol,100 mg/ml,FR Gts.,GES,Coincide,PARACETAMOL 100 MG/ML GOTAS ORALES,51143224-31-44-80,,14
+Paracetamol,125 mg,Supositorio,Alternativa Metamizol 250 mg,Coincide,PARACETAMOL 125 MG SUPOSITORIO,51143224-217-3-86,,14
+Paracetamol,500 mg,CM,GES,Coincide,PARACETAMOL 500 MG COMPRIMIDO,51143222-28-547-956,,14
+Paracetamol,160 mg,CM,Alternativa 80 mg CM,Sin par en planilla,,,Mismo principio activo con otra dosis/forma: PARACETAMOL 100 MG/ML GOTAS ORALES | PARACETAMOL 125 MG SUPOSITORIO | PARACETAMOL 500 MG COMPRIMIDO | PARACETAMOL 80 MG COMPRIMIDO,14
+Pargeverina Clorhidrato,5 mg/ml y/o 2.5 mg/5 ml,FR Gts. y/o Sol. Oral,,Coincide,PARGEVERINA CLORHIDRATO 5 MG/ML AM UNIDAD,51144096-5-518-5881,"La planilla cubre una sola de las presentaciones (""y/o""); se muestra la mejor opción.",14
+Paroxetina,20 mg,CM,GES,Coincide,PAROXETINA 20 MG COMPRIMIDO,51143233-310-3-25,,14
+Penicilina Benzatina,1.200.000 UI,FA,,Coincide,PENICILINA-G BENZATINA FA 1.200.000 UI,51144322-129-3-42,,14
+Penicilina sódica,1.000.000 y/o 2.000.000 UI,FA,GES,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: PENICILINA-G SODICA 1.000.000 U.I IV/IM FA (Sin stock),14
+Picosulfato de sodio,"7,5 mg/ml",FR Gts.,PRAPS CPU APS,Coincide,"PICOSULFATO DE SODIO 7,5 MG/ML FC",51143258-45-609-956,,14
+Pirazinamida,500 mg,CM,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: PIRAZINAMIDA 500 MG COMPRIMIDO (No ingresado),14
+Piridoxina,100 mg/ml,AM,,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: PIRIDOXINA 100 MG/ML INYECTABLE (Sin stock),14
+Piridoxina,50 mg,CM / CM LP,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: PIRIDOXINA 50 MG (Sin stock),15
+Piridoxina,10 mg,CM / CM LP,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,,15
+Polietilenglicol,Según disponibilidad,Unidad,PRAPS CPU APS,Coincide,POLIETILENGLICOL (3350) 1 GR PLOV FRASCO,51144132-77-103-1501,,15
+Polivitaminicos ACD,Según disponibilidad,FR Gts.,,Coincide,POLIVITAMINICO ACD GOTAS FC 30 mL,51142420-415-3-41,,15
+Pomada Azufrada,6%,Crema / Ung.,,Coincide,VASELINA AZUFRADA 6% PT 40 GR.,51143653-80-3-103,,15
+Pramipexole,"0,25 mg",CM,GES / PM APS Parkinson,Coincide,"PRAMIPEXOL 0,25 MG COMPRIMIDO",51143300-75-3-24,,15
+Pramipexole,1 mg,CM,GES / PM APS Parkinson,Coincide,PRAMIPEXOL 1 MG COMPRIMIDO,51143300-112-3-24,,15
+Prednisona,20 mg,CM,GES,Coincide,PREDNISONA 20 MG COMPRIMIDO,51143312-310-3-24,,15
+Prednisona,20 mg/5 ml,Sol. Oral,GES / PM APS IRA-ERA,Coincide,PREDNISONA 20 MG/5 ML SUSPENSION ORAL,51143312-339-3-41,,15
+Prednisona,5 mg,CM,GES,Coincide,PREDNISONA 5 MG COMPRIMIDO,51143312-508-3-24,,15
+Pregabalina,75 mg y/o 75 mg LP,CM / CP,PRAPS CPU APS,Revisar,PREGABALINA 75 MG CAPSULA,51143314-618-3-24,liberación prolongada/convencional no coincide,15
+Preservativo lubricado,Según disponibilidad,Unidad,PM APS Salud Sexual y Reproductiva,Coincide,PRESERVATIVOS LUBRICADOS 1 UD,53131606-3-704,,15
+Primidona,250 mg,CM,,Coincide,PRIMIDONA 250 MG COMPRIMIDO,51143318-28-375-956,,15
+Progesterona micronizada,100 mg,CM,PM APS Salud Sexual y Reproductiva,Coincide,PROGESTERONA 100 MG CAPSULA,51143324-164-3-92,,15
+Progesterona micronizada,200 mg,CM,PM APS Salud Sexual y Reproductiva,Coincide,PROGESTERONA 200 MG CM MICRONIZADA,51143324-28-321-147,,15
+Propanolol,40 mg,CM,GES,Coincide,PROPANOLOL 40 MG COMPRIMIDO,51143333-466-3-24,,15
+Propanolol,1 mg/ml,AM,,Coincide,PROPANOLOL AM 1MG/1ML,51143333-118-3-1,,15
+Proparacaína,"0,50%",Sol. Oft.,,Coincide,"PROPARACAINA 0,5% (5 MG/ML) COLIRIO",51143330-518-41-82,,15
+Propinoxato y/o Pargeverina,5 mg/mL,AM,,Coincide,PARGEVERINA CLORHIDRATO 5 MG/ML AM UNIDAD,51144096-5-518-5881,,15
+Quetiapina,100 mg,CM,PRAPS CPU APS,Coincide,QUETIAPINA 100 MG COMPRIMIDO,51143344-164-3-25,,15
+Quetiapina,25 mg,CM,GES / PM APS Parkinson,Coincide,QUETIAPINA 25 MG COMPRIMIDO,51143344-355-3-25,,15
+Ranitidina,50 mg/2 ml,AM,,Coincide,RANITIDINA 50MG/2ML SOL INY IV-IM AM/FAM,51143359-535-3-81,,15
+Rifampicina,100 mg/5 ml,Sol. Oral,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: RIFAMPICINA 100 MG/5 ML SUSPENSION ORAL (No ingresado),15
+Rifampicina,150 mg,CP,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: RIFAMPICINA 150 MG CAPSULA (No ingresado) | RIFAMPICINA E ISONIAZIDA CM 150/150 (No ingresado),15
+Rifampicina,600 mg,FA,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: RIFAMPICINA 600 MG FA (No ingresado),15
+Rifampicina/ Isoniazida/ Pirazinamida/ Etambutol,150/75/400/275 mg,CM / CP,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,,16
+Rifampicina/Isoniazida,150/75 mg,CM / CP,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: RIFAMPICINA/ISONIAZIDA 75/50 MG CM UNIDAD (No ingresado) | RIFAMPICINA E ISONIAZIDA CM 150/150 (No ingresado),16
+Rifampicina/Isoniazida,75/50 mg,CM / CM DIS,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: RIFAMPICINA/ISONIAZIDA 75/50 MG CM UNIDAD (No ingresado),16
+Rifampicina/Isoniazida,300/300 mg,CM / CP,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,,16
+Rifapentina,150 mg,CM,Programa TBC. Abastecimiento centralizado,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: RIFAPENTINA 150 MG CM (No ingresado),16
+Risperidona,1 mg,CM,GES / PRAPS CPU APS,Coincide,RISPERIDONA 1 MG COMPRIMIDO,51141704-112-3-24,,16
+Risperidona,1 mg/ml,FR Gts.,GES / Otros usos exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades) / PRAPS CPU APS,Coincide,RISPERIDONA 1 MG/ ML FC X 30 ML.,51141704-118-89-41,,16
+S.P Glucosa,10% 250 y/o 500 y/o 1000 ml,Bolsa / Matraz,,Sin par en planilla,,,,16
+S.P Glucosa,5% 100 ml y/o 250 ml,Bolsa / Matraz,,Sin par en planilla,,,,16
+S.P Glucosa,5% 500 ml y/o 1000 ml,Bolsa / Matraz,,Sin par en planilla,,,,16
+S.P Glucosalino,500 ml y/o 1000 ml,Bolsa / Matraz,,Sin par en planilla,,,,16
+S.P Ringer Lactato,500 ml,Bolsa / Matraz,,Sin par en planilla,,,,16
+Salbutamol,100 mcg/dosis,FR Inh.,GES / PM APS IRA-ERA,Coincide,SALBUTAMOL 100 MCG/DOSIS INHALADOR,51143414-47-162-63,,16
+Salbutamol,5mg/ml,Sol. p/nebulizar,,Coincide,SALBUTAMOL 5MG/ML SOL.NEBU FRA 20ML,51143414-45-3-41,,16
+Sales de Rehidratación Oral,60 mEq de sodio/lt,Unidad,,Coincide,SALES PARA REHIDRATACION ORAL 60 A 75 MEQ/LT,51144426-587-79-79,,16
+Sales de Rehidratación Oral,90 mEq de sodio/lt,Unidad,,Coincide,SALES PARA REHIDRATACION ORAL 90 MEQ,51143417-77-651-20,,16
+Salmeterol,25 mcg,FR Inh.,PM APS IRA-ERA,Coincide,SALMETEROL 25 MCG/DOSIS AEROSOL PARA INHALACION,51143411-351-3-41,,16
+Sertralina,50 mg,CM,GES / PRAPS CPU APS. Alternativa 100 mg CM,Coincide,SERTRALINA CM 50 MG,51143424-532-3-24,,16
+Sodio Cloruro,"0,90%",AM,,Sin par en planilla,,,,16
+Sodio Cloruro,"0,9% 500 ml y/o 1000 ml",Bolsa / Matraz,,Sin par en planilla,,,,17
+Sulfadiazina de Plata,1%,Crema / Ung.,,Coincide,SULFADIAZINA DE PLATA 1% 30A 50G FRA/PM/T/P,51143456-76-3-116,,17
+Sulfato de Magnesio,25%,AM,En cajón de ronda PSR,Coincide,SULFATO DE MAGNESIO AMP 25%,51143464-37-115-1,,17
+Suxametonio,100 mg/5 ml,AM,,Coincide,SUCCINILCOLINA (SUXAMETONIO) AMP 100 MG/5 ML,51144146-164-3-1,,17
+T de Cobre,Según disponibilidad,Unidad,PM APS Salud Sexual y Reproductiva,Coincide,DISPOSITIVO INTRAUTERINO (TCU),96134113-96-8431,,17
+Tenecteplase,50 mg,FA,GES,Coincide,TENECTEPLASA 50 MG INYECTABLE,51143515-5-532-14,,17
+Tiamazol,10 mg y/o 5 mg,CM,Según indicación de especialidad,Coincide,TIAMAZOL 10 MG COMPRIMIDO,51143543-140-3-24,"La planilla cubre una sola de las presentaciones (""y/o""); se muestra la mejor opción.",17
+Tiamina clorhidrato,30 mg/ml,AM,,Coincide,TIAMINA 30 MG/ML INYECTABLE,51143544-414-3-1,,17
+Tibolona,"2,5 mg",CM,PM APS Salud Sexual y Reproductiva,Coincide,"TIBOLONA 2,5 MG COMPRIMIDO",51143547-285-3-24,,17
+Timolol,"0,50%",Sol. Oft.,Uso exclusivo y restringido para UAPO (Programa Resolutividad),Coincide,"TIMOLOL 0,5% (5 MG/ML) COLIRIO",51241115-86-12-14,,17
+Topiramato,100 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,TOPIRAMATO 100 MG CM,51143574-164-3-25,,17
+Tramadol,100 mg/ml,FR Gts.,GES / PM APS Artrosis Leve y Moderada de Cadera,Coincide,TRAMADOL FRASCO GOTAS 100 MG/ML /10 ML,51143589-45-175-14,,17
+Tramadol,100mg/2 ml,AM,,Coincide,TRAMADOL AMPOLLAS 100 MG/2 ML,51143579-169-3-1,,17
+Tramadol,50 mg,CM,GES / PM APS Artrosis Leve y Moderada de Cadera,Coincide,TRAMADOL CP 50 MG,51143578-532-3-15,,17
+Tramadol,100 mg,CM LP,PRAPS CPU APS,Coincide,TRAMADOL 100 MG CM L.P,51143579-164-3-24,,17
+Tramadol / Paracetamol,"37,5/325 mg",CM,Uso exclusivo PRAPS CPU APS,Revisar,"TRAMADOL + PARACETAMOL 37,5 MG/325 MG CM",51143590-28-450-147,liberación prolongada/convencional no coincide,17
+Trazodona,100 mg,CM,GES / Otro uso exclusivo y restringido a pacientes contrareferidos desde especialidad de Psiquiatría (no aplica a otras especialidades),Coincide,TRAZODONA CM 100 MG,51143597-28-164-24,,17
+Trazodona,25 mg,CM,GES /. Otro uso exclusivo y restringido a pacientes contra referidos desde especialidad de Psiquiatría (no aplica a otras especialidades),Coincide,TRAZODONA CLORHIDRATO 25 MG CM,51143597-28-355-956,,17
+Trihexifenidilo,2 mg,CM,GES / PM APS Parkinson,Coincide,TRIHEXIFENIDILO CM 2 MG,51143597-278-3-24,,17
+Ungüento Endonasal (Bacitracina-Neomicina- Xilometazolina-Antazolina),(50.000 UI-350 mg-50 mg- 500mg) / 100g.,Ung.,Uso exclusivo y restringido para UAPORRINO (Programa Resolutividad),Sin par en planilla,,,,18
+Vaselina Liquida esterial,Según disponibilidad,10 ml,,Sin par en planilla,,,,18
+Vaselina medicinal y/o glicerina,"250 ml, 1 lt y/o 2,5 mg",FC y/o Supositorios,,Sin par en planilla,,,,18
+Venlafaxina,75 mg y/o 75 mg,CM / CM LP,GES,Coincide,VENLAFAXINA 75 MG COMPRIMIDOS LIBERACION MODIFICADA,51143657-29-618-704,,18
+Verapamilo,"2,5 mg/ml",AM,,Coincide,"VERAPAMILO 5 MG/2 ML (2,5 MG/ML) INYECTABLE",51143646-511-3-1,,18
+Vigabatrina,500 mg,CM,GES / PM APS Epilepsia No Refractaria,Coincide,VIGABATRINA 500 MG COMPRIMIDO,51143649-547-3-24,,18
+Vildagliptina,50 mg,CM,PM APS Cardiovascular,Coincide,VILDAGLIPTINA 50 MG CM,51143664-28-532-5881,,18
+Zopiclona,"7,5 mg",CM,PRAPS CPU APS,Coincide,"ZOPICLONA CM 7,5 MG",51143686-608-3-24,,18
