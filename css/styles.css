@@ -74,3 +74,5 @@ a{color:var(--acc)}
 
 .note.g{background:#eef1f5;border-left-color:#8a96a3;color:var(--ink)}.note.r{background:#fdeaea;border-left-color:#c0392b}
 @media (prefers-color-scheme:dark){.note.g{background:#1d2a39;border-left-color:#6b7b8c}.note.r{background:#3a1c1c;border-left-color:#e07a6a}}
+
+.ges .gh{margin:8px 0 2px;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--mut)}.ges .gtag small{display:block;font-size:.72rem;color:var(--mut);font-weight:400}.tag.gestag.q{background:transparent;border-style:dashed;font-weight:600}

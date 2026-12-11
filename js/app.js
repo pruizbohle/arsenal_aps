@@ -39,14 +39,19 @@ function pmBlock(m){
 }
 function obsRestr(o){return /exclusiv|restringid|solo para el año|seg[uú]n indicaci[oó]n de especialidad|programa tbc|uso odontol/i.test(o||'')}
 function gesMark(m){
-  const l=GSD[m.id]||[];const nums=[...new Set(l.map(g=>g.numero).filter(Boolean))];
-  if(!l.length&&!/GES/.test(m.observacion||''))return '';
-  return `<span class="tag gestag" title="Problema de salud GES">GES${nums.length?' '+nums.join(' · '):''}</span>`;
+  const l=GSD[m.id]||[];
+  const aps=[...new Set(l.filter(g=>/^APS/.test(g.nivel)).map(g=>g.numero))];
+  const ne=l.some(g=>g.nivel==='Nivel no explícito');
+  if(aps.length)return `<span class="tag gestag" title="GES con canasta de atención primaria según el LEP (DS 29/2025)">GES ${aps.join(' · ')}</span>`;
+  if(ne)return `<span class="tag gestag q" title="Figura en el LEP, pero la canasta no indica el nivel de atención">GES · nivel por definir</span>`;
+  if(!l.length&&/GES/.test(m.observacion||''))return `<span class="tag gestag q" title="La resolución lo marca GES; no se encontró en el LEP">GES (resolución)</span>`;
+  return '';
 }
 function gesBlock(m){
   const l=GSD[m.id];
   if(!l||!l.length)return '';
-  return `<div class="ges"><span class="lbl">GES asociado</span>${l.map(g=>`<span class="gtag">${g.numero?'GES '+esc(g.numero)+' · ':''}${esc(g.problema)}</span>`).join('')}<p class="src">Asociación propuesta según la lista de problemas GES de MINSAL; validar con la guía clínica vigente.</p></div>`;
+  const grp=(t,f)=>{const x=l.filter(f);return x.length?`<p class="gh">${t}</p>`+x.map(g=>`<span class="gtag" title="${esc(g.criterio)}${g.via!=='nombre'?' · coincidencia por '+esc(g.via):''}">GES ${esc(g.numero)} · ${esc(g.problema)}<small>Canasta: ${esc(g.canasta)}</small></span>`).join(''):''};
+  return `<div class="ges"><span class="lbl">GES asociado (LEP)</span>${grp('Atención primaria',g=>/^APS/.test(g.nivel))}${grp('Nivel no explícito en el LEP',g=>g.nivel==='Nivel no explícito')}${grp('Solo en canastas de especialidad (no APS)',g=>g.nivel==='Solo especialidad')}<p class="src">Fuente: Listado Específico de Prestaciones, DS 29/2025 (Decreto Exento 58/2025). El LEP no declara el nivel de atención: se deduce de la canasta (nombre y prestaciones que incluye).</p></div>`;
 }
 function proaLinks(m){
   if(!isAtb(m))return '';
@@ -99,7 +104,7 @@ function renderArsenal(){
     if(al&&!m.alerta)return false;
     if(cp&&!m.carro_paro)return false;
     if(pmc&&!PMD[m.id])return false;
-    if(gc&&!GSD[m.id])return false;
+    if(gc&&!(GSD[m.id]||[]).some(g=>/^APS/.test(g.nivel)))return false;
     return !q||norm(Object.values(m).join(' ')+' '+(COM[m.id]||[]).map(c=>c.nota).join(' ')+' '+(PMD[m.id]||[]).map(p=>p.programa+' '+p.cobertura+' '+p.nota).join(' ')+' '+(GSD[m.id]||[]).map(g=>'ges '+g.numero+' '+g.problema).join(' ')).includes(q);
   });
   $('#count').textContent=`${out.length} de ${ARS.filter(m=>st===''?m.origen==='Resolución':true).length} registros`;

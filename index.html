@@ -39,7 +39,7 @@
       <label><input type="checkbox" id="c-alerta"> Solo con alerta ⚠️</label>
       <label><input type="checkbox" id="c-carro"> Solo carro de paro</label>
       <label><input type="checkbox" id="c-pm"> Solo programa ministerial (PM)</label>
-      <label><input type="checkbox" id="c-ges"> Solo con GES asociado</label>
+      <label><input type="checkbox" id="c-ges"> Solo con GES en APS</label>
     </div>
     <p id="count" class="count" aria-live="polite"></p>
     <div id="list" class="list"></div>
@@ -68,7 +68,7 @@
   </section>
 
   <section id="view-info" hidden class="prose">
-    <p class="note"><strong>GES asociado:</strong> se propone según la lista de problemas de salud GES de MINSAL y las observaciones «GES» de la resolución; debe validarse con la guía clínica vigente.</p>
+    <p class="note"><strong>GES asociado:</strong> se obtiene del Listado Específico de Prestaciones (LEP) del DS 29/2025 (Decreto Exento 58/2025). El LEP no indica el nivel de atención de cada prestación; aquí se deduce de la canasta: por su nombre («nivel primario», «APS», «nivel especialidad», «ESP»), por las prestaciones que incluye (consulta médica integral en atención primaria o consultoría de salud mental = APS; consulta de especialidad u hospitalización sin las anteriores = especialidad) y, si no hay marca, por el programa ministerial (PM). Lo que no se puede deducir queda como «nivel por definir».</p>
     <h2>Objetivo</h2>
     <ol>
       <li>Conocer los medicamentos vigentes en el arsenal del establecimiento.</li>

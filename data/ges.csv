@@ -1,275 +1,536 @@
-id,numero,problema,nota
-B2,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
-B2,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B3,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
-B4,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
-B5,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
-B8,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B8,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B8,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B9,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B9,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B9,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B10,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B10,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B10,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B11,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B11,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B11,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B22,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B22,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B23,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B24,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B25,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B25,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B25,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B25,80,Tratamiento de erradicación del Helicobacter pylori,Asociación propuesta; validar con la guía clínica vigente
-B26,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B26,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B27,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B27,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B28,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B28,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B29,90,Cesación del consumo de tabaco en personas de 25 años y más,GES 90 según la Orientación Técnica PM (borrador)
-B32,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B33,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
-B33,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
-B33,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B33,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B34,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
-B34,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
-B34,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B34,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B37,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B37,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B37,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
-B38,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B38,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B38,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
-B39,24,Prevención de parto prematuro,Asociación propuesta; validar con la guía clínica vigente
-B40,24,Prevención de parto prematuro,Asociación propuesta; validar con la guía clínica vigente
-B43,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B43,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
-B43,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B44,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B44,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
-B44,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B44,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B46,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
-B47,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B47,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B48,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B48,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B49,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B49,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B53,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
-B57,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B62,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B63,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B63,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B63,80,Tratamiento de erradicación del Helicobacter pylori,Asociación propuesta; validar con la guía clínica vigente
-B64,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B64,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B64,80,Tratamiento de erradicación del Helicobacter pylori,Asociación propuesta; validar con la guía clínica vigente
-B65,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B66,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B66,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B72,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
-B77,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
-B86,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B86,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B92,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B92,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B98,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B98,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B98,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B107,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B108,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
-B110,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B117,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B117,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
-B126,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B126,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B127,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B127,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B128,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B135,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
-B139,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B140,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B140,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B141,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
-B141,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B142,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B144,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B148,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
-B151,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B151,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
-B151,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B152,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B152,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
-B152,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B156,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B157,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B162,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B162,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B163,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B163,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B164,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B166,6,Diabetes mellitus tipo 1,Asociación propuesta; validar con la guía clínica vigente
-B166,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
-B178,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B178,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B179,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
-B181,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B181,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B182,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B182,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B183,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B183,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B186,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B186,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B187,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B187,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B188,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B188,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B191,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
-B196,76,Hipotiroidismo en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B197,76,Hipotiroidismo en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B204,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B210,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B211,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B214,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
-B215,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B220,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B221,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B222,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B224,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B225,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B228,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B233,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B240,80,Tratamiento de erradicación del Helicobacter pylori,Asociación propuesta; validar con la guía clínica vigente
-B241,80,Tratamiento de erradicación del Helicobacter pylori,Asociación propuesta; validar con la guía clínica vigente
-B246,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B246,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B247,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B247,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B248,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B251,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B251,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B251,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B251,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B251,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B252,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B252,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B252,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B252,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B252,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B253,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B253,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B253,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B253,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B253,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B254,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B254,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B254,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B254,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B254,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B255,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B255,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B255,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B255,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B255,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-B257,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B268,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
-B269,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
-B270,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
-B270,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B270,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B271,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
-B271,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B271,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B272,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
-B272,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B272,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B278,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B279,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B282,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
-B282,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B283,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
-B283,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
-B283,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B293,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B293,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
-B293,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B294,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B294,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
-B294,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B300,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-B300,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-B300,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
-B300,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B300,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B305,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B317,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B317,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B318,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B318,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B319,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B319,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B320,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B320,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B321,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B321,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B322,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-B322,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-B323,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B324,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B325,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
-B329,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-B331,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-B331,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-P69,5,Infarto agudo del miocardio,Asociación propuesta; validar con la guía clínica vigente
-P134,22,Epilepsia no refractaria en personas desde 1 año y menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-P134,60,Epilepsia no refractaria en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-P158,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-P158,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
-P158,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-P173,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-P173,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
-P173,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-P173,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-P175,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-P178,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
-P208,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
-P222,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-P236,7,Diabetes mellitus tipo 2,Asociación propuesta; validar con la guía clínica vigente
-P276,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-P276,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-P276,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-P276,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Asociación propuesta; validar con la guía clínica vigente
-P276,46,Urgencia odontológica ambulatoria,Asociación propuesta; validar con la guía clínica vigente
-P315,4,Alivio del dolor y cuidados paliativos por cáncer,Asociación propuesta; validar con la guía clínica vigente
-P315,15,Esquizofrenia,Asociación propuesta; validar con la guía clínica vigente
-P315,75,Trastorno bipolar en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-P321,34,Depresión en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-M0,62,Enfermedad de Parkinson,Asociación propuesta; validar con la guía clínica vigente
-M6,,"Tratamiento tras el alta por cirrosis hepática (GES nuevo, dic. 2025)",Asociación propuesta; validar con la guía clínica vigente
-M8,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-M8,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-M9,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-M10,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,Asociación propuesta; validar con la guía clínica vigente
-M10,38,EPOC de tratamiento ambulatorio,Asociación propuesta; validar con la guía clínica vigente
-M10,39,Asma bronquial moderada y grave en personas menores de 15 años,Asociación propuesta; validar con la guía clínica vigente
-M10,61,Asma bronquial en personas de 15 años y más,Asociación propuesta; validar con la guía clínica vigente
-M11,19,IRA de manejo ambulatorio en personas menores de 5 años,Asociación propuesta; validar con la guía clínica vigente
-M15,23,Salud oral integral para niños y niñas de 6 años,Asociación propuesta; validar con la guía clínica vigente
-M16,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
-M16,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
-M17,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
-M19,23,Salud oral integral para niños y niñas de 6 años,Asociación propuesta; validar con la guía clínica vigente
-M19,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
-M19,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
-M20,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
-M21,23,Salud oral integral para niños y niñas de 6 años,Asociación propuesta; validar con la guía clínica vigente
-M22,66,Salud oral integral de la persona gestante,Asociación propuesta; validar con la guía clínica vigente
-M22,47,Salud oral integral de personas de 60 años,Asociación propuesta; validar con la guía clínica vigente
+id,numero,problema,nivel,canasta,via,criterio
+B10,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B10,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B10,15,Esquizofrenia,Solo especialidad,Tratamiento esquizofrenia a partir del segundo año,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B10,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B107,7,Diabetes mellitus tipo 2,APS,Tratamiento a partir del segundo año pacientes con dm tipo 2,clase,incluye consulta/control de APS
+B107,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B107,64,Prevención secundaria enfermedad renal crónica terminal,APS,Tratamiento nefropatía,clase,incluye consulta/control de APS
+B107,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,clase,incluye atención de especialidad/hospital y ninguna de APS
+B108,5,Infarto agudo del miocardio,Solo especialidad,Confirmación y tratamiento infarto agudo del miocardio urgencia con trombólisis,clase,nombre de canasta
+B109,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B11,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B11,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B11,15,Esquizofrenia,Solo especialidad,Tratamiento esquizofrenia a partir del segundo año,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B11,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B110,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B113,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B114,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B117,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,nombre,nombre de canasta
+B117,88,Tratamiento farmacológico tras alta hospitalaria por cirrosis hepática,APS (PM),Tratamiento farmacológico ambulatorio tras alta hospitalaria por cirrosis hepática,nombre,programa PM: Cirrosis hepática (tratamiento tras alta hospitalaria)
+B117,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B126,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B126,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B126,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B127,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B127,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B127,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B128,4,Alivio del dolor y cuidados paliativos por cáncer,Solo especialidad,Tratamiento integral por alivio del dolor sin cáncer progresivo,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B139,34,Depresión en personas de 15 años y más,APS,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase mantenimiento",nombre,incluye consulta/control de APS
+B139,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+B139,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B140,39,Asma bronquial moderada y grave en personas menores de 15 años,APS,Tratamiento asma moderado estable nivel primario en personas menores de 15 años,nombre,nombre de canasta
+B140,61,Asma bronquial en personas de 15 años y más,APS,"Tratamiento asma bronquial en personas de 15 años y más, ambulatorio",clase,incluye consulta/control de APS
+B140,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,Solo especialidad,Tratamiento epoc alto riesgo nivel terciario,clase,nombre de canasta
+B141,61,Asma bronquial en personas de 15 años y más,APS,"Tratamiento asma bronquial en personas de 15 años y más, ambulatorio",clase,incluye consulta/control de APS
+B141,39,Asma bronquial moderada y grave en personas menores de 15 años,Solo especialidad,Tratamiento asma moderado y grave estable nivel especialidad en personas menores de 15 años,clase,nombre de canasta
+B142,61,Asma bronquial en personas de 15 años y más,APS,"Tratamiento asma bronquial en personas de 15 años y más, ambulatorio",clase,incluye consulta/control de APS
+B142,39,Asma bronquial moderada y grave en personas menores de 15 años,Solo especialidad,Tratamiento asma moderado y grave estable nivel especialidad en personas menores de 15 años,clase,nombre de canasta
+B143,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,nombre,nombre de canasta
+B143,64,Prevención secundaria enfermedad renal crónica terminal,APS,Tratamiento nefropatía,nombre,incluye consulta/control de APS
+B143,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B144,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,nombre,nombre de canasta
+B144,64,Prevención secundaria enfermedad renal crónica terminal,APS,Tratamiento nefropatía,nombre,incluye consulta/control de APS
+B144,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B146,24,Prevención de parto prematuro,Solo especialidad,Tratamiento síntomas parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B148,7,Diabetes mellitus tipo 2,APS,Tratamiento a partir del segundo año pacientes con dm tipo 2,nombre,incluye consulta/control de APS
+B150,7,Diabetes mellitus tipo 2,APS,Confirmación pacientes con dm tipo 2,nombre,incluye consulta/control de APS
+B151,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+B151,15,Esquizofrenia,Solo especialidad,Evaluación en sospecha de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B151,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B151,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B152,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+B152,15,Esquizofrenia,Solo especialidad,Evaluación en sospecha de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B152,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B152,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B153,5,Infarto agudo del miocardio,Solo especialidad,Confirmación y tratamiento infarto agudo del miocardio urgencia con trombólisis,clase,nombre de canasta
+B153,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Solo especialidad,Tratamiento ataque cerebrovascular isquémico,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B156,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,nombre,nombre de canasta
+B156,64,Prevención secundaria enfermedad renal crónica terminal,APS,Tratamiento nefropatía,nombre,incluye consulta/control de APS
+B156,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Solo especialidad,Seguimiento ataque cerebrovascular isquémico,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B159,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B159,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,APS,Tratamiento epoc exacerbaciones,nombre,incluye consulta/control de APS
+B160,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B160,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,APS,Tratamiento epoc exacerbaciones,nombre,incluye consulta/control de APS
+B162,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B162,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+B162,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",clase,sin marca de nivel
+B163,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B163,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+B163,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",clase,sin marca de nivel
+B165,7,Diabetes mellitus tipo 2,Solo especialidad,Control paciente dm tipo 2 nivel especialidad,nombre,nombre de canasta
+B166,7,Diabetes mellitus tipo 2,APS,Tratamiento a partir del segundo año pacientes con dm tipo 2,nombre,incluye consulta/control de APS
+B167,39,Asma bronquial moderada y grave en personas menores de 15 años,APS,Tratamiento asma moderado estable nivel primario en personas menores de 15 años,clase,nombre de canasta
+B174,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B174,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+B174,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",clase,sin marca de nivel
+B175,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B175,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+B175,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",clase,sin marca de nivel
+B176,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B176,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+B176,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",clase,sin marca de nivel
+B177,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B177,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,clase,incluye atención de especialidad/hospital y ninguna de APS
+B177,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Solo especialidad,Tratamiento ataque cerebrovascular isquémico,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B178,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B178,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B181,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B181,34,Depresión en personas de 15 años y más,APS,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase mantenimiento",nombre,incluye consulta/control de APS
+B181,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B181,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B182,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B182,34,Depresión en personas de 15 años y más,APS,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase mantenimiento",nombre,incluye consulta/control de APS
+B182,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B182,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B183,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B183,34,Depresión en personas de 15 años y más,APS,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase mantenimiento",nombre,incluye consulta/control de APS
+B183,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B183,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B186,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B186,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B187,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B187,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B188,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B188,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B191,62,Enfermedad de parkinson,APS,Tratamiento farmacológico enfermedad de parkinson en personas de 60 años y más,nombre,incluye consulta/control de APS
+B196,76,Hipotiroidismo en personas de 15 años y más,APS,Tratamiento hipotiroidismo a partir del segundo año ambulatorio,nombre,incluye consulta/control de APS
+B197,76,Hipotiroidismo en personas de 15 años y más,APS,Tratamiento hipotiroidismo a partir del segundo año ambulatorio,nombre,incluye consulta/control de APS
+B198,5,Infarto agudo del miocardio,Solo especialidad,Tratamiento médico del infarto agudo del miocardio,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B199,5,Infarto agudo del miocardio,Solo especialidad,Tratamiento médico del infarto agudo del miocardio,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B2,7,Diabetes mellitus tipo 2,APS,Tratamiento a partir del segundo año pacientes con dm tipo 2,nombre,incluye consulta/control de APS
+B2,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,nombre,nombre de canasta
+B2,5,Infarto agudo del miocardio,Solo especialidad,Confirmación y tratamiento infarto agudo del miocardio urgencia con trombólisis,nombre,nombre de canasta
+B2,24,Prevención de parto prematuro,Solo especialidad,Confirmación síntomas parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B2,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Solo especialidad,Seguimiento ataque cerebrovascular isquémico,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B200,5,Infarto agudo del miocardio,Solo especialidad,Tratamiento médico del infarto agudo del miocardio,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B202,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B202,15,Esquizofrenia,Solo especialidad,Evaluación inicial de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B202,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B202,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar año 1,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B203,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B203,15,Esquizofrenia,Solo especialidad,Evaluación inicial de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B203,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B203,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar año 1,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B204,7,Diabetes mellitus tipo 2,APS,Tratamiento a partir del segundo año pacientes con dm tipo 2,clase,incluye consulta/control de APS
+B204,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B204,64,Prevención secundaria enfermedad renal crónica terminal,APS,Tratamiento nefropatía,clase,incluye consulta/control de APS
+B204,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,clase,incluye atención de especialidad/hospital y ninguna de APS
+B21,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B210,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B210,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+B210,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",clase,sin marca de nivel
+B211,4,Alivio del dolor y cuidados paliativos por cáncer,Solo especialidad,Tratamiento integral por alivio del dolor sin cáncer progresivo,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B214,7,Diabetes mellitus tipo 2,APS,Tratamiento a partir del segundo año pacientes con dm tipo 2,nombre,incluye consulta/control de APS
+B216,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+B216,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B217,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B218,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B219,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B221,80,Tratamiento de erradicación del helicobacter pylori,APS,Tratamiento de erradicación helicobacter pylori,nombre,incluye consulta/control de APS
+B221,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",nombre,sin marca de nivel
+B221,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención especialidades,nombre,sin marca de nivel
+B221,24,Prevención de parto prematuro,Solo especialidad,Tratamiento síntomas parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B223,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B224,34,Depresión en personas de 15 años y más,APS,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase mantenimiento",nombre,incluye consulta/control de APS
+B224,85,Enfermedad de alzheimer y otras demencias,Solo especialidad,Tratamiento alta complejidad,nombre,nombre de canasta
+B225,34,Depresión en personas de 15 años y más,APS,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase mantenimiento",nombre,incluye consulta/control de APS
+B225,85,Enfermedad de alzheimer y otras demencias,Solo especialidad,Tratamiento alta complejidad,nombre,nombre de canasta
+B228,4,Alivio del dolor y cuidados paliativos por cáncer,Solo especialidad,Tratamiento integral por alivio del dolor sin cáncer progresivo,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B228,5,Infarto agudo del miocardio,Solo especialidad,Confirmación y tratamiento infarto agudo del miocardio urgencia con trombólisis,nombre,nombre de canasta
+B229,4,Alivio del dolor y cuidados paliativos por cáncer,Solo especialidad,Tratamiento integral por alivio del dolor sin cáncer progresivo,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B229,5,Infarto agudo del miocardio,Solo especialidad,Confirmación y tratamiento infarto agudo del miocardio urgencia con trombólisis,nombre,nombre de canasta
+B23,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B230,4,Alivio del dolor y cuidados paliativos por cáncer,Solo especialidad,Tratamiento integral por alivio del dolor sin cáncer progresivo,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B230,5,Infarto agudo del miocardio,Solo especialidad,Confirmación y tratamiento infarto agudo del miocardio urgencia con trombólisis,nombre,nombre de canasta
+B232,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B232,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+B232,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",clase,sin marca de nivel
+B233,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B233,24,Prevención de parto prematuro,Solo especialidad,Tratamiento síntomas parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B234,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B234,24,Prevención de parto prematuro,Solo especialidad,Tratamiento síntomas parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B236,5,Infarto agudo del miocardio,Solo especialidad,Confirmación y tratamiento infarto agudo del miocardio urgencia con trombólisis,nombre,nombre de canasta
+B239,15,Esquizofrenia,Solo especialidad,Evaluación en sospecha de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B239,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B239,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B239,85,Enfermedad de alzheimer y otras demencias,Solo especialidad,Tratamiento alta complejidad,nombre,nombre de canasta
+B24,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B240,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+B240,80,Tratamiento de erradicación del helicobacter pylori,APS,Tratamiento de erradicación helicobacter pylori,clase,incluye consulta/control de APS
+B240,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,clase,incluye atención de especialidad/hospital y ninguna de APS
+B240,61,Asma bronquial en personas de 15 años y más,Solo especialidad,"Tratamiento asma bronquial en personas de 15 años y más, nivel especialidad",clase,nombre de canasta
+B241,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+B241,80,Tratamiento de erradicación del helicobacter pylori,APS,Tratamiento de erradicación helicobacter pylori,clase,incluye consulta/control de APS
+B241,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,clase,incluye atención de especialidad/hospital y ninguna de APS
+B241,61,Asma bronquial en personas de 15 años y más,Solo especialidad,"Tratamiento asma bronquial en personas de 15 años y más, nivel especialidad",clase,nombre de canasta
+B242,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B243,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B246,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B246,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B247,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B247,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B248,4,Alivio del dolor y cuidados paliativos por cáncer,Solo especialidad,Tratamiento integral por alivio del dolor sin cáncer progresivo,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B25,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B25,61,Asma bronquial en personas de 15 años y más,APS,Tratamiento exacerbaciones en personas de 15 años y más,nombre,incluye consulta/control de APS
+B25,80,Tratamiento de erradicación del helicobacter pylori,APS,Tratamiento de erradicación helicobacter pylori,nombre,incluye consulta/control de APS
+B25,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",nombre,sin marca de nivel
+B25,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención especialidades,nombre,sin marca de nivel
+B251,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B251,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,nombre,incluye consulta/control de APS
+B251,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",nombre,sin marca de nivel
+B251,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención especialidades,nombre,sin marca de nivel
+B252,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B252,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,nombre,incluye consulta/control de APS
+B252,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",nombre,sin marca de nivel
+B252,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención especialidades,nombre,sin marca de nivel
+B253,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B253,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,nombre,incluye consulta/control de APS
+B253,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",nombre,sin marca de nivel
+B253,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención especialidades,nombre,sin marca de nivel
+B254,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B254,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,nombre,incluye consulta/control de APS
+B254,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",nombre,sin marca de nivel
+B254,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención especialidades,nombre,sin marca de nivel
+B255,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B255,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,nombre,incluye consulta/control de APS
+B255,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",nombre,sin marca de nivel
+B255,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención especialidades,nombre,sin marca de nivel
+B257,34,Depresión en personas de 15 años y más,APS,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase mantenimiento",nombre,incluye consulta/control de APS
+B257,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B26,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B26,61,Asma bronquial en personas de 15 años y más,APS,Tratamiento exacerbaciones en personas de 15 años y más,nombre,incluye consulta/control de APS
+B26,80,Tratamiento de erradicación del helicobacter pylori,APS,Tratamiento de erradicación helicobacter pylori,nombre,incluye consulta/control de APS
+B26,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",nombre,sin marca de nivel
+B26,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención especialidades,nombre,sin marca de nivel
+B268,62,Enfermedad de parkinson,APS,Tratamiento farmacológico enfermedad de parkinson en personas de 60 años y más,nombre,incluye consulta/control de APS
+B269,62,Enfermedad de parkinson,APS,Tratamiento farmacológico enfermedad de parkinson en personas de 60 años y más,nombre,incluye consulta/control de APS
+B27,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B27,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,APS,Tratamiento neumonía,nombre,incluye consulta/control de APS
+B27,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,APS,Tratamiento epoc exacerbaciones,nombre,incluye consulta/control de APS
+B27,6,Diabetes mellitus tipo 1,Nivel no explícito,Curación avanzada de herida pie diabético (infectado) dm tipo 1,nombre,sin marca de nivel
+B27,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",nombre,sin marca de nivel
+B270,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B270,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B270,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,APS,Tratamiento epoc exacerbaciones,nombre,incluye consulta/control de APS
+B270,39,Asma bronquial moderada y grave en personas menores de 15 años,APS,Tratamiento exacerbaciones nivel primario en personas menores de 15 años,nombre,nombre de canasta
+B270,61,Asma bronquial en personas de 15 años y más,APS,Tratamiento exacerbaciones en personas de 15 años y más,nombre,incluye consulta/control de APS
+B271,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B271,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B271,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,APS,Tratamiento epoc exacerbaciones,nombre,incluye consulta/control de APS
+B271,39,Asma bronquial moderada y grave en personas menores de 15 años,APS,Tratamiento exacerbaciones nivel primario en personas menores de 15 años,nombre,nombre de canasta
+B271,61,Asma bronquial en personas de 15 años y más,APS,Tratamiento exacerbaciones en personas de 15 años y más,nombre,incluye consulta/control de APS
+B272,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B272,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B272,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,APS,Tratamiento epoc exacerbaciones,nombre,incluye consulta/control de APS
+B272,39,Asma bronquial moderada y grave en personas menores de 15 años,APS,Tratamiento exacerbaciones nivel primario en personas menores de 15 años,nombre,nombre de canasta
+B272,61,Asma bronquial en personas de 15 años y más,APS,Tratamiento exacerbaciones en personas de 15 años y más,nombre,incluye consulta/control de APS
+B278,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B278,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,clase,incluye atención de especialidad/hospital y ninguna de APS
+B279,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B279,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,clase,incluye atención de especialidad/hospital y ninguna de APS
+B28,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B28,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,APS,Tratamiento neumonía,nombre,incluye consulta/control de APS
+B28,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,APS,Tratamiento epoc exacerbaciones,nombre,incluye consulta/control de APS
+B28,6,Diabetes mellitus tipo 1,Nivel no explícito,Curación avanzada de herida pie diabético (infectado) dm tipo 1,nombre,sin marca de nivel
+B28,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",nombre,sin marca de nivel
+B282,62,Enfermedad de parkinson,APS,Tratamiento farmacológico enfermedad de parkinson en personas de 60 años y más,nombre,incluye consulta/control de APS
+B282,85,Enfermedad de alzheimer y otras demencias,APS,Tratamiento mediana complejidad,nombre,incluye consulta/control de APS
+B282,15,Esquizofrenia,Solo especialidad,Evaluación en sospecha de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B282,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B282,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Hospitalización trastorno bipolar a partir del año 2,nombre,nombre de canasta
+B283,62,Enfermedad de parkinson,APS,Tratamiento farmacológico enfermedad de parkinson en personas de 60 años y más,nombre,incluye consulta/control de APS
+B283,85,Enfermedad de alzheimer y otras demencias,APS,Tratamiento mediana complejidad,nombre,incluye consulta/control de APS
+B283,15,Esquizofrenia,Solo especialidad,Evaluación en sospecha de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B283,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B283,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Hospitalización trastorno bipolar a partir del año 2,nombre,nombre de canasta
+B29,90,Cesación del consumo de tabaco en personas de 25 años y más,APS (PM),Tratamiento farmacológico para el apoyo al cese del consumo de tabaco,nombre,programa PM: Cesación del consumo de tabaco (GES 90)
+B29,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B29,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B293,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+B293,85,Enfermedad de alzheimer y otras demencias,APS,Tratamiento mediana complejidad,nombre,incluye consulta/control de APS
+B293,15,Esquizofrenia,Solo especialidad,Evaluación en sospecha de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B293,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B293,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B294,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+B294,85,Enfermedad de alzheimer y otras demencias,APS,Tratamiento mediana complejidad,nombre,incluye consulta/control de APS
+B294,15,Esquizofrenia,Solo especialidad,Evaluación en sospecha de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B294,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B294,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B3,7,Diabetes mellitus tipo 2,APS,Tratamiento a partir del segundo año pacientes con dm tipo 2,nombre,incluye consulta/control de APS
+B3,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,nombre,nombre de canasta
+B3,5,Infarto agudo del miocardio,Solo especialidad,Confirmación y tratamiento infarto agudo del miocardio urgencia con trombólisis,nombre,nombre de canasta
+B3,24,Prevención de parto prematuro,Solo especialidad,Confirmación síntomas parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B3,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Solo especialidad,Seguimiento ataque cerebrovascular isquémico,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B300,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B300,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,APS,Tratamiento neumonía,nombre,incluye consulta/control de APS
+B300,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,APS,Tratamiento epoc bajo riesgo nivel primario,nombre,nombre de canasta
+B300,39,Asma bronquial moderada y grave en personas menores de 15 años,APS,Tratamiento asma moderado estable nivel primario en personas menores de 15 años,clase,nombre de canasta
+B300,61,Asma bronquial en personas de 15 años y más,APS,"Tratamiento asma bronquial en personas de 15 años y más, ambulatorio",nombre,incluye consulta/control de APS
+B301,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B301,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,APS,Tratamiento neumonía,nombre,incluye consulta/control de APS
+B301,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,APS,Tratamiento epoc bajo riesgo nivel primario,nombre,nombre de canasta
+B301,39,Asma bronquial moderada y grave en personas menores de 15 años,APS,Tratamiento asma moderado estable nivel primario en personas menores de 15 años,clase,nombre de canasta
+B301,61,Asma bronquial en personas de 15 años y más,APS,"Tratamiento asma bronquial en personas de 15 años y más, ambulatorio",nombre,incluye consulta/control de APS
+B305,34,Depresión en personas de 15 años y más,APS,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase mantenimiento",nombre,incluye consulta/control de APS
+B305,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+B305,85,Enfermedad de alzheimer y otras demencias,APS,Tratamiento mediana complejidad,nombre,incluye consulta/control de APS
+B305,15,Esquizofrenia,Solo especialidad,Tratamiento esquizofrenia a partir del segundo año,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B305,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Hospitalización trastorno bipolar a partir del año 2,nombre,nombre de canasta
+B306,6,Diabetes mellitus tipo 1,Nivel no explícito,Curación avanzada de herida pie diabético (infectado) dm tipo 1,nombre,sin marca de nivel
+B306,7,Diabetes mellitus tipo 2,Nivel no explícito,Curación avanzada de herida pie diabético (infectado) dm tipo 2,nombre,sin marca de nivel
+B307,6,Diabetes mellitus tipo 1,Nivel no explícito,Curación avanzada de herida pie diabético (infectado) dm tipo 1,nombre,sin marca de nivel
+B307,7,Diabetes mellitus tipo 2,Nivel no explícito,Curación avanzada de herida pie diabético (infectado) dm tipo 2,nombre,sin marca de nivel
+B31,34,Depresión en personas de 15 años y más,APS,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase mantenimiento",nombre,incluye consulta/control de APS
+B31,15,Esquizofrenia,Solo especialidad,Evaluación en sospecha de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B31,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B31,85,Enfermedad de alzheimer y otras demencias,Solo especialidad,Tratamiento alta complejidad,nombre,nombre de canasta
+B317,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B317,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B318,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,nombre,incluye consulta/control de APS
+B318,4,Alivio del dolor y cuidados paliativos por cáncer,Solo especialidad,Tratamiento integral por alivio del dolor sin cáncer progresivo,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B319,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,nombre,incluye consulta/control de APS
+B319,4,Alivio del dolor y cuidados paliativos por cáncer,Solo especialidad,Tratamiento integral por alivio del dolor sin cáncer progresivo,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B32,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B32,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,clase,incluye atención de especialidad/hospital y ninguna de APS
+B320,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,nombre,incluye consulta/control de APS
+B320,4,Alivio del dolor y cuidados paliativos por cáncer,Solo especialidad,Tratamiento integral por alivio del dolor sin cáncer progresivo,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B321,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,nombre,incluye consulta/control de APS
+B321,4,Alivio del dolor y cuidados paliativos por cáncer,Solo especialidad,Tratamiento integral por alivio del dolor sin cáncer progresivo,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B322,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,combinado,incluye consulta/control de APS
+B323,85,Enfermedad de alzheimer y otras demencias,APS,Tratamiento mediana complejidad,nombre,incluye consulta/control de APS
+B324,85,Enfermedad de alzheimer y otras demencias,APS,Tratamiento mediana complejidad,nombre,incluye consulta/control de APS
+B325,62,Enfermedad de parkinson,APS,Tratamiento farmacológico enfermedad de parkinson en personas de 60 años y más,nombre,incluye consulta/control de APS
+B325,15,Esquizofrenia,Solo especialidad,Evaluación en sospecha de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B329,34,Depresión en personas de 15 años y más,APS,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase mantenimiento",nombre,incluye consulta/control de APS
+B329,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+B329,15,Esquizofrenia,Solo especialidad,Tratamiento esquizofrenia a partir del segundo año,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B329,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B33,7,Diabetes mellitus tipo 2,APS,Tratamiento a partir del segundo año pacientes con dm tipo 2,clase,incluye consulta/control de APS
+B33,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B33,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,clase,incluye atención de especialidad/hospital y ninguna de APS
+B33,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Solo especialidad,Seguimiento ataque cerebrovascular isquémico,clase,incluye atención de especialidad/hospital y ninguna de APS
+B331,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B332,7,Diabetes mellitus tipo 2,APS (PM),Tratamiento personas 65 años y más,nombre,programa PM: Salud cardiovascular
+B34,7,Diabetes mellitus tipo 2,APS,Tratamiento a partir del segundo año pacientes con dm tipo 2,clase,incluye consulta/control de APS
+B34,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B34,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,clase,incluye atención de especialidad/hospital y ninguna de APS
+B34,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Solo especialidad,Seguimiento ataque cerebrovascular isquémico,clase,incluye atención de especialidad/hospital y ninguna de APS
+B37,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B37,61,Asma bronquial en personas de 15 años y más,APS,Tratamiento exacerbaciones en personas de 15 años y más,nombre,incluye consulta/control de APS
+B38,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B38,61,Asma bronquial en personas de 15 años y más,APS,Tratamiento exacerbaciones en personas de 15 años y más,nombre,incluye consulta/control de APS
+B4,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B4,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B40,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B40,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B40,24,Prevención de parto prematuro,Solo especialidad,Tratamiento síntomas parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B40,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",Solo especialidad,Tratamiento de infiltración,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B43,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,APS,Tratamiento epoc bajo riesgo nivel primario,nombre,nombre de canasta
+B43,39,Asma bronquial moderada y grave en personas menores de 15 años,APS,Tratamiento asma moderado estable nivel primario en personas menores de 15 años,clase,nombre de canasta
+B43,61,Asma bronquial en personas de 15 años y más,APS,"Tratamiento asma bronquial en personas de 15 años y más, ambulatorio",nombre,incluye consulta/control de APS
+B44,61,Asma bronquial en personas de 15 años y más,APS,"Tratamiento asma bronquial en personas de 15 años y más, ambulatorio",clase,incluye consulta/control de APS
+B44,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,Solo especialidad,Tratamiento epoc alto riesgo nivel terciario,clase,nombre de canasta
+B44,39,Asma bronquial moderada y grave en personas menores de 15 años,Solo especialidad,Tratamiento asma moderado y grave estable nivel especialidad en personas menores de 15 años,clase,nombre de canasta
+B45,61,Asma bronquial en personas de 15 años y más,APS,"Tratamiento asma bronquial en personas de 15 años y más, ambulatorio",clase,incluye consulta/control de APS
+B45,39,Asma bronquial moderada y grave en personas menores de 15 años,Solo especialidad,Tratamiento asma moderado y grave estable nivel especialidad en personas menores de 15 años,clase,nombre de canasta
+B47,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B47,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+B47,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B47,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B48,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B48,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+B48,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B48,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B49,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B49,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+B49,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B49,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B5,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B5,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B51,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B51,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B52,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B52,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B53,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+B53,88,Tratamiento farmacológico tras alta hospitalaria por cirrosis hepática,APS (PM),Tratamiento farmacológico ambulatorio tras alta hospitalaria por cirrosis hepática,nombre,programa PM: Cirrosis hepática (tratamiento tras alta hospitalaria)
+B53,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B54,6,Diabetes mellitus tipo 1,Nivel no explícito,Curación avanzada de herida pie diabético (infectado) dm tipo 1,nombre,sin marca de nivel
+B54,24,Prevención de parto prematuro,Solo especialidad,Control de persona gestante con factores de riesgo y/o síntomas de parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B55,6,Diabetes mellitus tipo 1,Nivel no explícito,Curación avanzada de herida pie diabético (infectado) dm tipo 1,nombre,sin marca de nivel
+B55,24,Prevención de parto prematuro,Solo especialidad,Control de persona gestante con factores de riesgo y/o síntomas de parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B56,24,Prevención de parto prematuro,Solo especialidad,Tratamiento síntomas parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B57,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B57,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+B57,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",clase,sin marca de nivel
+B62,85,Enfermedad de alzheimer y otras demencias,APS,Tratamiento mediana complejidad,nombre,incluye consulta/control de APS
+B62,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Hospitalización trastorno bipolar a partir del año 2,nombre,nombre de canasta
+B63,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B63,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,APS,Tratamiento neumonía,nombre,incluye consulta/control de APS
+B63,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,APS,Tratamiento epoc exacerbaciones,nombre,incluye consulta/control de APS
+B63,80,Tratamiento de erradicación del helicobacter pylori,APS,Tratamiento de erradicación helicobacter pylori,nombre,incluye consulta/control de APS
+B64,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+B64,20,Neumonía adquirida en la comunidad de manejo ambulatorio en personas de 65 años y más,APS,Tratamiento neumonía,nombre,incluye consulta/control de APS
+B64,38,Enfermedad pulmonar obstructiva crónica de tratamiento ambulatorio,APS,Tratamiento epoc exacerbaciones,nombre,incluye consulta/control de APS
+B64,80,Tratamiento de erradicación del helicobacter pylori,APS,Tratamiento de erradicación helicobacter pylori,nombre,incluye consulta/control de APS
+B65,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",nombre,sin marca de nivel
+B65,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención especialidades,nombre,sin marca de nivel
+B65,24,Prevención de parto prematuro,Solo especialidad,Tratamiento síntomas parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B66,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B66,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B68,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B68,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B68,34,Depresión en personas de 15 años y más,APS,Tratamiento depresión moderada,nombre,incluye consulta/control de APS
+B68,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B69,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B69,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B69,34,Depresión en personas de 15 años y más,APS,Tratamiento depresión moderada,nombre,incluye consulta/control de APS
+B69,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B72,5,Infarto agudo del miocardio,Solo especialidad,Confirmación y tratamiento infarto agudo del miocardio urgencia con trombólisis,nombre,nombre de canasta
+B72,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Solo especialidad,Seguimiento ataque cerebrovascular isquémico,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B77,66,Salud oral integral de la persona gestante,APS (PM),Tratamiento salud oral integral de la persona gestante: atención general,nombre,programa PM: GES Salud oral de la embarazada
+B77,6,Diabetes mellitus tipo 1,Nivel no explícito,Curación avanzada de herida pie diabético (infectado) dm tipo 1,nombre,sin marca de nivel
+B77,7,Diabetes mellitus tipo 2,Nivel no explícito,Curación avanzada de herida pie diabético (infectado) dm tipo 2,nombre,sin marca de nivel
+B77,46,Urgencia odontológica ambulatoria,Nivel no explícito,Gingivitis úlcero necrotizante,nombre,sin marca de nivel
+B78,34,Depresión en personas de 15 años y más,APS,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase mantenimiento",nombre,incluye consulta/control de APS
+B78,15,Esquizofrenia,Solo especialidad,Evaluación en sospecha de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B79,34,Depresión en personas de 15 años y más,APS,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase mantenimiento",nombre,incluye consulta/control de APS
+B79,15,Esquizofrenia,Solo especialidad,Evaluación en sospecha de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B8,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B8,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B8,15,Esquizofrenia,Solo especialidad,Tratamiento esquizofrenia a partir del segundo año,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B8,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B86,61,Asma bronquial en personas de 15 años y más,Solo especialidad,"Tratamiento asma bronquial en personas de 15 años y más, nivel especialidad",nombre,nombre de canasta
+B87,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B88,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B89,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B89,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B9,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B9,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B9,15,Esquizofrenia,Solo especialidad,Tratamiento esquizofrenia a partir del segundo año,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B9,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B90,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B90,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+B91,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B91,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+B91,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",clase,sin marca de nivel
+B92,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B92,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+B92,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",clase,sin marca de nivel
+B93,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+B93,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+B93,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",clase,sin marca de nivel
+B98,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+B98,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+B98,15,Esquizofrenia,Solo especialidad,Tratamiento esquizofrenia a partir del segundo año,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B98,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+B99,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+M0,62,Enfermedad de parkinson,APS,Tratamiento farmacológico enfermedad de parkinson en personas de 60 años y más,nombre,incluye consulta/control de APS
+M10,61,Asma bronquial en personas de 15 años y más,APS,"Tratamiento asma bronquial en personas de 15 años y más, ambulatorio",insumo,incluye consulta/control de APS
+M11,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,insumo,incluye consulta/control de APS
+M11,39,Asma bronquial moderada y grave en personas menores de 15 años,APS,Tratamiento asma moderado estable nivel primario en personas menores de 15 años,insumo,nombre de canasta
+M13,23,Salud oral integral para niños y niñas de 6 años,APS (PM),Diagnóstico y tratamiento preventivo salud oral,insumo,programa PM: Salud oral – Sembrando Sonrisas
+M13,47,Salud oral integral de personas de 60 años,APS (PM),Atención odontológica de personas de 60 años,insumo,programa PM: Salud oral – Sembrando Sonrisas
+M13,66,Salud oral integral de la persona gestante,APS (PM),Tratamiento salud oral integral de la persona gestante: atención general,insumo,programa PM: Salud oral – Sembrando Sonrisas
+M14,23,Salud oral integral para niños y niñas de 6 años,APS (PM),Diagnóstico y tratamiento preventivo salud oral,insumo,programa PM: Salud oral – Sembrando Sonrisas
+M14,47,Salud oral integral de personas de 60 años,APS (PM),Atención odontológica de personas de 60 años,insumo,programa PM: Salud oral – Sembrando Sonrisas
+M14,66,Salud oral integral de la persona gestante,APS (PM),Tratamiento salud oral integral de la persona gestante: atención general,insumo,programa PM: Salud oral – Sembrando Sonrisas
+M15,23,Salud oral integral para niños y niñas de 6 años,APS (PM),Diagnóstico y tratamiento preventivo salud oral,insumo,programa PM: GES Salud oral integral niños y niñas de 6 años
+M15,47,Salud oral integral de personas de 60 años,APS (PM),Atención odontológica de personas de 60 años,insumo,programa PM: GES Salud oral integral niños y niñas de 6 años
+M15,66,Salud oral integral de la persona gestante,APS (PM),Tratamiento salud oral integral de la persona gestante: atención general,insumo,programa PM: GES Salud oral integral niños y niñas de 6 años
+M16,23,Salud oral integral para niños y niñas de 6 años,APS (PM),Diagnóstico y tratamiento preventivo salud oral,insumo,programa PM: GES Salud oral integral de la persona gestante
+M16,47,Salud oral integral de personas de 60 años,APS (PM),Atención odontológica de personas de 60 años,insumo,programa PM: GES Salud oral integral de la persona gestante
+M16,66,Salud oral integral de la persona gestante,APS (PM),Tratamiento salud oral integral de la persona gestante: atención general,insumo,programa PM: GES Salud oral integral de la persona gestante
+M17,23,Salud oral integral para niños y niñas de 6 años,APS (PM),Diagnóstico y tratamiento preventivo salud oral,insumo,programa PM: GES Salud oral integral de personas de 60 años
+M17,47,Salud oral integral de personas de 60 años,APS (PM),Atención odontológica de personas de 60 años,insumo,programa PM: GES Salud oral integral de personas de 60 años
+M17,66,Salud oral integral de la persona gestante,APS (PM),Tratamiento salud oral integral de la persona gestante: atención general,insumo,programa PM: GES Salud oral integral de personas de 60 años
+M18,23,Salud oral integral para niños y niñas de 6 años,APS (PM),Diagnóstico y tratamiento preventivo salud oral,insumo,programa PM: Salud oral – Sembrando Sonrisas
+M18,47,Salud oral integral de personas de 60 años,APS (PM),Atención odontológica de personas de 60 años,insumo,programa PM: Salud oral – Sembrando Sonrisas
+M18,66,Salud oral integral de la persona gestante,APS (PM),Tratamiento salud oral integral de la persona gestante: atención general,insumo,programa PM: Salud oral – Sembrando Sonrisas
+M19,23,Salud oral integral para niños y niñas de 6 años,APS (PM),Diagnóstico y tratamiento preventivo salud oral,insumo,programa PM: GES Salud oral integral niños y niñas de 6 años
+M19,47,Salud oral integral de personas de 60 años,APS (PM),Atención odontológica de personas de 60 años,insumo,programa PM: GES Salud oral integral niños y niñas de 6 años
+M19,66,Salud oral integral de la persona gestante,APS (PM),Tratamiento salud oral integral de la persona gestante: atención general,insumo,programa PM: GES Salud oral integral niños y niñas de 6 años
+M21,23,Salud oral integral para niños y niñas de 6 años,APS (PM),Diagnóstico y tratamiento preventivo salud oral,insumo,programa PM: Salud oral – Sembrando Sonrisas
+M21,66,Salud oral integral de la persona gestante,APS (PM),Tratamiento salud oral integral de la persona gestante: atención general,nombre,programa PM: Salud oral – Sembrando Sonrisas
+M22,23,Salud oral integral para niños y niñas de 6 años,APS (PM),Diagnóstico y tratamiento preventivo salud oral,insumo,programa PM: GES Salud oral integral de la persona gestante
+M22,47,Salud oral integral de personas de 60 años,APS (PM),Atención odontológica de personas de 60 años,insumo,programa PM: GES Salud oral integral de la persona gestante
+M22,66,Salud oral integral de la persona gestante,APS (PM),Tratamiento salud oral integral de la persona gestante: atención general,insumo,programa PM: GES Salud oral integral de la persona gestante
+M6,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+M6,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+M6,88,Tratamiento farmacológico tras alta hospitalaria por cirrosis hepática,APS (PM),Tratamiento farmacológico ambulatorio tras alta hospitalaria por cirrosis hepática,nombre,programa PM: Cirrosis hepática (tratamiento tras alta hospitalaria)
+M8,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,insumo,incluye consulta/control de APS
+M8,39,Asma bronquial moderada y grave en personas menores de 15 años,APS,Tratamiento asma moderado estable nivel primario en personas menores de 15 años,insumo,nombre de canasta
+M9,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,insumo,incluye consulta/control de APS
+M9,39,Asma bronquial moderada y grave en personas menores de 15 años,APS,Tratamiento asma moderado estable nivel primario en personas menores de 15 años,insumo,nombre de canasta
+P11,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,nombre,incluye atención de especialidad/hospital y ninguna de APS
+P116,24,Prevención de parto prematuro,Solo especialidad,Tratamiento síntomas parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+P134,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+P134,22,Epilepsia en personas desde 1 año y menores de 15 años,APS,Tratamiento nivel primario en menores de 15 años,nombre,nombre de canasta
+P134,60,Epilepsia en personas de 15 años y más,APS,Tratamiento nivel primario,nombre,nombre de canasta
+P148,61,Asma bronquial en personas de 15 años y más,APS,"Tratamiento asma bronquial en personas de 15 años y más, ambulatorio",clase,incluye consulta/control de APS
+P148,39,Asma bronquial moderada y grave en personas menores de 15 años,Solo especialidad,Tratamiento asma moderado y grave estable nivel especialidad en personas menores de 15 años,clase,nombre de canasta
+P154,24,Prevención de parto prematuro,Solo especialidad,Tratamiento síntomas parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+P158,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+P158,15,Esquizofrenia,Solo especialidad,Evaluación en sospecha de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+P158,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+P158,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+P173,61,Asma bronquial en personas de 15 años y más,APS,"Tratamiento asma bronquial en personas de 15 años y más, ambulatorio",insumo,incluye consulta/control de APS
+P174,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,insumo,incluye consulta/control de APS
+P174,39,Asma bronquial moderada y grave en personas menores de 15 años,APS,Tratamiento asma moderado estable nivel primario en personas menores de 15 años,insumo,nombre de canasta
+P175,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,insumo,incluye consulta/control de APS
+P175,39,Asma bronquial moderada y grave en personas menores de 15 años,APS,Tratamiento asma moderado estable nivel primario en personas menores de 15 años,insumo,nombre de canasta
+P176,23,Salud oral integral para niños y niñas de 6 años,Nivel no explícito,Diagnóstico y tratamiento preventivo salud oral,insumo,sin marca de nivel
+P176,47,Salud oral integral de personas de 60 años,Nivel no explícito,Atención odontológica de personas de 60 años,insumo,sin marca de nivel
+P176,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención general,insumo,sin marca de nivel
+P177,23,Salud oral integral para niños y niñas de 6 años,Nivel no explícito,Diagnóstico y tratamiento preventivo salud oral,insumo,sin marca de nivel
+P177,47,Salud oral integral de personas de 60 años,Nivel no explícito,Atención odontológica de personas de 60 años,insumo,sin marca de nivel
+P177,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención general,insumo,sin marca de nivel
+P178,23,Salud oral integral para niños y niñas de 6 años,Nivel no explícito,Diagnóstico y tratamiento preventivo salud oral,insumo,sin marca de nivel
+P178,47,Salud oral integral de personas de 60 años,Nivel no explícito,Atención odontológica de personas de 60 años,insumo,sin marca de nivel
+P178,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención general,insumo,sin marca de nivel
+P181,23,Salud oral integral para niños y niñas de 6 años,Nivel no explícito,Diagnóstico y tratamiento preventivo salud oral,insumo,sin marca de nivel
+P181,47,Salud oral integral de personas de 60 años,Nivel no explícito,Atención odontológica de personas de 60 años,insumo,sin marca de nivel
+P181,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención general,insumo,sin marca de nivel
+P182,23,Salud oral integral para niños y niñas de 6 años,Nivel no explícito,Diagnóstico y tratamiento preventivo salud oral,insumo,sin marca de nivel
+P182,47,Salud oral integral de personas de 60 años,Nivel no explícito,Atención odontológica de personas de 60 años,insumo,sin marca de nivel
+P182,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención general,insumo,sin marca de nivel
+P208,62,Enfermedad de parkinson,APS,Tratamiento farmacológico enfermedad de parkinson en personas de 60 años y más,nombre,incluye consulta/control de APS
+P222,7,Diabetes mellitus tipo 2,APS,Tratamiento a partir del segundo año pacientes con dm tipo 2,clase,incluye consulta/control de APS
+P222,21,Hipertensión arterial primaria o esencial en personas de 15 años y más,APS,Tratamiento hipertensión arterial nivel primario,clase,nombre de canasta
+P222,64,Prevención secundaria enfermedad renal crónica terminal,APS,Tratamiento nefropatía,clase,incluye consulta/control de APS
+P222,5,Infarto agudo del miocardio,Solo especialidad,Prevención secundaria del infarto agudo del miocardio,clase,incluye atención de especialidad/hospital y ninguna de APS
+P236,7,Diabetes mellitus tipo 2,APS,Tratamiento a partir del segundo año pacientes con dm tipo 2,nombre,incluye consulta/control de APS
+P239,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+P239,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+P258,24,Prevención de parto prematuro,Solo especialidad,Control de persona gestante con factores de riesgo y/o síntomas de parto prematuro,nombre,incluye atención de especialidad/hospital y ninguna de APS
+P276,19,Infección respiratoria aguda (ira) de manejo ambulatorio en personas menores de 5 años,APS,Tratamiento ira,nombre,incluye consulta/control de APS
+P276,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,nombre,incluye consulta/control de APS
+P276,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",nombre,sin marca de nivel
+P276,66,Salud oral integral de la persona gestante,Nivel no explícito,Tratamiento salud oral integral de la persona gestante: atención especialidades,nombre,sin marca de nivel
+P315,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+P315,85,Enfermedad de alzheimer y otras demencias,APS,Tratamiento mediana complejidad,nombre,incluye consulta/control de APS
+P315,15,Esquizofrenia,Solo especialidad,Evaluación en sospecha de primer episodio esquizofrenia,nombre,incluye atención de especialidad/hospital y ninguna de APS
+P315,34,Depresión en personas de 15 años y más,Solo especialidad,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase aguda",nombre,incluye atención de especialidad/hospital y ninguna de APS
+P315,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Tratamiento trastorno bipolar a partir del año 2,nombre,incluye atención de especialidad/hospital y ninguna de APS
+P321,34,Depresión en personas de 15 años y más,APS,"Tratamiento depresión con psicosis, alto riesgo suicida o refractariedad, fase mantenimiento",nombre,incluye consulta/control de APS
+P321,53,Consumo perjudicial o dependencia de riesgo bajo a moderado de alcohol y drogas en personas menores de 20 años,APS,Tratamiento de refuerzo,nombre,incluye consulta/control de APS
+P321,85,Enfermedad de alzheimer y otras demencias,APS,Tratamiento mediana complejidad,nombre,incluye consulta/control de APS
+P321,15,Esquizofrenia,Solo especialidad,Tratamiento esquizofrenia a partir del segundo año,nombre,incluye atención de especialidad/hospital y ninguna de APS
+P321,75,Trastorno bipolar en personas de 15 años y más,Solo especialidad,Hospitalización trastorno bipolar a partir del año 2,nombre,nombre de canasta
+P36,4,Alivio del dolor y cuidados paliativos por cáncer,Solo especialidad,Tratamiento integral por alivio del dolor sin cáncer progresivo,nombre,incluye atención de especialidad/hospital y ninguna de APS
+P69,5,Infarto agudo del miocardio,Solo especialidad,Confirmación y tratamiento infarto agudo del miocardio urgencia con trombólisis,nombre,nombre de canasta
+P69,37,Ataque cerebrovascular isquémico en personas de 15 años y más,Solo especialidad,Seguimiento ataque cerebrovascular isquémico,nombre,incluye atención de especialidad/hospital y ninguna de APS
+P87,7,Diabetes mellitus tipo 2,Nivel no explícito,Tratamiento para personas con enfermedad renal crónica etapa 3 o 4 o insuficiencia cardíaca etapa C,clase,sin marca de nivel
+P96,4,Alivio del dolor y cuidados paliativos por cáncer,APS,Tratamiento integral y cuidados paliativos por cáncer avanzado,clase,incluye consulta/control de APS
+P96,41,"Tratamiento médico en personas de 55 años y más con artrosis de cadera y/o rodilla, leve o moderada",APS,Tratamiento médico,clase,incluye consulta/control de APS
+P96,46,Urgencia odontológica ambulatoria,Nivel no explícito,"Absceso submucoso, subperióstico o apical de origen odontogénico",clase,sin marca de nivel
