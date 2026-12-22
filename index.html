@@ -36,7 +36,8 @@
     </div>
     <div class="checks">
       <label><input type="checkbox" id="c-reg"> Solo con observación (resolución)</label>
-      <label><input type="checkbox" id="c-alerta"> Solo con alerta ⚠️</label>
+      <label><input type="checkbox" id="c-alerta"> Solo controlados 🔒</label>
+      <label><input type="checkbox" id="c-alert"> Solo con alerta ⚠ (uso exclusivo)</label>
       <label><input type="checkbox" id="c-carro"> Solo carro de paro</label>
       <label><input type="checkbox" id="c-pm"> Solo programa ministerial (PM)</label>
       <label><input type="checkbox" id="c-ges"> Solo con GES en APS</label>
@@ -80,8 +81,8 @@
     <ul>
       <li><strong>Nombre grande:</strong> principio activo, dosis y forma <strong>tal como figuran en la resolución SSASUR</strong> (arsenal base).</li>
       <li><strong>Descriptor SSASUR:</strong> nombre y código en el catálogo. <strong>Base SSASUR</strong>: cómo figura en la resolución y si coincide. <strong>Comité de Farmacia:</strong> acuerdos de actas con N° y fecha.</li>
-      <li><span class="tag obs">Observación</span> la columna «Observación» de la resolución. Gris: informativa (alternativas, GES, PM, Beers, etc.); <span class="tag obs r">rojiza</span>: restrictiva (uso exclusivo o restringido). Además se muestran los acuerdos del Comité de Farmacia y los protocolos PROA.</li>
-      <li><span class="tag warn">⚠️ Alerta</span> marca de la planilla de trabajo (corresponde a fármacos de control especial como benzodiacepinas, opioides, fenobarbital y metilfenidato).</li>
+      <li><span class="tag obs">Observación</span> la columna «Observación» de la resolución. Gris: informativa (alternativas, GES, PM, Beers, etc.); <span class="tag obs r">rojiza</span>: restrictiva (uso exclusivo o restringido). Las observaciones, el GES, el PM y los acuerdos del Comité de Farmacia (violeta) se muestran plegados: se abren al desplegar. Los protocolos PROA están en la pestaña Antibióticos.</li>
+      <li><span class="tag warn">⚠ Alerta</span> la observación de la resolución indica uso <strong>exclusivo</strong> (revisar la condición antes de prescribir). <span class="tag ctlt">🔒Controlados</span> medicamentos de control legal (DS 404 y DS 405/1983): lista IV = receta retenida; listas II, III y estupefacientes = receta cheque. <span class="tag comt">Comité de Farmacia</span> medicamento que no figura en la resolución y se mantiene solo por acuerdos del Comité (actas).</li>
       <li><strong>CESFAM ⓘ, SAR, SAPU, SUR:</strong> columnas de la resolución (ⓘ = «DSM y Centros de Salud»). <em>Carro de paro</em> viene de la planilla.</li>
       <li><span class="tag pmtag">PM</span> <strong>Programa ministerial:</strong> programa, población objetivo y consideraciones según la Orientación Técnica del Programa de Adquisición y Gestión de Medicamentos, Dispositivos Médicos e Insumos GES y no GES APS (borrador MINSAL, más actual que las OOTT 2023-2024). «Solo PM» lista insumos y medicamentos de esa compra que no están en la resolución (lentes, cintas, aerocámaras, insumos de salud oral, etc.).</li>
       <li><strong>Cotejo:</strong> compara el nombre de la resolución con el descriptor SSASUR de la planilla (Coincide / Revisar / Sin par). «Solo planilla» = figura en la planilla pero no en la resolución.</li>

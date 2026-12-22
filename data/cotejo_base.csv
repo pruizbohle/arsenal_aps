@@ -1,6 +1,6 @@
 base_principio_activo,base_dosis,base_forma,base_observacion,estado,nombre_ssasur,codigo,detalle,pagina
 Aciclovir,200 mg y/o 400 mg,CM,,Coincide,ACICLOVIR CM 400 MG,51142031-474-3-24,"La planilla cubre una sola de las presentaciones (""y/o""); se muestra la mejor opción.",3
-Aciclovir,5%,Crema / Ung.,,Sin par en planilla,,,Solo figura en la planilla sin stock/no ingresado: ACICLOVIR 5% CREMA X 5 GR (Sin stock),3
+Aciclovir,5%,Crema / Ung.,,Coincide,ACICLOVIR 5% CREMA X 5 GR,51142031-32-113-113,Descriptor vigente en la planilla (estado de stock en la planilla: «Sin stock»).,3
 Ácido acetil salicílico,100 mg,CM,GES / PRAPS FOFAR. KIT IAM,Coincide,ACIDO ACETILSALICILICO CM 100 MG,51142032-164-3-24,,3
 Ácido acetil salicílico,500 mg,CM,GES. KIT IAM,Coincide,ACIDO ACETILSALICILICO CM 500 MG,51142032-547-3-24,,3
 Ácido Fólico,1 mg,CM,GES/PM Cirrosis Hepática al alta Hospitalaria,Coincide,ACIDO FOLICO CM 1 MG,51142046-112-3-24,,3

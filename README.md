@@ -39,3 +39,8 @@ En un repo público el contenido es visible para cualquiera. No incluir datos de
 - `data/matrona.csv`, `data/vigencia.txt`.
 - `data/pm.csv`: programa ministerial (Orientación Técnica PM, borrador vigente; reemplaza a las OOTT 2023-2024) por `id` de medicamento; los productos PM sin fila en la resolución están en `medicamentos.csv` con origen «Programa ministerial». PDF en `docs/`.
 - `data/ges.csv`: GES asociado(s) por `id`, obtenido del Listado Específico de Prestaciones (LEP) del DS 29/2025 (Decreto Exento 58/2025; 90 problemas, numeración oficial: 88 cirrosis, 89 depresión con riesgo suicida, 90 cesación de tabaco). Columnas: `nivel` (APS / APS (PM) / Nivel no explícito / Solo especialidad), `canasta`, `via` (coincidencia por nombre, clase terapéutica, combinado o insumo) y `criterio`. El LEP no declara el nivel de atención: se deduce de la canasta (nombre; prestaciones incluidas; programa ministerial si no hay marca). Scripts en `tools/ges_lep/` (requieren el PDF del LEP; `parse_lep.py` → `match_lep.py` → `build_ges_lep.py`).
+
+## Adecuaciones de diciembre 2026
+- `medicamentos.csv`: columna `control` / `control_nota` (reemplaza `alerta`); fila C1 (clotiazepam, solo Comité de Farmacia).
+- `matrona_prod.csv`: productos del arsenal posibles por ámbito de la prescripción de matronas.
+- Chip «⚠ Alerta» = la observación indica uso exclusivo; «Comité de Farmacia» = figura solo en la planilla y se mantiene por actas.
